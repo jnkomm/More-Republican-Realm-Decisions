@@ -61,9 +61,9 @@ Design choices worth knowing:
 - at least 10 members
 - a capital that is a World City (Settlement Size 10)
 
-It costs 5,000 prestige and 3,000 treasury (or gold). The gains continue the steps between the base game's republic tier laws, on top of your current tier:
+It costs 5,000 prestige and 3,000 treasury (or gold), and makes you a **Supreme Republic**. The gains continue the steps between the base game's republic tier laws, on top of your current tier:
 
-| | Republic | Most Serene | Grand Republic | With Supremacy |
+| | Republic | Most Serene | Grand Republic | Supreme Republic |
 |---|---|---|---|---|
 | Domain limit | +3 | +4 | +5 | +6 |
 | Vassal limit | +5 | +10 | +15 | +20 |
