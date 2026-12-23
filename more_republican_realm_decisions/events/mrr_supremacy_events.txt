@@ -553,6 +553,7 @@ mrr_supremacy_events.0004 = {
 	option = {
 		name = mrr_supremacy_events.0004.none
 		fallback = yes
+		trigger = { always = no }
 		hidden_effect = {
 			scope:mrr_capitol_province = { remove_variable = mrr_capitol_estates_left }
 		}
