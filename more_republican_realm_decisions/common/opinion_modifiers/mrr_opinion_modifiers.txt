@@ -1,0 +1,47 @@
+﻿mrr_closed_council_opinion = {
+	opinion = 20
+	years = 10
+	decaying = yes
+}
+
+mrr_ordinances_opinion = {
+	opinion = -30
+	years = 10
+	decaying = yes
+}
+
+mrr_freed_serfs_opinion = {
+	opinion = -10
+	years = 10
+	decaying = yes
+}
+
+mrr_impartial_podesta_opinion = {
+	opinion = 10
+	years = 10
+	decaying = yes
+}
+
+mrr_overmighty_podesta_opinion = {
+	opinion = -15
+	years = 10
+	decaying = yes
+}
+
+mrr_accused_by_the_ten_opinion = {
+	opinion = -50
+	years = 10
+	decaying = yes
+}
+
+mrr_protected_from_the_ten_opinion = {
+	opinion = 30
+	years = 10
+	decaying = yes
+}
+
+mrr_heeded_elders_opinion = {
+	opinion = 15
+	years = 10
+	decaying = yes
+}

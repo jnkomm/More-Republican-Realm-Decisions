@@ -1,0 +1,88 @@
+﻿# Root of every decision in this mod: the elected head of a duchy-tier or higher republic.
+# Covers independent republics and republics under a non-republican liege (e.g. the HRE).
+mrr_can_use_republic_decisions_trigger = {
+	has_gdp_dlc_trigger = yes
+	government_has_flag = government_is_republic
+	gdp_is_assembly_head_trigger = yes
+	is_landed = yes
+	NOT = { has_realm_law = republic_tier_county }
+}
+
+# Latin urban tradition: the culture has Republican Legacy or a Latin heritage
+mrr_latin_republican_culture_trigger = {
+	culture = {
+		OR = {
+			has_cultural_tradition = tradition_republican_legacy
+			has_cultural_pillar = heritage_latin
+		}
+	}
+}
+
+# When the assembly votes on decrees (Constitutional authority), enough of it must support the ruler.
+# The share follows the realm's own Approval Threshold law.
+mrr_assembly_backs_ruler_trigger = {
+	trigger_if = {
+		limit = { gdp_assembly_approval_for_decrees_trigger = yes }
+		custom_tooltip = {
+			text = mrr_assembly_backs_ruler_tt
+			save_temporary_scope_as = mrr_assembly_head
+			trigger_if = {
+				limit = { has_realm_law = republic_assembly_voting_thresholds_unanimous }
+				primary_title = {
+					any_full_assembly_member = {
+						percent >= 1
+						OR = {
+							this = scope:mrr_assembly_head
+							opinion = {
+								target = scope:mrr_assembly_head
+								value >= 0
+							}
+						}
+					}
+				}
+			}
+			trigger_else_if = {
+				limit = { has_realm_law = republic_assembly_voting_thresholds_large_majority }
+				primary_title = {
+					any_full_assembly_member = {
+						percent >= 0.67
+						OR = {
+							this = scope:mrr_assembly_head
+							opinion = {
+								target = scope:mrr_assembly_head
+								value >= 0
+							}
+						}
+					}
+				}
+			}
+			trigger_else = {
+				primary_title = {
+					any_full_assembly_member = {
+						percent >= 0.51
+						OR = {
+							this = scope:mrr_assembly_head
+							opinion = {
+								target = scope:mrr_assembly_head
+								value >= 0
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+# Independent, or answering directly to a liege who outranks us by at least one tier.
+# This is the same allowance the vanilla republic tier laws make.
+mrr_free_or_immediate_trigger = {
+	OR = {
+		is_independent_ruler = yes
+		custom_tooltip = {
+			text = mrr_immediate_vassal_tt
+			liege = top_liege
+			liege.primary_title.tier > primary_title.tier
+		}
+	}
+}

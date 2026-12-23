@@ -1,0 +1,150 @@
+﻿mrr_closed_council_modifier = {
+	icon = county_modifier_opinion_negative
+	popular_opinion_add = -10
+	commerce_tax_mult = 0.15
+	trade_competitiveness_mult = 0.1
+}
+
+mrr_ordinances_of_justice_modifier = {
+	icon = county_modifier_opinion_positive
+	popular_opinion_add = 15
+	artisan_tax_mult = 0.15
+	levy_size = 0.1
+}
+
+mrr_podesta_full_powers_modifier = {
+	icon = stewardship_positive
+	vassal_opinion = 10
+	domain_tax_mult = 0.1
+	enemy_hostile_scheme_success_chance_add = -5
+	monthly_prestige_gain_mult = -0.15
+}
+
+mrr_podesta_limited_powers_modifier = {
+	icon = stewardship_positive
+	vassal_opinion = 5
+	domain_tax_mult = 0.05
+}
+
+mrr_council_of_ten_modifier = {
+	icon = intrigue_positive
+	enemy_hostile_scheme_success_chance_add = -15
+	dread_baseline_add = 15
+	vassal_opinion = -5
+	character_capital_popular_opinion_add = -10
+}
+
+mrr_redeemed_serfs_modifier = {
+	icon = county_modifier_prosperity_positive
+	prosperity_growth_factor = 0.2
+	popular_opinion_add = 10
+	agricultural_tax_mult = -0.1
+}
+
+mrr_public_bank_modifier = {
+	icon = economy_positive
+	commerce_tax_mult = 0.2
+	trade_competitiveness_mult = 0.1
+}
+
+mrr_bank_concessions_modifier = {
+	icon = economy_negative
+	maritime_tax_mult = -0.2
+}
+
+mrr_veche_answered_modifier = {
+	icon = martial_positive
+	levy_size = 0.25
+	defender_advantage = 5
+	levy_reinforcement_rate = 0.25
+}
+
+mrr_pot_ballot_modifier = {
+	icon = learning_positive
+	domain_tax_mult = 0.1
+	character_capital_popular_opinion_add = 10
+	vassal_opinion = -5
+}
+
+mrr_law_recited_modifier = {
+	icon = learning_positive
+	vassal_opinion = 10
+	tyranny_gain_mult = -0.25
+}
+
+mrr_law_recited_well_modifier = {
+	icon = learning_positive
+	vassal_opinion = 15
+	tyranny_gain_mult = -0.25
+	monthly_prestige_gain_mult = 0.1
+}
+
+mrr_council_of_elders_modifier = {
+	icon = piety_positive
+	clergy_opinion = 10
+	monthly_piety_gain_mult = 0.15
+	dread_baseline_add = -10
+}
+
+mrr_ambrosian_capital_modifier = {
+	icon = piety_positive
+	popular_opinion_add = 10
+	artisan_tax_mult = 0.15
+	garrison_size = 0.25
+}
+
+mrr_florence_capital_modifier = {
+	icon = economy_positive
+	trade_competitiveness_mult = 0.1
+	artisan_tax_mult = 0.15
+	prosperity_growth_factor = 0.1
+}
+
+mrr_novgorod_capital_modifier = {
+	icon = county_modifier_prosperity_positive
+	commerce_tax_mult = 0.15
+	levy_size = 0.15
+	popular_opinion_add = 5
+}
+
+mrr_vajji_capital_modifier = {
+	icon = social_positive
+	popular_opinion_add = 10
+	prosperity_growth_factor = 0.15
+	garrison_size = 0.15
+}
+
+mrr_iceland_capital_modifier = {
+	icon = learning_positive
+	popular_opinion_add = 15
+	garrison_size = 0.25
+	prosperity_growth_factor = 0.1
+}
+
+mrr_frisia_capital_modifier = {
+	icon = county_modifier_opinion_positive
+	popular_opinion_add = 15
+	levy_size = 0.15
+	maritime_tax_mult = 0.1
+}
+
+mrr_dithmarschen_capital_modifier = {
+	icon = martial_positive
+	garrison_size = 0.5
+	levy_size = 0.25
+	agricultural_tax_mult = 0.15
+}
+
+mrr_cordoba_capital_modifier = {
+	icon = learning_positive
+	popular_opinion_add = 10
+	artisan_tax_mult = 0.15
+	prosperity_growth_factor = 0.1
+}
+
+mrr_ahsa_capital_modifier = {
+	icon = county_modifier_prosperity_positive
+	popular_opinion_add = 15
+	prosperity_growth_factor = 0.15
+	different_faith_popular_opinion_mult = -0.25
+}

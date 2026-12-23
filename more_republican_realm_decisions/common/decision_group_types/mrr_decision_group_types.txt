@@ -1,0 +1,4 @@
+﻿# Own group, so nothing here depends on a vanilla group key
+mrr_republic = {
+	sort_order = 90
+}

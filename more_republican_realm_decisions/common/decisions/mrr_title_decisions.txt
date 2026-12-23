@@ -1,0 +1,725 @@
+﻿# Founding a special republic. Modelled on Restore the Roman Republic: the realm must already hold the matching
+# republic tier law, and the special title takes the place of the generic one.
+# Each can be founded once per campaign, as with vanilla's unique decisions.
+
+# Milan, 1447-1450 (MED-13)
+mrr_proclaim_ambrosian_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+	ai_check_interval = 24
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		culture = {
+			OR = {
+				this = culture:lombard
+				any_parent_culture_or_above = { this = culture:lombard }
+				this = culture:cisalpine
+				any_parent_culture_or_above = { this = culture:cisalpine }
+				this = culture:italian
+				any_parent_culture_or_above = { this = culture:italian }
+			}
+		}
+		faith = {
+			religion_tag = christianity_religion
+		}
+		any_sub_realm_county = { this = title:c_lombardia }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_ambrosian_decision
+			}
+		}
+		NOT = { exists = title:k_mrr_ambrosian.holder }
+	}
+
+	is_valid = {
+		is_independent_ruler = yes
+		has_realm_law = republic_tier_kingdom
+		prestige_level >= 3
+		culture = { has_cultural_era_or_later = culture_era_high_medieval }
+		capital_county = title:c_lombardia
+		completely_controls = title:d_lombardia
+		capital_county = { popular_opinion >= 30 }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+			at_war = no
+		}
+	}
+
+	cost = {
+		treasury_or_gold = 500
+		prestige = 500
+	}
+
+	effect = {
+		show_as_tooltip = {
+			mrr_proclaim_special_republic_effect = { TITLE = k_mrr_ambrosian }
+			capital_county = { add_county_modifier = mrr_ambrosian_capital_modifier }
+		}
+		trigger_event = mrr_title_events.0001
+		hidden_effect = {
+			add_to_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_ambrosian_decision
+			}
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}
+
+# Florence, 1115-1532 (MED-09)
+mrr_proclaim_florence_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+	ai_check_interval = 24
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		culture = {
+			OR = {
+				this = culture:italian
+				any_parent_culture_or_above = { this = culture:italian }
+				this = culture:cisalpine
+				any_parent_culture_or_above = { this = culture:cisalpine }
+				this = culture:lombard
+				any_parent_culture_or_above = { this = culture:lombard }
+			}
+		}
+		faith = {
+			religion_tag = christianity_religion
+		}
+		any_sub_realm_county = { this = title:c_firenze }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_florence_decision
+			}
+		}
+		NOT = { exists = title:k_mrr_florence.holder }
+	}
+
+	is_valid = {
+		is_independent_ruler = yes
+		has_realm_law = republic_tier_kingdom
+		prestige_level >= 3
+		culture = { has_cultural_era_or_later = culture_era_high_medieval }
+		capital_county = title:c_firenze
+		completely_controls = title:d_toscana
+		completely_controls = title:d_pisa
+		capital_county = { popular_opinion >= 30 }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+			at_war = no
+		}
+	}
+
+	cost = {
+		treasury_or_gold = 500
+		prestige = 500
+	}
+
+	effect = {
+		show_as_tooltip = {
+			mrr_proclaim_special_republic_effect = { TITLE = k_mrr_florence }
+			capital_county = { add_county_modifier = mrr_florence_capital_modifier }
+		}
+		trigger_event = mrr_title_events.0002
+		hidden_effect = {
+			add_to_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_florence_decision
+			}
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}
+
+# Novgorod, 1136-1478 (MED-24)
+mrr_proclaim_novgorod_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+	ai_check_interval = 24
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		culture = {
+			has_cultural_pillar = heritage_east_slavic
+		}
+		any_sub_realm_county = { this = title:c_novgorod }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_novgorod_decision
+			}
+		}
+		NOT = { exists = title:k_mrr_novgorod.holder }
+	}
+
+	is_valid = {
+		is_independent_ruler = yes
+		has_realm_law = republic_tier_kingdom
+		prestige_level >= 3
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+		capital_county = title:c_novgorod
+		completely_controls = title:d_novgorod
+		completely_controls = title:d_vepsia
+		capital_county = { popular_opinion >= 30 }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+			at_war = no
+		}
+	}
+
+	cost = {
+		treasury_or_gold = 500
+		prestige = 500
+	}
+
+	effect = {
+		show_as_tooltip = {
+			mrr_proclaim_special_republic_effect = { TITLE = k_mrr_novgorod }
+			capital_county = { add_county_modifier = mrr_novgorod_capital_modifier }
+		}
+		trigger_event = mrr_title_events.0003
+		hidden_effect = {
+			add_to_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_novgorod_decision
+			}
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}
+
+# Vajji and the Licchavis, 6th-5th century BC (ANC-10)
+mrr_proclaim_vajji_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+	ai_check_interval = 24
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		culture = {
+			has_cultural_pillar = heritage_indo_aryan
+		}
+		faith = {
+			OR = {
+				religion_tag = buddhism_religion
+				religion_tag = jainism_religion
+				religion_tag = hinduism_religion
+			}
+		}
+		any_sub_realm_county = {
+			OR = {
+				this = title:c_mithila
+				this = title:c_simaramapura
+				this = title:c_kusinagara
+				this = title:c_bangaon
+			}
+		}
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_vajji_decision
+			}
+		}
+		NOT = { exists = title:k_mrr_vajji.holder }
+	}
+
+	is_valid = {
+		is_independent_ruler = yes
+		has_realm_law = republic_tier_kingdom
+		prestige_level >= 4
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+		capital_county = {
+			OR = {
+				this = title:c_mithila
+				this = title:c_simaramapura
+				this = title:c_kusinagara
+				this = title:c_bangaon
+			}
+		}
+		completely_controls = title:d_tirabhukti
+		completely_controls = title:d_magadha
+		capital_county = { popular_opinion >= 30 }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+			at_war = no
+		}
+	}
+
+	cost = {
+		treasury_or_gold = 500
+		prestige = 500
+	}
+
+	effect = {
+		show_as_tooltip = {
+			mrr_proclaim_special_republic_effect = { TITLE = k_mrr_vajji }
+			capital_county = { add_county_modifier = mrr_vajji_capital_modifier }
+		}
+		trigger_event = mrr_title_events.0004
+		hidden_effect = {
+			add_to_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_vajji_decision
+			}
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}
+
+# Iceland, 930-1262 (MED-30)
+mrr_proclaim_iceland_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+	ai_check_interval = 24
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		culture = {
+			OR = {
+				this = culture:icelandic
+				any_parent_culture_or_above = { this = culture:icelandic }
+				this = culture:norse
+				any_parent_culture_or_above = { this = culture:norse }
+				this = culture:norwegian
+				any_parent_culture_or_above = { this = culture:norwegian }
+			}
+		}
+		any_sub_realm_county = {
+			OR = {
+				this = title:c_vestisland
+				this = title:c_nordrland
+				this = title:c_austisland
+				this = title:c_sudurland
+			}
+		}
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_iceland_decision
+			}
+		}
+		NOT = { exists = title:d_mrr_iceland.holder }
+	}
+
+	is_valid = {
+		is_independent_ruler = yes
+		has_realm_law = republic_tier_duchy
+		prestige_level >= 2
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+		capital_county = {
+			OR = {
+				this = title:c_vestisland
+				this = title:c_nordrland
+				this = title:c_austisland
+				this = title:c_sudurland
+			}
+		}
+		completely_controls = title:d_iceland
+		capital_county = { popular_opinion >= 30 }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+			at_war = no
+		}
+	}
+
+	cost = {
+		treasury_or_gold = 250
+		prestige = 250
+	}
+
+	effect = {
+		show_as_tooltip = {
+			mrr_proclaim_special_republic_effect = { TITLE = d_mrr_iceland }
+			capital_county = { add_county_modifier = mrr_iceland_capital_modifier }
+		}
+		trigger_event = mrr_title_events.0005
+		hidden_effect = {
+			add_to_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_iceland_decision
+			}
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}
+
+# Frisia, c. 1101-1498 (MED-31)
+mrr_proclaim_frisia_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+	ai_check_interval = 24
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		culture = {
+			OR = {
+				this = culture:frisian
+				any_parent_culture_or_above = { this = culture:frisian }
+			}
+		}
+		any_sub_realm_county = {
+			OR = {
+				this = title:c_dokkum
+				this = title:c_ostfriesland
+				this = title:c_ostringen
+				this = title:c_frisia
+			}
+		}
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_frisia_decision
+			}
+		}
+		NOT = { exists = title:d_mrr_frisia.holder }
+	}
+
+	is_valid = {
+		mrr_free_or_immediate_trigger = yes
+		has_realm_law = republic_tier_duchy
+		prestige_level >= 2
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+		capital_county = {
+			OR = {
+				this = title:c_dokkum
+				this = title:c_ostfriesland
+				this = title:c_ostringen
+				this = title:c_frisia
+			}
+		}
+		completely_controls = title:d_frisia
+		capital_county = { popular_opinion >= 30 }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+			at_war = no
+		}
+	}
+
+	cost = {
+		treasury_or_gold = 250
+		prestige = 250
+	}
+
+	effect = {
+		show_as_tooltip = {
+			mrr_proclaim_special_republic_effect = { TITLE = d_mrr_frisia }
+			capital_county = { add_county_modifier = mrr_frisia_capital_modifier }
+		}
+		trigger_event = mrr_title_events.0006
+		hidden_effect = {
+			add_to_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_frisia_decision
+			}
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}
+
+# Dithmarschen, 13th century-1559 (MED-32)
+mrr_proclaim_dithmarschen_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+	ai_check_interval = 24
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		culture = {
+			OR = {
+				this = culture:saxon
+				any_parent_culture_or_above = { this = culture:saxon }
+				this = culture:old_saxon
+				any_parent_culture_or_above = { this = culture:old_saxon }
+			}
+		}
+		any_sub_realm_county = { this = title:c_ditmarschen }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_dithmarschen_decision
+			}
+		}
+		NOT = { exists = title:d_mrr_dithmarschen.holder }
+	}
+
+	is_valid = {
+		mrr_free_or_immediate_trigger = yes
+		has_realm_law = republic_tier_duchy
+		has_realm_law = republic_type_popular
+		prestige_level >= 2
+		culture = { has_cultural_era_or_later = culture_era_high_medieval }
+		capital_county = title:c_ditmarschen
+		completely_controls = title:c_ditmarschen
+		capital_county = { popular_opinion >= 30 }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+			at_war = no
+		}
+	}
+
+	cost = {
+		treasury_or_gold = 250
+		prestige = 250
+	}
+
+	effect = {
+		show_as_tooltip = {
+			mrr_proclaim_special_republic_effect = { TITLE = d_mrr_dithmarschen }
+			capital_county = { add_county_modifier = mrr_dithmarschen_capital_modifier }
+		}
+		trigger_event = mrr_title_events.0007
+		hidden_effect = {
+			add_to_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_dithmarschen_decision
+			}
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}
+
+# Cordoba under Abu al-Hazm, 1031 (MED-52)
+mrr_proclaim_cordoba_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+	ai_check_interval = 24
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		culture = {
+			OR = {
+				this = culture:andalusian
+				any_parent_culture_or_above = { this = culture:andalusian }
+			}
+		}
+		faith = {
+			religion_tag = islam_religion
+		}
+		any_sub_realm_county = { this = title:c_cordoba }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_cordoba_decision
+			}
+		}
+		NOT = { exists = title:d_mrr_cordoba.holder }
+	}
+
+	is_valid = {
+		is_independent_ruler = yes
+		has_realm_law = republic_tier_duchy
+		prestige_level >= 2
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+		capital_county = title:c_cordoba
+		completely_controls = title:d_cordoba
+		capital_county = { popular_opinion >= 30 }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+			at_war = no
+		}
+	}
+
+	cost = {
+		treasury_or_gold = 250
+		prestige = 250
+	}
+
+	effect = {
+		show_as_tooltip = {
+			mrr_proclaim_special_republic_effect = { TITLE = d_mrr_cordoba }
+			capital_county = { add_county_modifier = mrr_cordoba_capital_modifier }
+		}
+		trigger_event = mrr_title_events.0008
+		hidden_effect = {
+			add_to_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_cordoba_decision
+			}
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}
+
+# Qarmatians of Bahrayn, 899-1077 (MED-53)
+mrr_proclaim_ahsa_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+	ai_check_interval = 24
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		culture = {
+			has_cultural_pillar = heritage_arabic
+		}
+		faith = faith:qarmatian
+		any_sub_realm_county = {
+			OR = {
+				this = title:c_al-hasa
+				this = title:c_dhafra
+				this = title:c_uqayr
+				this = title:c_yabrin
+			}
+		}
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_ahsa_decision
+			}
+		}
+		NOT = { exists = title:d_mrr_ahsa.holder }
+	}
+
+	is_valid = {
+		is_independent_ruler = yes
+		has_realm_law = republic_tier_duchy
+		prestige_level >= 2
+		culture = { has_cultural_era_or_later = culture_era_early_medieval }
+		capital_county = {
+			OR = {
+				this = title:c_al-hasa
+				this = title:c_dhafra
+				this = title:c_uqayr
+				this = title:c_yabrin
+			}
+		}
+		completely_controls = title:d_al-hasa
+		completely_controls = title:d_bahrain
+		capital_county = { popular_opinion >= 30 }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+			at_war = no
+		}
+	}
+
+	cost = {
+		treasury_or_gold = 250
+		prestige = 250
+	}
+
+	effect = {
+		show_as_tooltip = {
+			mrr_proclaim_special_republic_effect = { TITLE = d_mrr_ahsa }
+			capital_county = { add_county_modifier = mrr_ahsa_capital_modifier }
+		}
+		trigger_event = mrr_title_events.0009
+		hidden_effect = {
+			add_to_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_mrr_proclaim_ahsa_decision
+			}
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}

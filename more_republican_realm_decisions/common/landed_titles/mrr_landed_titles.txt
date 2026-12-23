@@ -1,0 +1,219 @@
+﻿# Special republic titles. They can only be created through their decision.
+# They hold no de jure land and never gain any: a republic's title must be purely titular
+# (see gdp_is_republic_title_trigger in vanilla), so drift is disabled.
+
+# Milan, 1447-1450 (MED-13)
+k_mrr_ambrosian = {
+	color = { 196 30 58 }
+	dlc_feature = silk_and_silver
+	definite_form = yes
+	can_be_named_after_dynasty = no
+
+	capital = c_lombardia
+
+	no_automatic_claims = yes
+	de_jure_drift_disabled = yes
+	ignore_titularity_for_title_weighting = yes
+
+	can_create = {
+		custom_tooltip = {
+			text = mrr_title_only_by_decision_tt
+			always = no
+		}
+	}
+	can_create_on_partition = {
+		always = no
+	}
+}
+
+# Florence, 1115-1532 (MED-09)
+k_mrr_florence = {
+	color = { 214 60 48 }
+	dlc_feature = silk_and_silver
+	definite_form = yes
+	can_be_named_after_dynasty = no
+
+	capital = c_firenze
+
+	no_automatic_claims = yes
+	de_jure_drift_disabled = yes
+	ignore_titularity_for_title_weighting = yes
+
+	can_create = {
+		custom_tooltip = {
+			text = mrr_title_only_by_decision_tt
+			always = no
+		}
+	}
+	can_create_on_partition = {
+		always = no
+	}
+}
+
+# Novgorod, 1136-1478 (MED-24)
+k_mrr_novgorod = {
+	color = { 40 90 160 }
+	dlc_feature = silk_and_silver
+	definite_form = yes
+	can_be_named_after_dynasty = no
+
+	capital = c_novgorod
+
+	no_automatic_claims = yes
+	de_jure_drift_disabled = yes
+	ignore_titularity_for_title_weighting = yes
+
+	can_create = {
+		custom_tooltip = {
+			text = mrr_title_only_by_decision_tt
+			always = no
+		}
+	}
+	can_create_on_partition = {
+		always = no
+	}
+}
+
+# Vajji and the Licchavis, 6th-5th century BC (ANC-10)
+k_mrr_vajji = {
+	color = { 230 140 30 }
+	dlc_feature = silk_and_silver
+	definite_form = yes
+	can_be_named_after_dynasty = no
+
+	capital = c_mithila
+
+	no_automatic_claims = yes
+	de_jure_drift_disabled = yes
+	ignore_titularity_for_title_weighting = yes
+
+	can_create = {
+		custom_tooltip = {
+			text = mrr_title_only_by_decision_tt
+			always = no
+		}
+	}
+	can_create_on_partition = {
+		always = no
+	}
+}
+
+# Iceland, 930-1262 (MED-30)
+d_mrr_iceland = {
+	color = { 90 150 200 }
+	dlc_feature = silk_and_silver
+	definite_form = yes
+	can_be_named_after_dynasty = no
+
+	capital = c_sudurland
+
+	no_automatic_claims = yes
+	de_jure_drift_disabled = yes
+	ignore_titularity_for_title_weighting = yes
+
+	can_create = {
+		custom_tooltip = {
+			text = mrr_title_only_by_decision_tt
+			always = no
+		}
+	}
+	can_create_on_partition = {
+		always = no
+	}
+}
+
+# Frisia, c. 1101-1498 (MED-31)
+d_mrr_frisia = {
+	color = { 60 110 190 }
+	dlc_feature = silk_and_silver
+	definite_form = yes
+	can_be_named_after_dynasty = no
+
+	capital = c_dokkum
+
+	no_automatic_claims = yes
+	de_jure_drift_disabled = yes
+	ignore_titularity_for_title_weighting = yes
+
+	can_create = {
+		custom_tooltip = {
+			text = mrr_title_only_by_decision_tt
+			always = no
+		}
+	}
+	can_create_on_partition = {
+		always = no
+	}
+}
+
+# Dithmarschen, 13th century-1559 (MED-32)
+d_mrr_dithmarschen = {
+	color = { 150 40 40 }
+	dlc_feature = silk_and_silver
+	definite_form = yes
+	can_be_named_after_dynasty = no
+
+	capital = c_ditmarschen
+
+	no_automatic_claims = yes
+	de_jure_drift_disabled = yes
+	ignore_titularity_for_title_weighting = yes
+
+	can_create = {
+		custom_tooltip = {
+			text = mrr_title_only_by_decision_tt
+			always = no
+		}
+	}
+	can_create_on_partition = {
+		always = no
+	}
+}
+
+# Cordoba under Abu al-Hazm, 1031 (MED-52)
+d_mrr_cordoba = {
+	color = { 50 130 80 }
+	dlc_feature = silk_and_silver
+	definite_form = yes
+	can_be_named_after_dynasty = no
+
+	capital = c_cordoba
+
+	no_automatic_claims = yes
+	de_jure_drift_disabled = yes
+	ignore_titularity_for_title_weighting = yes
+
+	can_create = {
+		custom_tooltip = {
+			text = mrr_title_only_by_decision_tt
+			always = no
+		}
+	}
+	can_create_on_partition = {
+		always = no
+	}
+}
+
+# Qarmatians of Bahrayn, 899-1077 (MED-53)
+d_mrr_ahsa = {
+	color = { 170 150 90 }
+	dlc_feature = silk_and_silver
+	definite_form = yes
+	can_be_named_after_dynasty = no
+
+	capital = c_al-hasa
+
+	no_automatic_claims = yes
+	de_jure_drift_disabled = yes
+	ignore_titularity_for_title_weighting = yes
+
+	can_create = {
+		custom_tooltip = {
+			text = mrr_title_only_by_decision_tt
+			always = no
+		}
+	}
+	can_create_on_partition = {
+		always = no
+	}
+}

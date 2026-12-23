@@ -1,0 +1,72 @@
+# More Republican Realm Decisions
+
+A Crusader Kings III mod that gives republics new decisions, and nine historical republics to proclaim.
+
+- **Game version:** 1.21
+- **Requires:** the Silk & Silver expansion. Without it, no decision appears.
+- **Status:** not yet run in the game. See [Testing](#testing).
+
+## Install
+
+Copy `more_republican_realm_decisions/` and `more_republican_realm_decisions.mod` into `Documents/Paradox Interactive/Crusader Kings III/mod/`, then enable the mod in the launcher.
+
+## Institutions
+
+All need you to be the elected head of a republic of duchy tier or higher. Where the Assembly votes on decrees, enough members must also have a non-negative opinion of you for most of them; the share follows your Approval Threshold law.
+
+| Decision | Who can take it | Main effect |
+|---|---|---|
+| Close the Great Council | Latin heritage or Republican Legacy | Patrician Assembly; trade up, popular opinion down for 25 years |
+| Enact the Ordinances of Justice | Latin heritage or Republican Legacy, with Guilds | Opens the Assembly; people pleased, patricians angry |
+| Summon a Foreign Podestà | Latin heritage or Republican Legacy | A hired magistrate, who may not want to leave |
+| Establish the Council of Ten | Latin heritage or Republican Legacy, kingdom tier or higher | Protection from schemes; later the Ten bring you a name |
+| Redeem the Serfs | Christian; Latin, Frankish, Central Germanic or Iberian heritage, with Manorialism | Large payment for prosperity; feudal neighbors disapprove |
+| Found a Public Bank | Latin heritage, Republican Legacy or Catalan, with the third currency innovation | Commerce for 40 years; later the creditors call |
+| Ring the Veche Bell | East Slavic heritage | Levies and unity, or a brawl |
+| Elect by the Pot | Dravidian heritage; Hindu, Buddhist or Jain | Five-year terms, honest committees |
+| Recite the Law | North Germanic heritage, Learning 8 | Vassal opinion, less tyranny |
+| Convene the Council of Elders | Muslim; Arabic, Berber or Somali heritage, or Andalusian | Clergy and Assembly opinion, piety |
+
+## Special republics
+
+Each can be proclaimed once per campaign, only by decision. You must already hold the matching republic tier law, be at peace, and have your capital in the right place with at least 30 popular opinion. The new title replaces your old one at the same tier, and your capital gains a permanent modifier.
+
+| Title | Tier | Culture and faith | Complete control of | Prestige level | Era |
+|---|---|---|---|---|---|
+| Golden Ambrosian Republic | Kingdom | Lombard, Cisalpine or Italian; Christian | Lombardia | 3 | High Medieval |
+| Florentine Republic | Kingdom | Italian, Cisalpine or Lombard; Christian | Toscana, Pisa | 3 | High Medieval |
+| Lord Novgorod the Great | Kingdom | East Slavic | Novgorod, Vepsia | 3 | Early Medieval |
+| Vajji Confederacy | Kingdom | Indo-Aryan; Buddhist, Jain or Hindu | Tirabhukti, Magadha | 4 | Early Medieval |
+| Icelandic Commonwealth | Duchy | Icelandic, Norse or Norwegian | Iceland | 2 | Early Medieval |
+| Frisian Freedom | Duchy | Frisian | Frisia | 2 | Early Medieval |
+| Dithmarschen | Duchy | Saxon or Old Saxon | Dithmarschen (county), and a Popular Republic | 2 | High Medieval |
+| Republic of Córdoba | Duchy | Andalusian; Muslim | Córdoba | 2 | Early Medieval |
+| Republic of al-Ahsa | Duchy | Arabic heritage; Qarmatian | al-Hasa, Bahrain | 2 | Early Medieval |
+
+Cultures descended from those named also qualify. All must be independent, except the Frisian Freedom and Dithmarschen, which may also answer directly to an independent liege of higher rank, as they did to the emperor.
+
+Venice, Genoa, Pisa, the Swiss Confederation, the Hanseatic League, the Lombard League and the Roman Republic are left out because the base game already has them.
+
+Design choices worth knowing:
+
+- The titles hold no de jure land, because the game only treats a title as a republic's if it has none.
+- An old title that has de jure land, or owns a trade monopoly, is kept rather than destroyed.
+- Raising a special duchy to kingdom tier through the normal tier law replaces it with a generic title, as the base game does with any republic.
+
+## Testing
+
+Checked without the game: every trigger, effect, law, title, culture, faith, innovation, modifier and icon used was compared with published 1.21 data, and the script was run through ck3-tiger. That tool only supports 1.19, so its reports on newer features were checked by hand.
+
+To check in the game, with `-debug_mode` and `error.log` open:
+
+1. Load the mod and confirm `error.log` has no line mentioning `mrr_`.
+2. Proclaim a special republic. Confirm your patrician families, title men-at-arms and Trade League membership all survive.
+3. Repeat as a league leader, and as the Frisian Freedom under the emperor.
+4. Look at the coats of arms and decision pictures.
+
+Step 2 matters most: the game's own code that dissolves patricians when a republic's title is lost was not fully visible, so the swap follows the order the base game uses.
+
+## Background
+
+- [Index of historical republics](docs/republics-index.md)
+- [What the base game already does](docs/ck3-republic-baseline.md)

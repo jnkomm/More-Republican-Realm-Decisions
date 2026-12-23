@@ -1,6 +1,6 @@
 # What CK3 already does with republics (patch 1.21)
 
-**Status: provisional.** The wiki, Paradox and ck3db sites could not be opened from the environment this was written in. Everything here comes from search-engine summaries of those pages (December 2026) and none of it was checked against game files.
+**Status:** the overview below comes from search-engine summaries (December 2026) and is only partly checked. The section on script keys was checked against published 1.21 game data.
 
 ## Key facts
 
@@ -35,21 +35,28 @@ ck3db lists 12 "Republic Decisions" and 14 "Republican Decrees". Only these name
 | Request Execution Approval | Assembly vote to execute |
 | Request Relief from Bankruptcy | Effect not found |
 
-## Scripting leads (unverified)
+## Script keys (checked against 1.21 data)
 
-- Vanilla republic decisions are reported to be in `gdp_republic_decisions.txt`.
-- 1.21 is reported to add `ai_approval` and `requires_approve` for decisions, which may be how Assembly votes attach to them, plus an `add_decision_cooldown` effect.
+Source: script bodies on ck3db.com and the script docs on the CK3 wiki, December 2026.
 
-## Needed from the game files
+| Purpose | Script |
+|---|---|
+| DLC check | `has_gdp_dlc_trigger = yes`; titles use `dlc_feature = silk_and_silver` |
+| Is a republic | `government_has_flag = government_is_republic` |
+| Is its elected ruler | `gdp_is_assembly_head_trigger = yes` |
+| Tier laws | `republic_tier_county`, `_duchy`, `_kingdom`, `_empire` |
+| Administration | `republic_type_communal`, `_civic`, `_popular`, `_maritime`, `_noble`, `_roman` |
+| Assembly structure | `republic_assembly_composition_patrician`, `_council`, `_general`, `_parliament`, `_communal`, `_roman_senate` |
+| Assembly members | `any_full_assembly_member`, `every_full_assembly_member` (from a title) |
+| Refresh the Assembly | `update_assembly = yes` |
 
-From a 1.21.x install, under `Crusader Kings III/game/`:
+Rules that shape the mod:
 
-1. `common/decisions/`: the republic and decree files, for the full vanilla list and house style
-2. `common/governments/`: the exact republic government key
-3. `common/laws/`: administration, assembly and tier law keys
-4. `common/scripted_triggers/` and `common/scripted_effects/`: republic files
-5. `events/`: the republic event files
+- A republic's title must be purely titular (`gdp_is_republic_title_trigger`).
+- A tier law is only kept while the ruler's highest title has the same tier.
+- Fixed term lengths are only kept under a succession law that uses terms, so not for a despot.
+- 1.21 renamed county opinion to popular opinion, and development to prosperity.
 
-## Open design question
+## Decision taken
 
-If the mod relies on Silk & Silver features, players need the DLC. The alternative is a smaller set of decisions that also works without it, which is only possible if non-DLC rulers can hold a republic government at all. That is unconfirmed.
+The mod requires Silk & Silver.

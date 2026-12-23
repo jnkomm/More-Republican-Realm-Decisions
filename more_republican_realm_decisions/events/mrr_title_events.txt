@@ -1,0 +1,220 @@
+﻿namespace = mrr_title_events
+
+# Golden Ambrosian Republic
+mrr_title_events.0001 = {
+	type = character_event
+	title = mrr_title_events.0001.t
+	desc = mrr_title_events.0001.desc
+	theme = realm
+	left_portrait = {
+		character = root
+		animation = personality_bold
+	}
+
+	immediate = {
+		mrr_proclaim_special_republic_effect = { TITLE = k_mrr_ambrosian }
+		capital_county = { add_county_modifier = mrr_ambrosian_capital_modifier }
+		mrr_notify_neighbors_of_special_republic_effect = yes
+	}
+
+	option = {
+		name = mrr_title_events.0001.a
+	}
+}
+
+# Florentine Republic
+mrr_title_events.0002 = {
+	type = character_event
+	title = mrr_title_events.0002.t
+	desc = mrr_title_events.0002.desc
+	theme = realm
+	left_portrait = {
+		character = root
+		animation = personality_bold
+	}
+
+	immediate = {
+		mrr_proclaim_special_republic_effect = { TITLE = k_mrr_florence }
+		capital_county = { add_county_modifier = mrr_florence_capital_modifier }
+		mrr_notify_neighbors_of_special_republic_effect = yes
+	}
+
+	option = {
+		name = mrr_title_events.0002.a
+	}
+}
+
+# Lord Novgorod the Great
+mrr_title_events.0003 = {
+	type = character_event
+	title = mrr_title_events.0003.t
+	desc = mrr_title_events.0003.desc
+	theme = realm
+	left_portrait = {
+		character = root
+		animation = personality_bold
+	}
+
+	immediate = {
+		mrr_proclaim_special_republic_effect = { TITLE = k_mrr_novgorod }
+		capital_county = { add_county_modifier = mrr_novgorod_capital_modifier }
+		mrr_notify_neighbors_of_special_republic_effect = yes
+	}
+
+	option = {
+		name = mrr_title_events.0003.a
+	}
+}
+
+# Vajji Confederacy
+mrr_title_events.0004 = {
+	type = character_event
+	title = mrr_title_events.0004.t
+	desc = mrr_title_events.0004.desc
+	theme = realm
+	left_portrait = {
+		character = root
+		animation = personality_bold
+	}
+
+	immediate = {
+		mrr_proclaim_special_republic_effect = { TITLE = k_mrr_vajji }
+		capital_county = { add_county_modifier = mrr_vajji_capital_modifier }
+		mrr_notify_neighbors_of_special_republic_effect = yes
+	}
+
+	option = {
+		name = mrr_title_events.0004.a
+	}
+}
+
+# Icelandic Commonwealth
+mrr_title_events.0005 = {
+	type = character_event
+	title = mrr_title_events.0005.t
+	desc = mrr_title_events.0005.desc
+	theme = realm
+	left_portrait = {
+		character = root
+		animation = personality_bold
+	}
+
+	immediate = {
+		mrr_proclaim_special_republic_effect = { TITLE = d_mrr_iceland }
+		capital_county = { add_county_modifier = mrr_iceland_capital_modifier }
+		mrr_notify_neighbors_of_special_republic_effect = yes
+	}
+
+	option = {
+		name = mrr_title_events.0005.a
+	}
+}
+
+# Frisian Freedom
+mrr_title_events.0006 = {
+	type = character_event
+	title = mrr_title_events.0006.t
+	desc = mrr_title_events.0006.desc
+	theme = realm
+	left_portrait = {
+		character = root
+		animation = personality_bold
+	}
+
+	immediate = {
+		mrr_proclaim_special_republic_effect = { TITLE = d_mrr_frisia }
+		capital_county = { add_county_modifier = mrr_frisia_capital_modifier }
+		mrr_notify_neighbors_of_special_republic_effect = yes
+	}
+
+	option = {
+		name = mrr_title_events.0006.a
+	}
+}
+
+# Dithmarschen
+mrr_title_events.0007 = {
+	type = character_event
+	title = mrr_title_events.0007.t
+	desc = mrr_title_events.0007.desc
+	theme = realm
+	left_portrait = {
+		character = root
+		animation = personality_bold
+	}
+
+	immediate = {
+		mrr_proclaim_special_republic_effect = { TITLE = d_mrr_dithmarschen }
+		capital_county = { add_county_modifier = mrr_dithmarschen_capital_modifier }
+		mrr_notify_neighbors_of_special_republic_effect = yes
+	}
+
+	option = {
+		name = mrr_title_events.0007.a
+	}
+}
+
+# Republic of Córdoba
+mrr_title_events.0008 = {
+	type = character_event
+	title = mrr_title_events.0008.t
+	desc = mrr_title_events.0008.desc
+	theme = realm
+	left_portrait = {
+		character = root
+		animation = personality_bold
+	}
+
+	immediate = {
+		mrr_proclaim_special_republic_effect = { TITLE = d_mrr_cordoba }
+		capital_county = { add_county_modifier = mrr_cordoba_capital_modifier }
+		mrr_notify_neighbors_of_special_republic_effect = yes
+	}
+
+	option = {
+		name = mrr_title_events.0008.a
+	}
+}
+
+# Republic of al-Ahsa
+mrr_title_events.0009 = {
+	type = character_event
+	title = mrr_title_events.0009.t
+	desc = mrr_title_events.0009.desc
+	theme = realm
+	left_portrait = {
+		character = root
+		animation = personality_bold
+	}
+
+	immediate = {
+		mrr_proclaim_special_republic_effect = { TITLE = d_mrr_ahsa }
+		capital_county = { add_county_modifier = mrr_ahsa_capital_modifier }
+		mrr_notify_neighbors_of_special_republic_effect = yes
+	}
+
+	option = {
+		name = mrr_title_events.0009.a
+	}
+}
+
+# News reaches a neighboring player
+mrr_title_events.0100 = {
+	type = character_event
+	title = mrr_title_events.0100.t
+	desc = mrr_title_events.0100.desc
+	theme = diplomacy
+	left_portrait = {
+		character = scope:mrr_founder
+		animation = personality_bold
+	}
+
+	trigger = {
+		exists = scope:mrr_founder
+		exists = scope:mrr_new_title
+	}
+
+	option = {
+		name = mrr_title_events.0100.a
+	}
+}

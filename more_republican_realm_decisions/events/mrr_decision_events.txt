@@ -1,0 +1,301 @@
+﻿namespace = mrr_decision_events
+
+# 0010-0011  The podesta
+# 0020       The Council of Ten brings a name
+# 0030       The bank's creditors
+
+# The podesta arrives
+mrr_decision_events.0010 = {
+	type = character_event
+	title = mrr_decision_events.0010.t
+	desc = mrr_decision_events.0010.desc
+	theme = stewardship
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+	right_portrait = {
+		character = scope:mrr_podesta
+		animation = personality_honorable
+	}
+
+	trigger = {
+		exists = scope:mrr_podesta
+	}
+
+	immediate = {
+		trigger_event = {
+			id = mrr_decision_events.0011
+			years = 3
+		}
+	}
+
+	# Full powers
+	option = {
+		name = mrr_decision_events.0010.a
+		add_character_modifier = {
+			modifier = mrr_podesta_full_powers_modifier
+			years = 4
+		}
+		mrr_assembly_opinion_effect = { MODIFIER = mrr_impartial_podesta_opinion }
+		ai_chance = {
+			base = 50
+			modifier = {
+				add = 30
+				has_trait = trusting
+			}
+		}
+	}
+
+	# Bound by the statutes
+	option = {
+		name = mrr_decision_events.0010.b
+		add_character_modifier = {
+			modifier = mrr_podesta_limited_powers_modifier
+			years = 4
+		}
+		ai_chance = {
+			base = 50
+			modifier = {
+				add = 30
+				has_trait = paranoid
+			}
+		}
+	}
+}
+
+# The podesta's term is over
+mrr_decision_events.0011 = {
+	type = character_event
+	title = mrr_decision_events.0011.t
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = { has_character_modifier = mrr_podesta_full_powers_modifier }
+				desc = mrr_decision_events.0011.desc_full
+			}
+			desc = mrr_decision_events.0011.desc
+		}
+	}
+	theme = stewardship
+	left_portrait = {
+		character = root
+		animation = thinking
+	}
+	right_portrait = {
+		character = scope:mrr_podesta
+		animation = personality_honorable
+	}
+
+	trigger = {
+		government_has_flag = government_is_republic
+		gdp_is_assembly_head_trigger = yes
+		scope:mrr_podesta ?= {
+			is_alive = yes
+			is_courtier_of = root
+		}
+		OR = {
+			has_character_modifier = mrr_podesta_full_powers_modifier
+			has_character_modifier = mrr_podesta_limited_powers_modifier
+		}
+	}
+
+	# Thanks and farewell. With full powers, the podesta may need persuading
+	option = {
+		name = mrr_decision_events.0011.a
+		if = {
+			limit = { has_character_modifier = mrr_podesta_full_powers_modifier }
+			random_list = {
+				60 = {
+					desc = mrr_podesta_leaves
+					capital_county = { add_popular_opinion = 10 }
+				}
+				40 = {
+					desc = mrr_podesta_refuses
+					remove_treasury_or_gold = 100
+					capital_county = { add_popular_opinion = -15 }
+					add_stress = 15
+				}
+			}
+			remove_character_modifier = mrr_podesta_full_powers_modifier
+		}
+		else = {
+			remove_character_modifier = mrr_podesta_limited_powers_modifier
+			capital_county = { add_popular_opinion = 10 }
+		}
+		scope:mrr_podesta = { move_to_pool = yes }
+		ai_chance = { base = 75 }
+	}
+
+	# One more term
+	option = {
+		name = mrr_decision_events.0011.b
+		if = {
+			limit = { has_character_modifier = mrr_podesta_full_powers_modifier }
+			remove_character_modifier = mrr_podesta_full_powers_modifier
+			add_character_modifier = {
+				modifier = mrr_podesta_full_powers_modifier
+				years = 5
+			}
+		}
+		else = {
+			remove_character_modifier = mrr_podesta_limited_powers_modifier
+			add_character_modifier = {
+				modifier = mrr_podesta_limited_powers_modifier
+				years = 5
+			}
+		}
+		hidden_effect = {
+			trigger_event = {
+				id = mrr_decision_events.0011
+				years = 4
+			}
+		}
+		mrr_assembly_opinion_effect = { MODIFIER = mrr_overmighty_podesta_opinion }
+		ai_chance = { base = 25 }
+	}
+}
+
+# The Ten bring a name
+mrr_decision_events.0020 = {
+	type = character_event
+	title = mrr_decision_events.0020.t
+	desc = mrr_decision_events.0020.desc
+	theme = intrigue
+	override_background = { reference = council_chamber }
+	left_portrait = {
+		character = root
+		animation = thinking
+	}
+	right_portrait = {
+		character = scope:mrr_accused
+		animation = worry
+	}
+
+	trigger = {
+		has_character_modifier = mrr_council_of_ten_modifier
+		gdp_is_assembly_head_trigger = yes
+		primary_title = {
+			any_full_assembly_member = {
+				this != root
+				is_ai = yes
+			}
+		}
+	}
+
+	immediate = {
+		primary_title = {
+			random_full_assembly_member = {
+				limit = {
+					this != root
+					is_ai = yes
+				}
+				save_scope_as = mrr_accused
+			}
+		}
+	}
+
+	# Let the Ten proceed
+	option = {
+		name = mrr_decision_events.0020.a
+		add_dread = 20
+		scope:mrr_accused = {
+			add_prestige = -500
+			add_opinion = {
+				target = root
+				modifier = mrr_accused_by_the_ten_opinion
+			}
+		}
+		capital_county = { add_popular_opinion = -10 }
+		stress_impact = {
+			compassionate = 20
+			just = 20
+		}
+		ai_chance = {
+			base = 40
+			ai_value_modifier = {
+				ai_compassion = -0.5
+			}
+		}
+	}
+
+	# Quash it
+	option = {
+		name = mrr_decision_events.0020.b
+		add_prestige = -150
+		scope:mrr_accused = {
+			add_opinion = {
+				target = root
+				modifier = mrr_protected_from_the_ten_opinion
+			}
+		}
+		ai_chance = {
+			base = 40
+			ai_value_modifier = {
+				ai_compassion = 0.5
+			}
+		}
+	}
+
+	# Burn the file and abolish the Ten
+	option = {
+		name = mrr_decision_events.0020.c
+		remove_character_modifier = mrr_council_of_ten_modifier
+		capital_county = { add_popular_opinion = 20 }
+		stress_impact = {
+			paranoid = 20
+		}
+		ai_chance = { base = 10 }
+	}
+}
+
+# The creditors of the public bank
+mrr_decision_events.0030 = {
+	type = character_event
+	title = mrr_decision_events.0030.t
+	desc = mrr_decision_events.0030.desc
+	theme = stewardship
+	override_background = { reference = council_chamber }
+	left_portrait = {
+		character = root
+		animation = stress
+	}
+
+	trigger = {
+		government_has_flag = government_is_republic
+		gdp_is_assembly_head_trigger = yes
+		capital_county ?= { has_county_modifier = mrr_public_bank_modifier }
+	}
+
+	# Pay what is owed
+	option = {
+		name = mrr_decision_events.0030.a
+		trigger = { treasury_or_gold >= 200 }
+		remove_treasury_or_gold = 200
+		add_prestige = 150
+		ai_chance = { base = 60 }
+	}
+
+	# Grant them the customs
+	option = {
+		name = mrr_decision_events.0030.b
+		capital_county = {
+			add_county_modifier = {
+				modifier = mrr_bank_concessions_modifier
+				years = 10
+			}
+		}
+		ai_chance = { base = 35 }
+	}
+
+	# Default
+	option = {
+		name = mrr_decision_events.0030.c
+		capital_county = {
+			remove_county_modifier = mrr_public_bank_modifier
+			add_popular_opinion = -30
+		}
+		add_prestige = -300
+		ai_chance = { base = 5 }
+	}
+}

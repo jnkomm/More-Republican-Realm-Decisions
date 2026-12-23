@@ -1,0 +1,678 @@
+﻿# Institutions a sitting republic can adopt. Each is limited to the cultures that historically used it.
+# References such as MED-01 point to docs/republics-index.md
+
+# Venice, 1297 (MED-01)
+mrr_close_great_council_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = mrr_republic
+	ai_check_interval = 36
+	cooldown = { years = 25 }
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		mrr_latin_republican_culture_trigger = yes
+		NOT = { capital_county = { has_county_modifier = mrr_closed_council_modifier } }
+	}
+
+	is_valid = {
+		NOT = { has_realm_law = republic_type_popular }
+		NOT = { has_realm_law = republic_assembly_composition_roman_senate }
+		custom_tooltip = {
+			text = mrr_no_ordinances_tt
+			NOT = { capital_county = { has_county_modifier = mrr_ordinances_of_justice_modifier } }
+		}
+		mrr_assembly_backs_ruler_trigger = yes
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+		}
+	}
+
+	cost = {
+		prestige = 750
+	}
+
+	effect = {
+		if = {
+			limit = { NOT = { has_realm_law = republic_assembly_composition_patrician } }
+			add_realm_law_skip_effects = republic_assembly_composition_patrician
+		}
+		capital_county = {
+			add_county_modifier = {
+				modifier = mrr_closed_council_modifier
+				years = 25
+			}
+			add_popular_opinion = -25
+		}
+		hidden_effect = { update_assembly = yes }
+		mrr_assembly_opinion_effect = { MODIFIER = mrr_closed_council_opinion }
+	}
+
+	ai_potential = {
+		capital_county = { popular_opinion >= 40 }
+	}
+
+	ai_will_do = {
+		base = 10
+		modifier = {
+			add = 20
+			has_trait = greedy
+		}
+		modifier = {
+			add = -10
+			has_trait = compassionate
+		}
+	}
+}
+
+# Florence, 1293 (MED-09)
+mrr_ordinances_of_justice_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = mrr_republic
+	ai_check_interval = 36
+	cooldown = { years = 25 }
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		mrr_latin_republican_culture_trigger = yes
+		NOT = { capital_county = { has_county_modifier = mrr_ordinances_of_justice_modifier } }
+	}
+
+	is_valid = {
+		culture = { has_innovation = innovation_guilds }
+		NOT = { has_realm_law = republic_type_noble }
+		NOT = { has_realm_law = republic_assembly_composition_roman_senate }
+		custom_tooltip = {
+			text = mrr_no_closed_council_tt
+			NOT = { capital_county = { has_county_modifier = mrr_closed_council_modifier } }
+		}
+		capital_county = { popular_opinion >= 30 }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+		}
+	}
+
+	cost = {
+		prestige = 500
+	}
+
+	effect = {
+		if = {
+			limit = {
+				NOR = {
+					has_realm_law = republic_assembly_composition_general
+					has_realm_law = republic_assembly_composition_parliament
+				}
+			}
+			add_realm_law_skip_effects = republic_assembly_composition_general
+		}
+		capital_county = {
+			add_county_modifier = {
+				modifier = mrr_ordinances_of_justice_modifier
+				years = 20
+			}
+			add_popular_opinion = 25
+		}
+		hidden_effect = { update_assembly = yes }
+		mrr_assembly_opinion_effect = { MODIFIER = mrr_ordinances_opinion }
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 5
+		modifier = {
+			add = 20
+			has_trait = just
+		}
+		modifier = {
+			add = -10
+			has_trait = greedy
+		}
+	}
+}
+
+# Italian communes and Genoa, 12th-13th century (MED-02, MED-17)
+mrr_summon_foreign_podesta_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = mrr_republic
+	ai_check_interval = 36
+	cooldown = { years = 10 }
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		mrr_latin_republican_culture_trigger = yes
+		NOR = {
+			has_character_modifier = mrr_podesta_full_powers_modifier
+			has_character_modifier = mrr_podesta_limited_powers_modifier
+		}
+	}
+
+	is_valid = {
+		mrr_assembly_backs_ruler_trigger = yes
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+		}
+	}
+
+	cost = {
+		treasury_or_gold = 150
+	}
+
+	effect = {
+		custom_tooltip = mrr_summon_foreign_podesta_effect_tt
+		hidden_effect = {
+			create_character = {
+				employer = root
+				age = { 35 55 }
+				gender_female_chance = root_faith_dominant_gender_female_chance
+				culture = root.culture
+				faith = root.faith
+				dynasty = none
+				random_traits = yes
+				trait = education_stewardship_3
+				stewardship = { 12 18 }
+				save_scope_as = mrr_podesta
+			}
+		}
+		trigger_event = mrr_decision_events.0010
+	}
+
+	ai_potential = {
+		treasury_or_gold >= 300
+	}
+
+	ai_will_do = {
+		base = 10
+		modifier = {
+			add = 20
+			primary_title = {
+				any_full_assembly_member = {
+					opinion = {
+						target = root
+						value < 0
+					}
+				}
+			}
+		}
+	}
+}
+
+# Venice, 1310 (MED-01)
+mrr_council_of_ten_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = mrr_republic
+	ai_check_interval = 36
+	cooldown = { years = 10 }
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		mrr_latin_republican_culture_trigger = yes
+		NOT = { has_character_modifier = mrr_council_of_ten_modifier }
+	}
+
+	is_valid = {
+		OR = {
+			has_realm_law = republic_tier_kingdom
+			has_realm_law = republic_tier_empire
+		}
+		NOT = { has_realm_law = republic_type_popular }
+		mrr_assembly_backs_ruler_trigger = yes
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+		}
+	}
+
+	cost = {
+		prestige = 500
+	}
+
+	effect = {
+		add_character_modifier = {
+			modifier = mrr_council_of_ten_modifier
+			years = 10
+		}
+		add_dread = 20
+		custom_tooltip = mrr_council_of_ten_effect_tt
+		hidden_effect = {
+			trigger_event = {
+				id = mrr_decision_events.0020
+				years = { 2 5 }
+			}
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 5
+		modifier = {
+			add = 30
+			has_trait = paranoid
+		}
+		modifier = {
+			add = -20
+			has_trait = trusting
+		}
+	}
+}
+
+# Bologna, 1256-57 (MED-15)
+mrr_redeem_serfs_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = mrr_republic
+	ai_check_interval = 36
+	cooldown = { years = 50 }
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		culture = {
+			OR = {
+				has_cultural_pillar = heritage_latin
+				has_cultural_pillar = heritage_frankish
+				has_cultural_pillar = heritage_central_germanic
+				has_cultural_pillar = heritage_iberian
+			}
+		}
+		faith = { religion_tag = christianity_religion }
+	}
+
+	is_valid = {
+		culture = { has_innovation = innovation_manorialism }
+		capital_county = { NOT = { has_county_modifier = mrr_redeemed_serfs_modifier } }
+		mrr_assembly_backs_ruler_trigger = yes
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+		}
+	}
+
+	cost = {
+		treasury_or_gold = 500
+	}
+
+	effect = {
+		every_held_title = {
+			limit = { tier = tier_county }
+			custom = mrr_every_held_county
+			add_county_modifier = {
+				modifier = mrr_redeemed_serfs_modifier
+				years = 50
+			}
+			add_popular_opinion = 20
+		}
+		add_prestige = 500
+		save_scope_as = mrr_liberator
+		every_neighboring_and_across_water_top_liege_realm_owner = {
+			limit = { government_has_flag = government_is_feudal }
+			custom = mrr_every_neighboring_feudal_ruler
+			add_opinion = {
+				target = scope:mrr_liberator
+				modifier = mrr_freed_serfs_opinion
+			}
+		}
+	}
+
+	ai_potential = {
+		treasury_or_gold >= 900
+	}
+
+	ai_will_do = {
+		base = 5
+		modifier = {
+			add = 30
+			has_trait = compassionate
+		}
+		modifier = {
+			add = 10
+			has_trait = generous
+		}
+		modifier = {
+			factor = 0
+			has_trait = callous
+		}
+	}
+}
+
+# Genoa, 1407; compare the Taula de Canvi of Barcelona, 1401 (MED-02)
+mrr_found_public_bank_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = mrr_republic
+	ai_check_interval = 36
+	cooldown = { years = 40 }
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		culture = {
+			OR = {
+				has_cultural_tradition = tradition_republican_legacy
+				has_cultural_pillar = heritage_latin
+				this = culture:catalan
+				any_parent_culture_or_above = { this = culture:catalan }
+			}
+		}
+		NOT = { capital_county = { has_county_modifier = mrr_public_bank_modifier } }
+	}
+
+	is_valid = {
+		culture = { has_innovation = innovation_currency_03 }
+		capital_province = { province_size_level >= 4 }
+		mrr_assembly_backs_ruler_trigger = yes
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+		}
+	}
+
+	cost = {
+		treasury_or_gold = 600
+	}
+
+	effect = {
+		capital_county = {
+			add_county_modifier = {
+				modifier = mrr_public_bank_modifier
+				years = 40
+			}
+		}
+		custom_tooltip = mrr_found_public_bank_effect_tt
+		hidden_effect = {
+			trigger_event = {
+				id = mrr_decision_events.0030
+				years = { 4 7 }
+			}
+		}
+	}
+
+	ai_potential = {
+		treasury_or_gold >= 1000
+	}
+
+	ai_will_do = {
+		base = 15
+		modifier = {
+			add = 20
+			stewardship >= 14
+		}
+	}
+}
+
+# Novgorod and Pskov (MED-24, MED-25)
+mrr_ring_veche_bell_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = mrr_republic
+	ai_check_interval = 36
+	cooldown = { years = 10 }
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		culture = { has_cultural_pillar = heritage_east_slavic }
+	}
+
+	is_valid = {
+		capital_county = { popular_opinion >= 0 }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+		}
+	}
+
+	cost = {
+		prestige = 300
+	}
+
+	effect = {
+		random_list = {
+			70 = {
+				modifier = {
+					add = 20
+					diplomacy >= 12
+				}
+				desc = mrr_veche_agrees
+				add_character_modifier = {
+					modifier = mrr_veche_answered_modifier
+					years = 5
+				}
+				capital_county = { add_popular_opinion = 15 }
+			}
+			30 = {
+				desc = mrr_veche_brawls
+				capital_county = { add_popular_opinion = -15 }
+				add_stress = 15
+			}
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 10
+		modifier = {
+			add = 60
+			is_at_war = yes
+		}
+	}
+}
+
+# Uttaramerur, inscriptions of 919 and 921 (MED-60)
+mrr_pot_ballot_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_personal_religious.dds" }
+	decision_group_type = mrr_republic
+	ai_check_interval = 36
+	cooldown = { years = 10 }
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		culture = { has_cultural_pillar = heritage_dravidian }
+		faith = {
+			OR = {
+				religion_tag = hinduism_religion
+				religion_tag = buddhism_religion
+				religion_tag = jainism_religion
+			}
+		}
+		NOT = { has_character_modifier = mrr_pot_ballot_modifier }
+	}
+
+	is_valid = {
+		# Term length laws only hold under a succession that uses terms, i.e. not for a despot
+		custom_tooltip = {
+			text = mrr_uses_terms_tt
+			has_realm_law_flag = succession_uses_term_length
+		}
+		mrr_assembly_backs_ruler_trigger = yes
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+		}
+	}
+
+	cost = {
+		prestige = 400
+	}
+
+	effect = {
+		if = {
+			limit = { NOT = { has_realm_law = republic_assembly_term_length_1 } }
+			add_realm_law_skip_effects = republic_assembly_term_length_1
+		}
+		add_character_modifier = {
+			modifier = mrr_pot_ballot_modifier
+			years = 10
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 10
+		modifier = {
+			add = 20
+			has_trait = just
+		}
+		modifier = {
+			add = -10
+			has_trait = deceitful
+		}
+	}
+}
+
+# Iceland and Scandinavia (MED-30, MED-34)
+mrr_recite_law_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = mrr_republic
+	ai_check_interval = 36
+	cooldown = { years = 5 }
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		culture = { has_cultural_pillar = heritage_north_germanic }
+	}
+
+	is_valid = {
+		learning >= 8
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+		}
+	}
+
+	cost = {
+		prestige = 250
+	}
+
+	effect = {
+		if = {
+			limit = { learning >= 14 }
+			add_character_modifier = {
+				modifier = mrr_law_recited_well_modifier
+				years = 5
+			}
+		}
+		else = {
+			add_character_modifier = {
+				modifier = mrr_law_recited_modifier
+				years = 5
+			}
+		}
+		capital_county = { add_popular_opinion = 10 }
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 30
+	}
+}
+
+# Cordoba, al-Ahsa, the Mzab and the Somali coast (MED-52, 53, 56, 59)
+mrr_council_of_elders_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_personal_religious.dds" }
+	decision_group_type = mrr_republic
+	ai_check_interval = 36
+	cooldown = { years = 10 }
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		culture = {
+			OR = {
+				has_cultural_pillar = heritage_arabic
+				has_cultural_pillar = heritage_berber
+				has_cultural_pillar = heritage_somalian
+				this = culture:andalusian
+				any_parent_culture_or_above = { this = culture:andalusian }
+			}
+		}
+		faith = { religion_tag = islam_religion }
+		NOT = { has_character_modifier = mrr_council_of_elders_modifier }
+	}
+
+	is_valid = {
+		NOT = { has_realm_law = republic_assembly_authority_ceremonial }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+		}
+	}
+
+	cost = {
+		prestige = 300
+	}
+
+	effect = {
+		add_character_modifier = {
+			modifier = mrr_council_of_elders_modifier
+			years = 10
+		}
+		mrr_assembly_opinion_effect = { MODIFIER = mrr_heeded_elders_opinion }
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 15
+		modifier = {
+			add = 20
+			has_trait = humble
+		}
+		modifier = {
+			add = -10
+			has_trait = arrogant
+		}
+	}
+}
