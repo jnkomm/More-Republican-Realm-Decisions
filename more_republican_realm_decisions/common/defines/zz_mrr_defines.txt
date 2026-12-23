@@ -1,0 +1,6 @@
+﻿# Vanilla allows a holding 7 standard districts, which a World City capital already has, so any
+# further slot was lost. 7 + 1 cleared ground + 5 Capitol level 4 + 3 estates = 16.
+# This only raises the ceiling. No holding gains a slot from it.
+NProvince = {
+	MAX_DISTRICTS = 16
+}

@@ -157,7 +157,7 @@ The game allows one true resource district per county and gives mods no way to a
 
 ## Compatibility
 
-The mod replaces four holding types (castle, city, temple and temple citadel, in `common/holdings/zz_mrr_holdings.txt`) and one law (Roman Senate, in `common/laws/zz_mrr_republic_laws.txt`). Both are copies of version 1.21 with small additions. They need updating if a patch changes the originals, and may conflict with mods that change the same entries.
+The mod replaces four holding types (castle, city, temple and temple citadel, in `common/holdings/zz_mrr_holdings.txt`) and one law (Roman Senate, in `common/laws/zz_mrr_republic_laws.txt`). Both are copies of version 1.21 with small additions. It also raises the most standard districts a holding may have from 7 to 16 (`common/defines/zz_mrr_defines.txt`). The base game's limit equals what a World City capital already has, so without this the added slots do nothing. A mod that sets `MAX_DISTRICTS` lower will hide them again. Restart the game after installing, because it only reads this setting when it starts. They need updating if a patch changes the originals, and may conflict with mods that change the same entries.
 
 ## Testing
 
@@ -169,7 +169,7 @@ To check in the game, with `-debug_mode` and `error.log` open:
 2. Proclaim a special republic. Confirm your patrician families, title men-at-arms, trade monopolies and Trade League membership all survive.
 3. Repeat as a league leader, and as the Frisian Freedom under the emperor.
 4. Take Call for Republican Supremacy. Confirm the new hegemony is named a Supreme Republic, still leads the league and keeps its monopolies. Then let an election pass, and confirm the modifier moves to the new ruler and leaves the old one.
-5. Take Clear Ground for the Capitol. Confirm the Capitol District appears after a day or so with a building slot you can click and build in, including in a capital with a wonder, that it can be upgraded, that each level adds a district slot, and that Public Works Office makes construction faster, not slower.
+5. Take Clear Ground for the Capitol. Confirm the Capitol District appears after a day or so with a building slot you can click and build in, including in a capital with a wonder, that it can be upgraded, that each level adds a district slot beyond the usual seven, that all of them can be seen and clicked in the holding window, and that Public Works Office makes construction faster, not slower.
 6. Take Found an Entrepôt. Confirm the district appears at once, the warehouse you choose is built, its tooltip lists goods it resells, and the district can be upgraded.
 7. Take Expand Capitol Resources. Confirm you are asked three times, a day apart, that only the county's own goods are offered, that each estate produces its good, can be upgraded and has a building slot you can use, and that the shared buildings can be built in more than one estate.
 8. Form the Swiss Republic as a feudal duke. Confirm the founding event comes first, then the Swiss one, and that you hold a kingdom-tier republic.
