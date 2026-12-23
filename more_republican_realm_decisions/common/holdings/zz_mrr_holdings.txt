@@ -1,0 +1,307 @@
+﻿# Replaces four entries of vanilla's 00_holdings.txt (1.21). The game shows building slots only
+# for districts its holding type lists, so the mod's districts are added to the end of each list.
+# Their own can_construct_potential keeps them out of the build menu everywhere else.
+
+castle_holding = {
+	primary_district = castle_holding_district
+
+	districts = {
+		household_district
+
+		#Rural (shows at top when unlocked)
+		manor_houses_district
+		religious_community_district
+
+		#Economy
+		market_district
+		guild_district
+		port_district
+
+		#Urban 
+		entertainment_district
+		patrician_district
+		temple_district
+
+		#Fortifications/Control
+		walls_district
+		border_forts_district
+
+		#Rural / Urban entry (these two unlock all above, so the ones that are unlocked will show above the other unlocking district - you do not want to build both)
+		villages_district
+		urban_housing_district
+
+
+		#Military
+		military_district
+
+		#Civic/Capital
+		bureaucratic_district
+
+		# More Republican Realm Decisions
+		mrr_capitol_district
+		mrr_estate_wood_district
+		mrr_estate_grain_district
+		mrr_estate_wool_district
+		mrr_estate_cattle_district
+		mrr_estate_cotton_district
+		mrr_estate_stone_district
+		mrr_estate_fish_district
+		mrr_estate_wine_district
+		mrr_estate_oil_district
+		mrr_estate_rice_district
+		mrr_estate_millet_district
+		mrr_estate_iron_district
+		mrr_estate_copper_district
+		mrr_estate_silver_district
+		mrr_estate_gold_district
+		mrr_estate_gems_district
+		mrr_estate_jade_district
+		mrr_estate_alum_district
+		mrr_estate_salt_district
+		mrr_estate_amber_district
+		mrr_estate_silk_district
+		mrr_estate_furs_district
+		mrr_estate_spices_district
+		mrr_estate_tea_district
+		mrr_estate_dyes_district
+		mrr_estate_ivory_district
+		mrr_estate_sugar_district
+		mrr_estate_incense_district
+		mrr_estate_medicaments_district
+		mrr_estate_ceramics_district
+		mrr_estate_hemp_district
+		mrr_estate_flax_district
+		mrr_estate_honey_district
+		mrr_estate_fruit_district
+		mrr_estate_horses_district
+	}
+}
+
+city_holding = {
+	primary_district = city_holding_district
+
+	can_be_inherited = yes
+
+	districts = {
+		household_district
+		
+		#Rural (shows at top when unlocked)
+		manor_houses_district
+		religious_community_district
+
+		#Economy
+		market_district
+		guild_district
+		port_district
+
+		#Urban 
+		entertainment_district
+		patrician_district
+		temple_district
+
+		#Fortifications/Control
+		walls_district
+		border_forts_district
+
+		#Rural / Urban entry (these two unlock all above, so the ones that are unlocked will show above the other unlocking district - you do not want to build both)
+		villages_district
+		urban_housing_district
+
+		#Military
+		military_district
+
+		#Civic/Capital
+		bureaucratic_district
+
+		# More Republican Realm Decisions
+		mrr_capitol_district
+		mrr_estate_wood_district
+		mrr_estate_grain_district
+		mrr_estate_wool_district
+		mrr_estate_cattle_district
+		mrr_estate_cotton_district
+		mrr_estate_stone_district
+		mrr_estate_fish_district
+		mrr_estate_wine_district
+		mrr_estate_oil_district
+		mrr_estate_rice_district
+		mrr_estate_millet_district
+		mrr_estate_iron_district
+		mrr_estate_copper_district
+		mrr_estate_silver_district
+		mrr_estate_gold_district
+		mrr_estate_gems_district
+		mrr_estate_jade_district
+		mrr_estate_alum_district
+		mrr_estate_salt_district
+		mrr_estate_amber_district
+		mrr_estate_silk_district
+		mrr_estate_furs_district
+		mrr_estate_spices_district
+		mrr_estate_tea_district
+		mrr_estate_dyes_district
+		mrr_estate_ivory_district
+		mrr_estate_sugar_district
+		mrr_estate_incense_district
+		mrr_estate_medicaments_district
+		mrr_estate_ceramics_district
+		mrr_estate_hemp_district
+		mrr_estate_flax_district
+		mrr_estate_honey_district
+		mrr_estate_fruit_district
+		mrr_estate_horses_district
+	}
+}
+
+church_holding = {
+	primary_district = temple_holding_district
+
+	can_be_inherited = yes
+
+	districts = {
+		#Rural (shows at top when unlocked)
+		manor_houses_district
+		religious_community_district
+
+		#Economy
+		market_district
+		guild_district
+		port_district
+
+		#Urban 
+		entertainment_district
+		patrician_district
+		temple_district
+
+		#Fortifications/Control
+		walls_district
+		border_forts_district
+
+		#Rural / Urban entry (these two unlock all above, so the ones that are unlocked will show above the other unlocking district - you do not want to build both)
+		villages_district
+		urban_housing_district
+
+		#Military
+		military_district
+
+		#Civic/Capital
+		bureaucratic_district
+
+		# More Republican Realm Decisions
+		mrr_capitol_district
+		mrr_estate_wood_district
+		mrr_estate_grain_district
+		mrr_estate_wool_district
+		mrr_estate_cattle_district
+		mrr_estate_cotton_district
+		mrr_estate_stone_district
+		mrr_estate_fish_district
+		mrr_estate_wine_district
+		mrr_estate_oil_district
+		mrr_estate_rice_district
+		mrr_estate_millet_district
+		mrr_estate_iron_district
+		mrr_estate_copper_district
+		mrr_estate_silver_district
+		mrr_estate_gold_district
+		mrr_estate_gems_district
+		mrr_estate_jade_district
+		mrr_estate_alum_district
+		mrr_estate_salt_district
+		mrr_estate_amber_district
+		mrr_estate_silk_district
+		mrr_estate_furs_district
+		mrr_estate_spices_district
+		mrr_estate_tea_district
+		mrr_estate_dyes_district
+		mrr_estate_ivory_district
+		mrr_estate_sugar_district
+		mrr_estate_incense_district
+		mrr_estate_medicaments_district
+		mrr_estate_ceramics_district
+		mrr_estate_hemp_district
+		mrr_estate_flax_district
+		mrr_estate_honey_district
+		mrr_estate_fruit_district
+		mrr_estate_horses_district
+	}
+}
+
+temple_citadel_holding = {
+	primary_district = temple_citadel_holding_district
+
+	can_be_inherited = yes
+
+	districts = {
+		household_district
+
+		#Religious
+		mandala_district
+
+		#Rural (shows at top when unlocked)
+		manor_houses_district
+		religious_community_district
+
+		#Economy
+		market_district
+		guild_district
+		port_district
+
+		#Urban 
+		entertainment_district
+		patrician_district
+		temple_district
+
+		#Fortifications/Control
+		walls_district
+		border_forts_district
+
+		#Rural / Urban entry (these two unlock all above, so the ones that are unlocked will show above the other unlocking district - you do not want to build both)
+		villages_district
+		urban_housing_district
+
+		#Military
+		military_district
+
+		#Civic/Capital
+		bureaucratic_district
+
+		# More Republican Realm Decisions
+		mrr_capitol_district
+		mrr_estate_wood_district
+		mrr_estate_grain_district
+		mrr_estate_wool_district
+		mrr_estate_cattle_district
+		mrr_estate_cotton_district
+		mrr_estate_stone_district
+		mrr_estate_fish_district
+		mrr_estate_wine_district
+		mrr_estate_oil_district
+		mrr_estate_rice_district
+		mrr_estate_millet_district
+		mrr_estate_iron_district
+		mrr_estate_copper_district
+		mrr_estate_silver_district
+		mrr_estate_gold_district
+		mrr_estate_gems_district
+		mrr_estate_jade_district
+		mrr_estate_alum_district
+		mrr_estate_salt_district
+		mrr_estate_amber_district
+		mrr_estate_silk_district
+		mrr_estate_furs_district
+		mrr_estate_spices_district
+		mrr_estate_tea_district
+		mrr_estate_dyes_district
+		mrr_estate_ivory_district
+		mrr_estate_sugar_district
+		mrr_estate_incense_district
+		mrr_estate_medicaments_district
+		mrr_estate_ceramics_district
+		mrr_estate_hemp_district
+		mrr_estate_flax_district
+		mrr_estate_honey_district
+		mrr_estate_fruit_district
+		mrr_estate_horses_district
+	}
+}

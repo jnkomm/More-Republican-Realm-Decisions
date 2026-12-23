@@ -1,0 +1,72 @@
+﻿# Replaces one entry of vanilla's 04_republic_laws.txt (1.21). The only change is in potential,
+# can_keep and can_have: a republic that took Form a Senate may have it, not just the Roman Republic.
+republic_assembly_composition_roman_senate = {
+	law_group_type = republic_assembly_composition_laws
+	index = 5
+
+	modifier = {
+		character_capital_popular_opinion_add = 10
+	}
+
+	potential = {
+		mrr_may_have_senate_trigger = yes
+		gdp_is_assembly_head_trigger = yes
+	}
+
+	can_keep = {
+		mrr_may_have_senate_trigger = yes
+		gdp_is_assembly_head_trigger = yes
+	}
+
+	can_have = {
+		mrr_may_have_senate_trigger = yes
+		gdp_is_assembly_head_trigger = yes
+	}
+
+	can_pass = {
+		gdp_can_pass_republic_law_trigger = yes
+	}
+	
+	pass_cost = {
+		prestige = total_republic_law_prestige_cost
+	}
+
+	on_pass = {
+		gdp_consume_republic_assembly_preparation_effect = yes
+	}
+	
+	on_after_pass = {
+		update_assembly = yes
+	}
+
+	assembly = {
+		major = {
+			sources = { liege vassals courtiers }
+			limit = {
+				OR = {
+					gdp_is_assembly_head_trigger = yes # The head is always a part of the senate
+					has_character_flag = republic_appointed_senator
+				}
+			}
+		}
+	}
+	
+	requires_approve = { gdp_requires_assembly_approval_trigger = yes }
+	
+	ai_approval = {
+		if = {
+			limit = { scope:proposer ?= root }
+			value = ai_law_approval_self_proposer_value
+		}
+		else = {
+			add = {
+				value = 100
+				desc = LAW_BASE_WILLINGNESS_DESC
+			}
+		}
+	}
+	
+	ai_will_do = {
+		value = ai_will_do_republic_assembly_composition_roman_senate_value
+	}
+}

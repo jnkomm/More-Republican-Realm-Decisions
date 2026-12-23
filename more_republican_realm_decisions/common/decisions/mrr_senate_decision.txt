@@ -1,0 +1,90 @@
+﻿# Unlocked by Call for Republican Supremacy. Once per republic
+mrr_form_senate_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+	ai_check_interval = 24
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		gdp_is_assembly_head_trigger = yes
+		primary_title = {
+			has_variable = mrr_republican_supremacy
+			NOT = { has_variable = mrr_senate_formed }
+		}
+		NOT = { has_realm_law = republic_assembly_composition_roman_senate }
+	}
+
+	is_valid = {
+		mrr_assembly_backs_ruler_trigger = yes
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+			at_war = no
+		}
+	}
+
+	cost = {
+		prestige = 1000
+	}
+
+	effect = {
+		custom_tooltip = mrr_form_senate_law_tt
+		custom_tooltip = mrr_form_senate_members_tt
+		hidden_effect = {
+			save_scope_as = mrr_senate_founder
+			# As in vanilla's gdp_restore_the_roman_republic_effect: today's assembly fills the first Senate
+			primary_title = {
+				set_variable = mrr_senate_formed
+				every_full_assembly_member = {
+					limit = {
+						this != scope:mrr_senate_founder
+						government_has_flag = government_is_republic
+					}
+					add_to_list = mrr_first_senators
+					add_character_flag = republic_appointed_senator
+				}
+			}
+			add_realm_law_skip_effects = republic_assembly_composition_roman_senate
+			if = {
+				limit = {
+					any_in_list = {
+						list = mrr_first_senators
+						count > {
+							value = republic_senate_size_2_value
+							multiply = 1.5
+						}
+					}
+				}
+				add_realm_law_skip_effects = republic_senate_size_3
+			}
+			else_if = {
+				limit = {
+					any_in_list = {
+						list = mrr_first_senators
+						count > {
+							value = republic_senate_size_1_value
+							multiply = 1.5
+						}
+					}
+				}
+				add_realm_law_skip_effects = republic_senate_size_2
+			}
+			else = {
+				add_realm_law_skip_effects = republic_senate_size_1
+			}
+			update_assembly = yes
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}

@@ -41,6 +41,7 @@ mrr_clear_ground_for_capitol_decision = {
 			capital_province = {
 				save_scope_as = mrr_capitol_province
 				add_province_modifier = mrr_capitol_ground_modifier
+				set_variable = mrr_capitol_ground
 			}
 			primary_title = { set_variable = mrr_capitol_ground_cleared }
 			# The new slot may not count until the day has passed, so the district is placed by event

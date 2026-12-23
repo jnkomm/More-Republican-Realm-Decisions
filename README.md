@@ -6,10 +6,6 @@ A Crusader Kings III mod that gives republics new decisions, and nine historical
 - **Requires:** the Silk & Silver expansion. Without it, no decision appears.
 - **Status:** not yet run in the game. See [Testing](#testing).
 
-## Known problem
-
-The Capitol District and the resource estates show no clickable building slots in the game, so nothing can be built inside them yet. The likely cause is that they are missing from the district lists in the base game's `common/holdings/00_holdings.txt`.
-
 ## Install
 
 Copy `more_republican_realm_decisions/` and `more_republican_realm_decisions.mod` into `Documents/Paradox Interactive/Crusader Kings III/mod/`, then enable the mod in the launcher.
@@ -98,6 +94,15 @@ It costs 5,000 prestige and 3,000 treasury (or gold), and makes you a **Supreme 
 
 The bonus belongs to the republic, so it passes to each new ruler along with the title. The Roman Republic is already a hegemony, so it keeps its own title and gains only the bonus.
 
+### Form a Senate
+
+A Supreme Republic can take **Form a Senate** once, for 1,000 prestige, if its assembly backs the ruler. It adopts the Roman Senate assembly structure, which the base game keeps for the Roman Republic, along with its Senate size laws.
+
+- The republican members of your current assembly become the first Senators.
+- You then appoint and expel Senators through vassal interactions, under the base game's rules. Expelling costs 75 prestige.
+- The Senate belongs to the republic, so later rulers keep it, and you can switch back to it if you change assembly structure.
+- As in the base game, at least 80% of the seats must be filled before laws can pass.
+
 ## The Capitol District
 
 A Supreme Republic can take **Clear Ground for the Capitol** once, for 1,000 prestige and 800 treasury (or gold). It adds a permanent district slot to your capital and builds a level 1 Capitol District in it.
@@ -142,11 +147,17 @@ Once the Capitol District is built, this decision permanently adds three distric
 
 - You can only choose goods the county has the potential to produce, and each good once. A good your existing resource district makes can be chosen again.
 - If the county runs out of goods, the slots left over stay as ordinary district slots. About one county in twenty has only two.
-- Estates have ten levels, with the same output, taxes, costs and building list as the base game's resource districts, and the same innovations for level 3 and above. They cannot be replaced.
+- Estates have ten levels, with the same output, taxes and costs as the base game's resource districts, and the same innovations for level 3 and above. They cannot be replaced.
+- An estate has one building slot at first and four at level 7. Six buildings can go in them, with four levels each: Works (more of the estate's own good, and tax), Weigh House (commerce tax), Craft Sheds (artisan tax), Labourers' Cottages (settlement size), Bailiff's House (control) and Estate Commons (popular opinion). They cost 30, 60, 120 and 240, and levels 2 to 4 need the estate at level 3, 5 and 7.
+- The base game's own resource buildings cannot be used here, because the game ties each building to one kind of slot.
 - Mines are split by mineral, so an Iron Estate produces only iron.
 - The base game's smaller culture and terrain bonuses, and its needs for other goods, are left out.
 
 The game allows one true resource district per county and gives mods no way to add another. The estates are standard districts that do the same job, so anything that looks only at resource districts will not count them.
+
+## Compatibility
+
+The mod replaces four holding types (castle, city, temple and temple citadel, in `common/holdings/zz_mrr_holdings.txt`) and one law (Roman Senate, in `common/laws/zz_mrr_republic_laws.txt`). Both are copies of version 1.21 with small additions. They need updating if a patch changes the originals, and may conflict with mods that change the same entries.
 
 ## Testing
 
@@ -158,12 +169,14 @@ To check in the game, with `-debug_mode` and `error.log` open:
 2. Proclaim a special republic. Confirm your patrician families, title men-at-arms, trade monopolies and Trade League membership all survive.
 3. Repeat as a league leader, and as the Frisian Freedom under the emperor.
 4. Take Call for Republican Supremacy. Confirm the new hegemony is named a Supreme Republic, still leads the league and keeps its monopolies. Then let an election pass, and confirm the modifier moves to the new ruler and leaves the old one.
-5. Take Clear Ground for the Capitol. Confirm the Capitol District appears after a day or so, including in a capital with a wonder, that it can be upgraded, that each level adds a district slot, and that Public Works Office makes construction faster, not slower.
+5. Take Clear Ground for the Capitol. Confirm the Capitol District appears after a day or so with a building slot you can click and build in, including in a capital with a wonder, that it can be upgraded, that each level adds a district slot, and that Public Works Office makes construction faster, not slower.
 6. Take Found an Entrepôt. Confirm the district appears at once, the warehouse you choose is built, its tooltip lists goods it resells, and the district can be upgraded.
-7. Take Expand Capitol Resources. Confirm you are asked three times, a day apart, that only the county's own goods are offered, and that each estate produces its good and can be upgraded.
+7. Take Expand Capitol Resources. Confirm you are asked three times, a day apart, that only the county's own goods are offered, that each estate produces its good, can be upgraded and has a building slot you can use, and that the shared buildings can be built in more than one estate.
 8. Form the Swiss Republic as a feudal duke. Confirm the founding event comes first, then the Swiss one, and that you hold a kingdom-tier republic.
 9. Declare Republican Independence. Confirm the militia arrives, leaves when the war ends, and that winning founds the republic while losing does not.
-10. Look at the building icons, coats of arms and decision pictures.
+10. Take Form a Senate. Confirm the assembly structure changes, the old members are Senators, and you can appoint and expel others.
+11. Open the build menu in an ordinary city. Confirm no Capitol or estate is offered there.
+12. Look at the building icons, coats of arms and decision pictures.
 
 Step 2 matters most: the game's own code that dissolves patricians when a republic's title is lost was not fully visible, so the swap follows the order the base game uses.
 

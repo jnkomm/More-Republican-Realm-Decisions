@@ -1,13 +1,20 @@
 ﻿# A standard district, so it fits holdings that already have a special or great district.
-# It is left out of every holding type's district list on purpose: only the decision
-# Clear Ground for the Capitol can place it, and vanilla's 00_holdings.txt stays untouched.
+# It is listed in zz_mrr_holdings.txt so that the game shows its building slots, and
+# can_construct_potential keeps it out of the build menu unless the decision was taken.
 mrr_capitol_district = {
 	type = regular
 	primary_building = mrr_pb_capitol_01
 
 	can_be_replaced = no
 
-	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	background = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+
+	can_construct_potential = {
+		OR = {
+			province_has_district = mrr_capitol_district
+			has_variable = mrr_capitol_ground
+		}
+	}
 
 	buildings = {
 		mrr_senate_house_01

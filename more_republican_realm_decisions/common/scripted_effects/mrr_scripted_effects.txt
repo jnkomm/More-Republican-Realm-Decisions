@@ -9,6 +9,12 @@ mrr_move_republic_to_new_title_effect = {
 			}
 			scope:mrr_new_title = { set_variable = mrr_republican_supremacy }
 		}
+		if = {
+			limit = {
+				scope:mrr_old_title = { has_variable = mrr_senate_formed }
+			}
+			scope:mrr_new_title = { set_variable = mrr_senate_formed }
+		}
 		set_primary_title_to = scope:mrr_new_title
 
 		# Title men-at-arms

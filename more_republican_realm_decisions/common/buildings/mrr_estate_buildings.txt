@@ -2,6 +2,8 @@
 # A holding only has one real resource slot, and script cannot add another, so
 # Expand Capitol Resources adds standard slots and fills them with these.
 # Output, taxes, costs, times and innovations follow the vanilla districts.
+# The buildings inside are the mod's own: the game ties each vanilla resource
+# building to resource slots, so the same one cannot also serve a standard district.
 
 mrr_estate_wood_01 = {
 	type_icon = "icon_mrr_estate.dds"
@@ -7418,6 +7420,2908 @@ mrr_estate_horses_10 = {
 		building_slots_for_host_district = 4
 		trade_good_horses_production_add = 465
 		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+# Built inside the estates. The first five fit any estate, the Works only their own
+
+mrr_estate_weigh_house_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		monthly_commerce_tax = 0.25
+	}
+
+	next_building = mrr_estate_weigh_house_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_weigh_house_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		monthly_commerce_tax = 0.5
+	}
+
+	next_building = mrr_estate_weigh_house_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_weigh_house_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		monthly_commerce_tax = 0.75
+	}
+
+	next_building = mrr_estate_weigh_house_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_weigh_house_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		monthly_commerce_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_craft_sheds_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		monthly_artisan_tax = 0.2
+	}
+
+	next_building = mrr_estate_craft_sheds_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_craft_sheds_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		monthly_artisan_tax = 0.4
+	}
+
+	next_building = mrr_estate_craft_sheds_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_craft_sheds_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		monthly_artisan_tax = 0.6
+	}
+
+	next_building = mrr_estate_craft_sheds_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_craft_sheds_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		monthly_artisan_tax = 0.8
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cottages_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		province_size_baseline_add = 10
+	}
+
+	next_building = mrr_estate_cottages_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cottages_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		province_size_baseline_add = 20
+	}
+
+	next_building = mrr_estate_cottages_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cottages_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		province_size_baseline_add = 30
+	}
+
+	next_building = mrr_estate_cottages_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cottages_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		province_size_baseline_add = 40
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_bailiff_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	county_modifier = {
+		control_baseline_add = 2
+	}
+
+	next_building = mrr_estate_bailiff_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_bailiff_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	county_modifier = {
+		control_baseline_add = 4
+	}
+
+	next_building = mrr_estate_bailiff_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_bailiff_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	county_modifier = {
+		control_baseline_add = 6
+	}
+
+	next_building = mrr_estate_bailiff_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_bailiff_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	county_modifier = {
+		control_baseline_add = 8
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_commons_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	county_modifier = {
+		popular_opinion_add = 2
+	}
+
+	next_building = mrr_estate_commons_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_commons_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	county_modifier = {
+		popular_opinion_add = 4
+	}
+
+	next_building = mrr_estate_commons_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_commons_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	county_modifier = {
+		popular_opinion_add = 6
+	}
+
+	next_building = mrr_estate_commons_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_commons_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	county_modifier = {
+		popular_opinion_add = 8
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wood_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_wood_production_add = 20
+		monthly_woodland_tax = 0.1
+	}
+
+	next_building = mrr_estate_wood_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wood_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_wood_production_add = 40
+		monthly_woodland_tax = 0.2
+	}
+
+	next_building = mrr_estate_wood_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wood_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_wood_production_add = 60
+		monthly_woodland_tax = 0.3
+	}
+
+	next_building = mrr_estate_wood_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wood_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_wood_production_add = 80
+		monthly_woodland_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_grain_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_grain_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_grain_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_grain_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_grain_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_grain_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_grain_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_grain_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_grain_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_grain_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_grain_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wool_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_wool_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_wool_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wool_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_wool_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_wool_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wool_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_wool_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_wool_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wool_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_wool_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cattle_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_cattle_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_cattle_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cattle_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_cattle_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_cattle_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cattle_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_cattle_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_cattle_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cattle_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_cattle_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cotton_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_cotton_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_cotton_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cotton_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_cotton_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_cotton_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cotton_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_cotton_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_cotton_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cotton_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_cotton_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_stone_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_stone_production_add = 20
+		monthly_mining_tax = 0.1
+	}
+
+	next_building = mrr_estate_stone_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_stone_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_stone_production_add = 40
+		monthly_mining_tax = 0.2
+	}
+
+	next_building = mrr_estate_stone_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_stone_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_stone_production_add = 60
+		monthly_mining_tax = 0.3
+	}
+
+	next_building = mrr_estate_stone_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_stone_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_stone_production_add = 80
+		monthly_mining_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fish_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_fish_production_add = 20
+		monthly_maritime_tax = 0.1
+	}
+
+	next_building = mrr_estate_fish_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fish_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_fish_production_add = 40
+		monthly_maritime_tax = 0.2
+	}
+
+	next_building = mrr_estate_fish_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fish_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_fish_production_add = 60
+		monthly_maritime_tax = 0.3
+	}
+
+	next_building = mrr_estate_fish_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fish_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_fish_production_add = 80
+		monthly_maritime_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wine_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_wine_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_wine_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wine_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_wine_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_wine_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wine_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_wine_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_wine_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wine_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_wine_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_oil_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_oil_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_oil_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_oil_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_oil_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_oil_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_oil_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_oil_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_oil_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_oil_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_oil_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_rice_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_rice_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_rice_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_rice_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_rice_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_rice_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_rice_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_rice_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_rice_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_rice_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_rice_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_millet_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_millet_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_millet_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_millet_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_millet_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_millet_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_millet_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_millet_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_millet_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_millet_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_millet_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_iron_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_iron_production_add = 20
+		monthly_mining_tax = 0.1
+	}
+
+	next_building = mrr_estate_iron_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_iron_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_iron_production_add = 40
+		monthly_mining_tax = 0.2
+	}
+
+	next_building = mrr_estate_iron_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_iron_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_iron_production_add = 60
+		monthly_mining_tax = 0.3
+	}
+
+	next_building = mrr_estate_iron_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_iron_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_iron_production_add = 80
+		monthly_mining_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_copper_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_copper_production_add = 20
+		monthly_mining_tax = 0.1
+	}
+
+	next_building = mrr_estate_copper_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_copper_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_copper_production_add = 40
+		monthly_mining_tax = 0.2
+	}
+
+	next_building = mrr_estate_copper_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_copper_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_copper_production_add = 60
+		monthly_mining_tax = 0.3
+	}
+
+	next_building = mrr_estate_copper_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_copper_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_copper_production_add = 80
+		monthly_mining_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silver_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_silver_production_add = 20
+		monthly_mining_tax = 0.1
+	}
+
+	next_building = mrr_estate_silver_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silver_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_silver_production_add = 40
+		monthly_mining_tax = 0.2
+	}
+
+	next_building = mrr_estate_silver_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silver_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_silver_production_add = 60
+		monthly_mining_tax = 0.3
+	}
+
+	next_building = mrr_estate_silver_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silver_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_silver_production_add = 80
+		monthly_mining_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gold_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_gold_production_add = 20
+		monthly_mining_tax = 0.1
+	}
+
+	next_building = mrr_estate_gold_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gold_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_gold_production_add = 40
+		monthly_mining_tax = 0.2
+	}
+
+	next_building = mrr_estate_gold_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gold_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_gold_production_add = 60
+		monthly_mining_tax = 0.3
+	}
+
+	next_building = mrr_estate_gold_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gold_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_gold_production_add = 80
+		monthly_mining_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gems_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_gems_production_add = 20
+		monthly_mining_tax = 0.1
+	}
+
+	next_building = mrr_estate_gems_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gems_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_gems_production_add = 40
+		monthly_mining_tax = 0.2
+	}
+
+	next_building = mrr_estate_gems_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gems_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_gems_production_add = 60
+		monthly_mining_tax = 0.3
+	}
+
+	next_building = mrr_estate_gems_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gems_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_gems_production_add = 80
+		monthly_mining_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_jade_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_jade_production_add = 20
+		monthly_mining_tax = 0.1
+	}
+
+	next_building = mrr_estate_jade_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_jade_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_jade_production_add = 40
+		monthly_mining_tax = 0.2
+	}
+
+	next_building = mrr_estate_jade_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_jade_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_jade_production_add = 60
+		monthly_mining_tax = 0.3
+	}
+
+	next_building = mrr_estate_jade_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_jade_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_jade_production_add = 80
+		monthly_mining_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_alum_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_alum_production_add = 20
+		monthly_mining_tax = 0.1
+	}
+
+	next_building = mrr_estate_alum_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_alum_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_alum_production_add = 40
+		monthly_mining_tax = 0.2
+	}
+
+	next_building = mrr_estate_alum_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_alum_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_alum_production_add = 60
+		monthly_mining_tax = 0.3
+	}
+
+	next_building = mrr_estate_alum_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_alum_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_alum_production_add = 80
+		monthly_mining_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_salt_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_salt_production_add = 20
+		monthly_mining_tax = 0.1
+	}
+
+	next_building = mrr_estate_salt_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_salt_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_salt_production_add = 40
+		monthly_mining_tax = 0.2
+	}
+
+	next_building = mrr_estate_salt_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_salt_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_salt_production_add = 60
+		monthly_mining_tax = 0.3
+	}
+
+	next_building = mrr_estate_salt_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_salt_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_salt_production_add = 80
+		monthly_mining_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_amber_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_amber_production_add = 20
+		monthly_woodland_tax = 0.1
+	}
+
+	next_building = mrr_estate_amber_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_amber_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_amber_production_add = 40
+		monthly_woodland_tax = 0.2
+	}
+
+	next_building = mrr_estate_amber_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_amber_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_amber_production_add = 60
+		monthly_woodland_tax = 0.3
+	}
+
+	next_building = mrr_estate_amber_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_amber_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_amber_production_add = 80
+		monthly_woodland_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silk_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_silk_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_silk_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silk_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_silk_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_silk_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silk_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_silk_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_silk_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silk_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_silk_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_furs_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_furs_production_add = 20
+		monthly_woodland_tax = 0.1
+	}
+
+	next_building = mrr_estate_furs_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_furs_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_furs_production_add = 40
+		monthly_woodland_tax = 0.2
+	}
+
+	next_building = mrr_estate_furs_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_furs_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_furs_production_add = 60
+		monthly_woodland_tax = 0.3
+	}
+
+	next_building = mrr_estate_furs_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_furs_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_furs_production_add = 80
+		monthly_woodland_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_spices_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_spices_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_spices_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_spices_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_spices_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_spices_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_spices_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_spices_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_spices_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_spices_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_spices_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_tea_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_tea_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_tea_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_tea_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_tea_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_tea_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_tea_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_tea_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_tea_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_tea_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_tea_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_dyes_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_dyes_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_dyes_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_dyes_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_dyes_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_dyes_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_dyes_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_dyes_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_dyes_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_dyes_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_dyes_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ivory_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_ivory_production_add = 20
+		monthly_woodland_tax = 0.1
+	}
+
+	next_building = mrr_estate_ivory_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ivory_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_ivory_production_add = 40
+		monthly_woodland_tax = 0.2
+	}
+
+	next_building = mrr_estate_ivory_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ivory_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_ivory_production_add = 60
+		monthly_woodland_tax = 0.3
+	}
+
+	next_building = mrr_estate_ivory_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ivory_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_ivory_production_add = 80
+		monthly_woodland_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_sugar_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_sugar_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_sugar_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_sugar_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_sugar_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_sugar_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_sugar_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_sugar_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_sugar_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_sugar_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_sugar_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_incense_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_incense_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_incense_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_incense_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_incense_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_incense_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_incense_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_incense_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_incense_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_incense_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_incense_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_medicaments_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_medicaments_production_add = 20
+		monthly_artisan_tax = 0.1
+	}
+
+	next_building = mrr_estate_medicaments_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_medicaments_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_medicaments_production_add = 40
+		monthly_artisan_tax = 0.2
+	}
+
+	next_building = mrr_estate_medicaments_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_medicaments_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_medicaments_production_add = 60
+		monthly_artisan_tax = 0.3
+	}
+
+	next_building = mrr_estate_medicaments_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_medicaments_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_medicaments_production_add = 80
+		monthly_artisan_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ceramics_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_ceramics_production_add = 20
+		monthly_artisan_tax = 0.1
+	}
+
+	next_building = mrr_estate_ceramics_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ceramics_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_ceramics_production_add = 40
+		monthly_artisan_tax = 0.2
+	}
+
+	next_building = mrr_estate_ceramics_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ceramics_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_ceramics_production_add = 60
+		monthly_artisan_tax = 0.3
+	}
+
+	next_building = mrr_estate_ceramics_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ceramics_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_ceramics_production_add = 80
+		monthly_artisan_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_hemp_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_hemp_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_hemp_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_hemp_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_hemp_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_hemp_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_hemp_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_hemp_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_hemp_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_hemp_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_hemp_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_flax_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_flax_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_flax_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_flax_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_flax_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_flax_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_flax_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_flax_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_flax_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_flax_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_flax_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_honey_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_honey_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_honey_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_honey_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_honey_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_honey_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_honey_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_honey_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_honey_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_honey_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_honey_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fruit_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_fruit_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_fruit_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fruit_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_fruit_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_fruit_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fruit_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_fruit_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_fruit_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fruit_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_fruit_production_add = 80
+		monthly_agricultural_tax = 0.4
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_horses_works_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 30 }
+
+	province_modifier = {
+		trade_good_horses_production_add = 20
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_horses_works_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_horses_works_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		trade_good_horses_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_horses_works_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_horses_works_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+	district_level_requirement = 5
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 120 }
+
+	province_modifier = {
+		trade_good_horses_production_add = 60
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_horses_works_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_horses_works_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+	district_level_requirement = 7
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 240 }
+
+	province_modifier = {
+		trade_good_horses_production_add = 80
+		monthly_agricultural_tax = 0.4
 	}
 
 	ai_value = { base = 50 }

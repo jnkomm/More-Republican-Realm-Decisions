@@ -1,0 +1,120 @@
+﻿# Vanilla offers these two only to the Roman Republic. Conditions and results are the same as there
+
+mrr_appoint_senator_interaction = {
+	category = interaction_category_vassal
+	icon = grant
+	desc = mrr_appoint_senator_interaction_desc
+
+	is_shown = {
+		# The Roman Republic uses vanilla's own interaction
+		scope:actor = {
+			gdp_is_assembly_head_trigger = yes
+			has_realm_law = republic_assembly_composition_roman_senate
+			NOT = { has_realm_law = republic_type_roman }
+		}
+		scope:recipient = {
+			this != scope:actor
+			liege = scope:actor
+			is_assembly_member = no
+			NOT = { has_character_flag = republic_appointed_senator }
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		scope:actor = {
+			NOT = { is_at_war_with = scope:recipient }
+			gdp_republic_senate_has_empty_seats_trigger = yes
+		}
+		scope:recipient = { gdp_can_become_senator_trigger = yes }
+	}
+
+	on_accept = {
+		scope:recipient = {
+			custom_tooltip = {
+				text = mrr_appoint_senator_interaction_tt
+				add_character_flag = republic_appointed_senator
+			}
+			if = {
+				limit = { is_ai = yes }
+				add_opinion = {
+					target = scope:actor
+					modifier = grateful_opinion
+					opinion = 10
+				}
+			}
+		}
+		scope:actor = {
+			hidden_effect = { update_assembly = yes }
+		}
+	}
+
+	auto_accept = yes
+
+	# Keeps an AI Senate full enough to pass laws
+	ai_targets = {
+		ai_recipients = vassals
+		max = 10
+	}
+	ai_frequency = 12
+
+	is_available = {
+		gdp_is_assembly_head_trigger = yes
+		has_realm_law = republic_assembly_composition_roman_senate
+		NOT = { has_realm_law = republic_type_roman }
+	}
+
+	ai_will_do = { base = 100 }
+}
+
+mrr_expel_senator_interaction = {
+	category = interaction_category_vassal
+	icon = revoke
+	desc = mrr_expel_senator_interaction_desc
+
+	is_shown = {
+		# The Roman Republic uses vanilla's own interaction
+		scope:actor = {
+			gdp_is_assembly_head_trigger = yes
+			has_realm_law = republic_assembly_composition_roman_senate
+			NOT = { has_realm_law = republic_type_roman }
+		}
+		scope:recipient = {
+			this != scope:actor
+			liege = scope:actor
+			is_assembly_member = yes
+			has_character_flag = republic_appointed_senator
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		scope:actor = {
+			NOT = { is_at_war_with = scope:recipient }
+		}
+	}
+
+	cost = { prestige = 75 }
+
+	on_accept = {
+		scope:recipient = {
+			custom_tooltip = {
+				text = mrr_expel_senator_interaction_tt
+				remove_character_flag = republic_appointed_senator
+			}
+			if = {
+				limit = { is_ai = yes }
+				add_opinion = {
+					target = scope:actor
+					modifier = upset_opinion
+					opinion = -20
+				}
+			}
+		}
+		scope:actor = {
+			hidden_effect = { update_assembly = yes }
+		}
+	}
+
+	auto_accept = yes
+
+	ai_will_do = { base = 0 }
+}

@@ -105,3 +105,14 @@ mrr_entrepot_is_empty_trigger = {
 		has_building_or_higher = entrepot_jewelers_market_1
 	}
 }
+
+# The Roman Republic, or a Supreme Republic that took Form a Senate
+mrr_may_have_senate_trigger = {
+	OR = {
+		has_realm_law = republic_type_roman
+		custom_tooltip = {
+			text = mrr_senate_formed_tt
+			primary_title ?= { has_variable = mrr_senate_formed }
+		}
+	}
+}
