@@ -53,6 +53,27 @@ Design choices worth knowing:
 - An old title that has de jure land, or owns a trade monopoly, is kept rather than destroyed.
 - Raising a special duchy to kingdom tier through the normal tier law replaces it with a generic title, as the base game does with any republic.
 
+## Republican Supremacy
+
+**Call for Republican Supremacy** is a major decision for the leader of a Trade League with:
+
+- Cohesion level 4, Mercantile Union (95 or more)
+- at least 10 members
+- a capital that is a World City (Settlement Size 10)
+
+It costs 5,000 prestige and 3,000 treasury (or gold). The gains continue the steps between the base game's republic tier laws, on top of your current tier:
+
+| | Republic | Most Serene | Grand Republic | With Supremacy |
+|---|---|---|---|---|
+| Domain limit | +3 | +4 | +5 | +6 |
+| Vassal limit | +5 | +10 | +15 | +20 |
+| Trade posts | +1 | +2 | +3 | +4 |
+| Trade routes | none | +1 | +1 | +2 |
+| Trade competitiveness | +30 | +40 | +50 | +60 |
+| Trade capacity | +10 | +15 | +30 | +45 |
+
+The bonus belongs to the republic, so it passes to each new ruler and is kept when the republic rises in tier.
+
 ## Testing
 
 Checked without the game: every trigger, effect, law, title, culture, faith, innovation, modifier and icon used was compared with published 1.21 data, and the script was run through ck3-tiger. That tool only supports 1.19, so its reports on newer features were checked by hand.
@@ -62,7 +83,8 @@ To check in the game, with `-debug_mode` and `error.log` open:
 1. Load the mod and confirm `error.log` has no line mentioning `mrr_`.
 2. Proclaim a special republic. Confirm your patrician families, title men-at-arms and Trade League membership all survive.
 3. Repeat as a league leader, and as the Frisian Freedom under the emperor.
-4. Look at the coats of arms and decision pictures.
+4. Take Call for Republican Supremacy, then let an election pass. Confirm the modifier moves to the new ruler and leaves the old one.
+5. Look at the coats of arms and decision pictures.
 
 Step 2 matters most: the game's own code that dissolves patricians when a republic's title is lost was not fully visible, so the swap follows the order the base game uses.
 

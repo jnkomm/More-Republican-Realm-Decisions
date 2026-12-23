@@ -35,6 +35,12 @@ mrr_proclaim_special_republic_effect = {
 			set_capital_county = scope:mrr_founder.capital_county
 			set_no_automatic_claims = yes
 		}
+		if = {
+			limit = {
+				scope:mrr_old_title = { has_variable = mrr_republican_supremacy }
+			}
+			scope:mrr_new_title = { set_variable = mrr_republican_supremacy }
+		}
 		set_primary_title_to = scope:mrr_new_title
 
 		# Trade League: the new title takes the old one's seat, and its leadership if it had it

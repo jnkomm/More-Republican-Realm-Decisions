@@ -1,0 +1,61 @@
+﻿# Appended to vanilla through on_actions, so no vanilla effect is replaced
+on_title_gain = {
+	on_actions = { mrr_supremacy_title_gained }
+}
+
+on_title_lost = {
+	on_actions = { mrr_supremacy_title_lost }
+}
+
+# root = new holder, scope:title = the title
+mrr_supremacy_title_gained = {
+	trigger = {
+		government_has_flag = government_is_republic
+		OR = {
+			scope:title = { has_variable = mrr_republican_supremacy }
+			has_character_modifier = mrr_republican_supremacy_modifier
+		}
+	}
+	effect = {
+		# The republic rises in tier: its new title takes over from the old one
+		if = {
+			limit = {
+				has_character_modifier = mrr_republican_supremacy_modifier
+				scope:title = {
+					gdp_is_republic_title_trigger = yes
+					NOT = { has_variable = mrr_republican_supremacy }
+				}
+				any_held_title = {
+					has_variable = mrr_republican_supremacy
+					tier < scope:title.tier
+				}
+			}
+			scope:title = { set_variable = mrr_republican_supremacy }
+		}
+		if = {
+			limit = {
+				scope:title = { has_variable = mrr_republican_supremacy }
+				NOT = { has_character_modifier = mrr_republican_supremacy_modifier }
+			}
+			add_character_modifier = mrr_republican_supremacy_modifier
+		}
+	}
+}
+
+# root = previous holder, scope:title = the title
+mrr_supremacy_title_lost = {
+	trigger = {
+		is_alive = yes
+		has_character_modifier = mrr_republican_supremacy_modifier
+		scope:title = { has_variable = mrr_republican_supremacy }
+		NOT = {
+			any_held_title = {
+				this != scope:title
+				has_variable = mrr_republican_supremacy
+			}
+		}
+	}
+	effect = {
+		remove_character_modifier = mrr_republican_supremacy_modifier
+	}
+}

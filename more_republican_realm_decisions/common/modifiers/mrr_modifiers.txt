@@ -148,3 +148,13 @@ mrr_ahsa_capital_modifier = {
 	prosperity_growth_factor = 0.15
 	different_faith_popular_opinion_mult = -0.25
 }
+
+mrr_republican_supremacy_modifier = {
+	icon = prestige_positive
+	domain_limit_max = 1
+	vassal_limit_max = 5
+	trade_post_limit_add = 1
+	max_trade_routes = 1
+	trade_competitiveness_add = 10
+	trade_capacity_add = 15
+}
