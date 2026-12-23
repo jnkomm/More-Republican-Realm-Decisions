@@ -1,0 +1,893 @@
+﻿# The Capitol District and everything built inside it.
+# Each level replaces the one before it, so values are totals, not steps.
+# scopes: root = province, scope:holder = holder of the barony
+
+mrr_pb_capitol_01 = {
+	type_icon = "icon_mrr_pb_capitol.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 300 }
+
+	character_modifier = {
+		civic_tax_mult = 0.04
+		monthly_prestige_gain_mult = 0.03
+	}
+	county_modifier = {
+		popular_opinion_add = 3
+	}
+	province_modifier = {
+		district_slot_add = 1
+		building_slots_for_host_district = 1
+	}
+
+	next_building = mrr_pb_capitol_02
+
+	ai_value = { base = 100 }
+}
+
+mrr_pb_capitol_02 = {
+	type_icon = "icon_mrr_pb_capitol.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 600 }
+
+	character_modifier = {
+		civic_tax_mult = 0.08
+		monthly_prestige_gain_mult = 0.05
+	}
+	county_modifier = {
+		popular_opinion_add = 5
+	}
+	province_modifier = {
+		district_slot_add = 2
+		building_slots_for_host_district = 2
+	}
+
+	next_building = mrr_pb_capitol_03
+
+	ai_value = { base = 100 }
+}
+
+mrr_pb_capitol_03 = {
+	type_icon = "icon_mrr_pb_capitol.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 1200 }
+
+	character_modifier = {
+		civic_tax_mult = 0.11
+		monthly_prestige_gain_mult = 0.08
+	}
+	county_modifier = {
+		popular_opinion_add = 8
+	}
+	province_modifier = {
+		district_slot_add = 3
+		building_slots_for_host_district = 3
+	}
+
+	next_building = mrr_pb_capitol_04
+
+	ai_value = { base = 100 }
+}
+
+mrr_pb_capitol_04 = {
+	type_icon = "icon_mrr_pb_capitol.dds"
+	construction_time = 1460
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 1800 }
+
+	character_modifier = {
+		civic_tax_mult = 0.15
+		monthly_prestige_gain_mult = 0.1
+	}
+	county_modifier = {
+		popular_opinion_add = 10
+	}
+	province_modifier = {
+		district_slot_add = 4
+		building_slots_for_host_district = 4
+	}
+
+	ai_value = { base = 100 }
+}
+
+mrr_senate_house_01 = {
+	type_icon = "icon_mrr_senate_house.dds"
+	construction_time = 270
+	district_level_requirement = 1
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		custom_tooltip = {
+			text = mrr_senate_house_tt
+			scope:holder = { has_realm_law = republic_assembly_composition_roman_senate }
+		}
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	character_modifier = {
+		vassal_opinion = 3
+		vassal_limit_max = 3
+	}
+
+	next_building = mrr_senate_house_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_senate_house_02 = {
+	type_icon = "icon_mrr_senate_house.dds"
+	construction_time = 365
+	district_level_requirement = 2
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		custom_tooltip = {
+			text = mrr_senate_house_tt
+			scope:holder = { has_realm_law = republic_assembly_composition_roman_senate }
+		}
+	}
+
+	cost = { treasury_or_gold = 400 }
+
+	character_modifier = {
+		vassal_opinion = 5
+		vassal_limit_max = 5
+	}
+
+	next_building = mrr_senate_house_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_senate_house_03 = {
+	type_icon = "icon_mrr_senate_house.dds"
+	construction_time = 1095
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		custom_tooltip = {
+			text = mrr_senate_house_tt
+			scope:holder = { has_realm_law = republic_assembly_composition_roman_senate }
+		}
+	}
+
+	cost = { treasury_or_gold = 800 }
+
+	character_modifier = {
+		vassal_opinion = 8
+		vassal_limit_max = 8
+	}
+
+	next_building = mrr_senate_house_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_senate_house_04 = {
+	type_icon = "icon_mrr_senate_house.dds"
+	construction_time = 1825
+	district_level_requirement = 4
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		custom_tooltip = {
+			text = mrr_senate_house_tt
+			scope:holder = { has_realm_law = republic_assembly_composition_roman_senate }
+		}
+	}
+
+	cost = { treasury_or_gold = 1600 }
+
+	character_modifier = {
+		vassal_opinion = 10
+		vassal_limit_max = 10
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_state_treasury_01 = {
+	type_icon = "icon_mrr_state_treasury.dds"
+	construction_time = 270
+	district_level_requirement = 1
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 200 }
+
+	character_modifier = {
+		civic_tax_mult = 0.05
+		urban_tax_mult = 0.04
+	}
+
+	next_building = mrr_state_treasury_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_state_treasury_02 = {
+	type_icon = "icon_mrr_state_treasury.dds"
+	construction_time = 365
+	district_level_requirement = 2
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 400 }
+
+	character_modifier = {
+		civic_tax_mult = 0.1
+		urban_tax_mult = 0.08
+	}
+
+	next_building = mrr_state_treasury_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_state_treasury_03 = {
+	type_icon = "icon_mrr_state_treasury.dds"
+	construction_time = 1095
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 800 }
+
+	character_modifier = {
+		civic_tax_mult = 0.15
+		urban_tax_mult = 0.11
+	}
+
+	next_building = mrr_state_treasury_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_state_treasury_04 = {
+	type_icon = "icon_mrr_state_treasury.dds"
+	construction_time = 1825
+	district_level_requirement = 4
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 1600 }
+
+	character_modifier = {
+		civic_tax_mult = 0.2
+		urban_tax_mult = 0.15
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_league_exchange_01 = {
+	type_icon = "icon_mrr_league_exchange.dds"
+	construction_time = 270
+	district_level_requirement = 1
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 200 }
+
+	character_modifier = {
+		trade_competitiveness_add = 8
+		commerce_tax_mult = 0.04
+	}
+
+	next_building = mrr_league_exchange_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_league_exchange_02 = {
+	type_icon = "icon_mrr_league_exchange.dds"
+	construction_time = 365
+	district_level_requirement = 2
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 400 }
+
+	character_modifier = {
+		trade_competitiveness_add = 15
+		commerce_tax_mult = 0.08
+	}
+
+	next_building = mrr_league_exchange_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_league_exchange_03 = {
+	type_icon = "icon_mrr_league_exchange.dds"
+	construction_time = 1095
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 800 }
+
+	character_modifier = {
+		trade_competitiveness_add = 23
+		commerce_tax_mult = 0.11
+	}
+
+	next_building = mrr_league_exchange_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_league_exchange_04 = {
+	type_icon = "icon_mrr_league_exchange.dds"
+	construction_time = 1825
+	district_level_requirement = 4
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 1600 }
+
+	character_modifier = {
+		trade_competitiveness_add = 30
+		max_trade_routes = 1
+		commerce_tax_mult = 0.15
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_republican_arsenal_01 = {
+	type_icon = "icon_mrr_republican_arsenal.dds"
+	construction_time = 270
+	district_level_requirement = 1
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 200 }
+
+	character_modifier = {
+		levy_size = 0.05
+	}
+
+	next_building = mrr_republican_arsenal_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_republican_arsenal_02 = {
+	type_icon = "icon_mrr_republican_arsenal.dds"
+	construction_time = 365
+	district_level_requirement = 2
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 400 }
+
+	character_modifier = {
+		men_at_arms_title_cap = 1
+		levy_size = 0.1
+	}
+
+	next_building = mrr_republican_arsenal_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_republican_arsenal_03 = {
+	type_icon = "icon_mrr_republican_arsenal.dds"
+	construction_time = 1095
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 800 }
+
+	character_modifier = {
+		men_at_arms_title_cap = 1
+		levy_size = 0.15
+	}
+
+	next_building = mrr_republican_arsenal_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_republican_arsenal_04 = {
+	type_icon = "icon_mrr_republican_arsenal.dds"
+	construction_time = 1825
+	district_level_requirement = 4
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 1600 }
+
+	character_modifier = {
+		men_at_arms_title_cap = 2
+		levy_size = 0.2
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_high_tribunal_01 = {
+	type_icon = "icon_mrr_high_tribunal.dds"
+	construction_time = 270
+	district_level_requirement = 1
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 200 }
+
+	character_modifier = {
+		tyranny_gain_mult = -0.06
+	}
+	county_modifier = {
+		control_baseline_add = 3
+		popular_opinion_add = 3
+	}
+
+	next_building = mrr_high_tribunal_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_high_tribunal_02 = {
+	type_icon = "icon_mrr_high_tribunal.dds"
+	construction_time = 365
+	district_level_requirement = 2
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 400 }
+
+	character_modifier = {
+		tyranny_gain_mult = -0.12
+	}
+	county_modifier = {
+		control_baseline_add = 5
+		popular_opinion_add = 5
+	}
+
+	next_building = mrr_high_tribunal_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_high_tribunal_03 = {
+	type_icon = "icon_mrr_high_tribunal.dds"
+	construction_time = 1095
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 800 }
+
+	character_modifier = {
+		tyranny_gain_mult = -0.18
+	}
+	county_modifier = {
+		control_baseline_add = 8
+		popular_opinion_add = 8
+	}
+
+	next_building = mrr_high_tribunal_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_high_tribunal_04 = {
+	type_icon = "icon_mrr_high_tribunal.dds"
+	construction_time = 1825
+	district_level_requirement = 4
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 1600 }
+
+	character_modifier = {
+		tyranny_gain_mult = -0.25
+	}
+	county_modifier = {
+		control_baseline_add = 10
+		popular_opinion_add = 10
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_great_aqueduct_01 = {
+	type_icon = "icon_mrr_great_aqueduct.dds"
+	construction_time = 270
+	district_level_requirement = 1
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 200 }
+
+	county_modifier = {
+		prosperity_growth_factor = 0.05
+		epidemic_resistance = 5
+	}
+	province_modifier = {
+		province_size_baseline_add = 10
+	}
+
+	next_building = mrr_great_aqueduct_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_great_aqueduct_02 = {
+	type_icon = "icon_mrr_great_aqueduct.dds"
+	construction_time = 365
+	district_level_requirement = 2
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 400 }
+
+	county_modifier = {
+		prosperity_growth_factor = 0.1
+		epidemic_resistance = 10
+	}
+	province_modifier = {
+		province_size_baseline_add = 25
+	}
+
+	next_building = mrr_great_aqueduct_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_great_aqueduct_03 = {
+	type_icon = "icon_mrr_great_aqueduct.dds"
+	construction_time = 1095
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 800 }
+
+	county_modifier = {
+		prosperity_growth_factor = 0.15
+		epidemic_resistance = 15
+	}
+	province_modifier = {
+		province_size_baseline_add = 35
+	}
+
+	next_building = mrr_great_aqueduct_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_great_aqueduct_04 = {
+	type_icon = "icon_mrr_great_aqueduct.dds"
+	construction_time = 1825
+	district_level_requirement = 4
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 1600 }
+
+	county_modifier = {
+		prosperity_growth_factor = 0.2
+		epidemic_resistance = 20
+	}
+	province_modifier = {
+		province_size_baseline_add = 50
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_state_archive_01 = {
+	type_icon = "icon_mrr_state_archive.dds"
+	construction_time = 270
+	district_level_requirement = 1
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 200 }
+
+	character_modifier = {
+		learning = 1
+		monthly_lifestyle_xp_gain_mult = 0.04
+	}
+
+	next_building = mrr_state_archive_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_state_archive_02 = {
+	type_icon = "icon_mrr_state_archive.dds"
+	construction_time = 365
+	district_level_requirement = 2
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 400 }
+
+	character_modifier = {
+		learning = 1
+		monthly_lifestyle_xp_gain_mult = 0.08
+	}
+
+	next_building = mrr_state_archive_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_state_archive_03 = {
+	type_icon = "icon_mrr_state_archive.dds"
+	construction_time = 1095
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 800 }
+
+	character_modifier = {
+		learning = 2
+		monthly_lifestyle_xp_gain_mult = 0.11
+	}
+
+	next_building = mrr_state_archive_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_state_archive_04 = {
+	type_icon = "icon_mrr_state_archive.dds"
+	construction_time = 1825
+	district_level_requirement = 4
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 1600 }
+
+	character_modifier = {
+		learning = 3
+		monthly_lifestyle_xp_gain_mult = 0.15
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_hall_of_envoys_01 = {
+	type_icon = "icon_mrr_hall_of_envoys.dds"
+	construction_time = 270
+	district_level_requirement = 1
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 200 }
+
+	character_modifier = {
+		diplomacy = 1
+		independent_ruler_opinion = 3
+	}
+
+	next_building = mrr_hall_of_envoys_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_hall_of_envoys_02 = {
+	type_icon = "icon_mrr_hall_of_envoys.dds"
+	construction_time = 365
+	district_level_requirement = 2
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 400 }
+
+	character_modifier = {
+		diplomacy = 1
+		independent_ruler_opinion = 5
+	}
+
+	next_building = mrr_hall_of_envoys_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_hall_of_envoys_03 = {
+	type_icon = "icon_mrr_hall_of_envoys.dds"
+	construction_time = 1095
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 800 }
+
+	character_modifier = {
+		diplomacy = 2
+		independent_ruler_opinion = 8
+	}
+
+	next_building = mrr_hall_of_envoys_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_hall_of_envoys_04 = {
+	type_icon = "icon_mrr_hall_of_envoys.dds"
+	construction_time = 1825
+	district_level_requirement = 4
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 1600 }
+
+	character_modifier = {
+		diplomacy = 3
+		independent_ruler_opinion = 10
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_triumphal_way_01 = {
+	type_icon = "icon_mrr_triumphal_way.dds"
+	construction_time = 270
+	district_level_requirement = 1
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 200 }
+
+	character_modifier = {
+		monthly_prestige_gain_mult = 0.05
+		monthly_dynasty_prestige_mult = 0.03
+		knight_effectiveness_mult = 0.06
+	}
+
+	next_building = mrr_triumphal_way_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_triumphal_way_02 = {
+	type_icon = "icon_mrr_triumphal_way.dds"
+	construction_time = 365
+	district_level_requirement = 2
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 400 }
+
+	character_modifier = {
+		monthly_prestige_gain_mult = 0.1
+		monthly_dynasty_prestige_mult = 0.05
+		knight_effectiveness_mult = 0.12
+	}
+
+	next_building = mrr_triumphal_way_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_triumphal_way_03 = {
+	type_icon = "icon_mrr_triumphal_way.dds"
+	construction_time = 1095
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 800 }
+
+	character_modifier = {
+		monthly_prestige_gain_mult = 0.15
+		monthly_dynasty_prestige_mult = 0.08
+		knight_effectiveness_mult = 0.18
+	}
+
+	next_building = mrr_triumphal_way_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_triumphal_way_04 = {
+	type_icon = "icon_mrr_triumphal_way.dds"
+	construction_time = 1825
+	district_level_requirement = 4
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 1600 }
+
+	character_modifier = {
+		monthly_prestige_gain_mult = 0.2
+		monthly_dynasty_prestige_mult = 0.1
+		knight_effectiveness_mult = 0.25
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_public_works_office_01 = {
+	type_icon = "icon_mrr_public_works_office.dds"
+	construction_time = 270
+	district_level_requirement = 1
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 200 }
+
+	character_modifier = {
+		build_gold_cost = -0.04
+		build_speed = -0.04
+	}
+
+	next_building = mrr_public_works_office_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_public_works_office_02 = {
+	type_icon = "icon_mrr_public_works_office.dds"
+	construction_time = 365
+	district_level_requirement = 2
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 400 }
+
+	character_modifier = {
+		build_gold_cost = -0.08
+		build_speed = -0.08
+	}
+
+	next_building = mrr_public_works_office_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_public_works_office_03 = {
+	type_icon = "icon_mrr_public_works_office.dds"
+	construction_time = 1095
+	district_level_requirement = 3
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 800 }
+
+	character_modifier = {
+		build_gold_cost = -0.11
+		build_speed = -0.11
+	}
+
+	next_building = mrr_public_works_office_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_public_works_office_04 = {
+	type_icon = "icon_mrr_public_works_office.dds"
+	construction_time = 1825
+	district_level_requirement = 4
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 1600 }
+
+	character_modifier = {
+		build_gold_cost = -0.15
+		build_speed = -0.15
+	}
+
+	ai_value = { base = 50 }
+}

@@ -75,6 +75,34 @@ It costs 5,000 prestige and 3,000 treasury (or gold), and makes you a **Supreme 
 
 The bonus belongs to the republic, so it passes to each new ruler along with the title. The Roman Republic is already a hegemony, so it keeps its own title and gains only the bonus.
 
+## The Capitol District
+
+A Supreme Republic can take **Clear Ground for the Capitol** once, for 1,000 prestige and 500 treasury (or gold). It adds a district slot to your capital that only the Capitol District can fill.
+
+- The slot is a special district slot, so your capital must not already have one. That is likely to rule out capitals with wonders, such as Venice, Rome or Constantinople.
+- The district works only while its holder is a republic.
+
+The district has four levels, costing 300, 600, 1,200 and 1,800. Each level adds one district slot and one building slot. At level 4 it gives +4 of each, +15% civic taxes, +10 popular opinion and +10% prestige.
+
+A World City normally has seven district slots, so level 4 makes eleven. That is room for all seven urban districts, plus Royal Household, Bureaucratic, Walls and Military.
+
+You choose four buildings from ten. Each has four levels, costing 200, 400, 800 and 1,600, and needs the district at the same level. Values at level 4:
+
+| Building | Effect |
+|---|---|
+| Senate House (needs the Roman Senate law) | +10 vassal opinion, +10 vassal limit |
+| State Treasury | +20% civic taxes, +15% urban taxes |
+| League Exchange | +30 trade competitiveness, +1 trade route, +15% commerce taxes |
+| Republican Arsenal | +2 title men-at-arms regiments, +20% levies |
+| High Tribunal | +10 control, +10 popular opinion, -25% tyranny gain |
+| Great Aqueduct | +50 settlement size baseline, +20% prosperity growth, +20 plague resistance |
+| State Archive | +3 learning, +15% lifestyle experience |
+| Hall of Envoys | +3 diplomacy, +10 independent ruler opinion |
+| Triumphal Way | +20% prestige, +10% renown, +25% knight effectiveness |
+| Public Works Office | -15% building cost, 15% faster construction |
+
+Taxes, levies and building discounts apply to your whole domain. Control, popular opinion, prosperity and plague resistance apply to the capital county.
+
 ## Testing
 
 Checked without the game: every trigger, effect, law, title, culture, faith, innovation, modifier and icon used was compared with published 1.21 data, and the script was run through ck3-tiger. That tool only supports 1.19, so its reports on newer features were checked by hand.
@@ -85,7 +113,8 @@ To check in the game, with `-debug_mode` and `error.log` open:
 2. Proclaim a special republic. Confirm your patrician families, title men-at-arms, trade monopolies and Trade League membership all survive.
 3. Repeat as a league leader, and as the Frisian Freedom under the emperor.
 4. Take Call for Republican Supremacy. Confirm the new hegemony is named a Supreme Republic, still leads the league and keeps its monopolies. Then let an election pass, and confirm the modifier moves to the new ruler and leaves the old one.
-5. Look at the coats of arms and decision pictures.
+5. Take Clear Ground for the Capitol. Confirm the slot accepts only the Capitol District, that each level adds a district slot, and that Public Works Office makes construction faster, not slower.
+6. Look at the building icons, coats of arms and decision pictures.
 
 Step 2 matters most: the game's own code that dissolves patricians when a republic's title is lost was not fully visible, so the swap follows the order the base game uses.
 

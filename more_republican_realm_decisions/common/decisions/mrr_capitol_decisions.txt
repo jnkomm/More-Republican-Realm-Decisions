@@ -1,0 +1,51 @@
+﻿# Unlocked by Call for Republican Supremacy. Once per republic
+mrr_clear_ground_for_capitol_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+	ai_check_interval = 24
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		primary_title = {
+			has_variable = mrr_republican_supremacy
+			NOT = { has_variable = mrr_capitol_ground_cleared }
+		}
+	}
+
+	is_valid = {
+		custom_tooltip = {
+			text = mrr_capitol_slot_free_tt
+			capital_province ?= { has_special_district_slot = no }
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+			at_war = no
+		}
+	}
+
+	cost = {
+		prestige = 1000
+		treasury_or_gold = 500
+	}
+
+	effect = {
+		custom_tooltip = mrr_capitol_effect_tt
+		hidden_effect = {
+			capital_province = { add_special_district_slot = mrr_capitol_district }
+			primary_title = { set_variable = mrr_capitol_ground_cleared }
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}

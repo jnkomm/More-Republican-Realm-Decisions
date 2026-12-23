@@ -25,12 +25,22 @@ mrr_supremacy_title_gained = {
 					gdp_is_republic_title_trigger = yes
 					NOT = { has_variable = mrr_republican_supremacy }
 				}
-				any_held_title = {
-					has_variable = mrr_republican_supremacy
-					tier < scope:title.tier
+				OR = {
+					any_held_title = {
+						has_variable = mrr_republican_supremacy
+						tier < scope:title.tier
+					}
+					# Restoring the Roman Republic replaces a Supreme Republic at the same tier
+					scope:title = title:h_roman_republic
 				}
 			}
 			scope:title = { set_variable = mrr_republican_supremacy }
+			if = {
+				limit = {
+					any_held_title = { has_variable = mrr_capitol_ground_cleared }
+				}
+				scope:title = { set_variable = mrr_capitol_ground_cleared }
+			}
 		}
 		if = {
 			limit = {

@@ -1,0 +1,22 @@
+﻿# Takes a special district slot, which the decision Clear Ground for the Capitol adds for this district alone.
+mrr_capitol_district = {
+	type = special
+	primary_building = mrr_pb_capitol_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		mrr_senate_house_01
+		mrr_state_treasury_01
+		mrr_league_exchange_01
+		mrr_republican_arsenal_01
+		mrr_high_tribunal_01
+		mrr_great_aqueduct_01
+		mrr_state_archive_01
+		mrr_hall_of_envoys_01
+		mrr_triumphal_way_01
+		mrr_public_works_office_01
+	}
+}

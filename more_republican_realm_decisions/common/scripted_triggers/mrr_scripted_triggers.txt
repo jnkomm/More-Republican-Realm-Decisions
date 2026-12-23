@@ -86,3 +86,11 @@ mrr_free_or_immediate_trigger = {
 		}
 	}
 }
+
+# The Capitol District only works in the hands of a republic. Scope: province
+mrr_capitol_enabled_trigger = {
+	custom_tooltip = {
+		text = mrr_capitol_enabled_tt
+		scope:holder = { government_has_flag = government_is_republic }
+	}
+}
