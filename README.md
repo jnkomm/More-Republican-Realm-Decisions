@@ -84,9 +84,9 @@ A Supreme Republic can take **Clear Ground for the Capitol** once, for 1,000 pre
 - It works only while its holder is a republic.
 - If your capital shrinks and loses slots, the game switches off the lowest districts in your list. Keep the Capitol at the top.
 
-The district has four levels. The decision pays for the first, and the others cost 600, 1,200 and 1,800. Each level adds one district slot and one building slot. At level 4 it gives +4 of each, +15% civic taxes, +10 popular opinion and +10% prestige.
+The district has four levels. The decision pays for the first, and the others cost 600, 1,200 and 1,800. Level 1 gives two district slots and one building slot, and each further level adds one of each. At level 4 it gives +5 district slots, +4 building slots, +15% civic taxes, +10 popular opinion and +10% prestige.
 
-A World City normally has seven district slots, so level 4 makes eleven, not counting the Capitol's own. That is room for all seven urban districts, plus Royal Household, Bureaucratic, Walls and Military.
+A World City normally has seven district slots, so level 4 makes twelve, not counting the Capitol's own. That is room for all seven urban districts, plus Royal Household, Bureaucratic, Walls and Military, with one to spare.
 
 You choose four buildings from ten. Each has four levels, costing 200, 400, 800 and 1,600, and needs the district at the same level. Values at level 4:
 
@@ -105,6 +105,12 @@ You choose four buildings from ten. Each has four levels, costing 200, 400, 800 
 
 Taxes, levies and building discounts apply to your whole domain. Control, popular opinion, prosperity and plague resistance apply to the capital county.
 
+### Found an Entrepôt
+
+Once the Capitol District is built, this decision builds a level 1 Entrepôt District in the same holding, for 500 prestige and 600 treasury (or gold). An Entrepôt lets you import luxury goods and resell them in your own market. In the base game they exist only in fixed places and cannot be built.
+
+It has a slot of its own, so it uses none of your standard slots. The decision does not appear if your capital already has an Entrepôt, as Venice, Novgorod and Constantinople do. Upgrades follow the base game's own costs and innovations.
+
 ## Testing
 
 Checked without the game: every trigger, effect, law, title, culture, faith, innovation, modifier and icon used was compared with published 1.21 data, and the script was run through ck3-tiger. That tool only supports 1.19, so its reports on newer features were checked by hand.
@@ -116,7 +122,8 @@ To check in the game, with `-debug_mode` and `error.log` open:
 3. Repeat as a league leader, and as the Frisian Freedom under the emperor.
 4. Take Call for Republican Supremacy. Confirm the new hegemony is named a Supreme Republic, still leads the league and keeps its monopolies. Then let an election pass, and confirm the modifier moves to the new ruler and leaves the old one.
 5. Take Clear Ground for the Capitol. Confirm the Capitol District appears after a day or so, including in a capital with a wonder, that it can be upgraded, that each level adds a district slot, and that Public Works Office makes construction faster, not slower.
-6. Look at the building icons, coats of arms and decision pictures.
+6. Take Found an Entrepôt. Confirm the district appears at once and can be upgraded.
+7. Look at the building icons, coats of arms and decision pictures.
 
 Step 2 matters most: the game's own code that dissolves patricians when a republic's title is lost was not fully visible, so the swap follows the order the base game uses.
 

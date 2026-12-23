@@ -18,7 +18,7 @@ mrr_pb_capitol_01 = {
 		popular_opinion_add = 3
 	}
 	province_modifier = {
-		district_slot_add = 1
+		district_slot_add = 2
 		building_slots_for_host_district = 1
 	}
 
@@ -43,7 +43,7 @@ mrr_pb_capitol_02 = {
 		popular_opinion_add = 5
 	}
 	province_modifier = {
-		district_slot_add = 2
+		district_slot_add = 3
 		building_slots_for_host_district = 2
 	}
 
@@ -68,7 +68,7 @@ mrr_pb_capitol_03 = {
 		popular_opinion_add = 8
 	}
 	province_modifier = {
-		district_slot_add = 3
+		district_slot_add = 4
 		building_slots_for_host_district = 3
 	}
 
@@ -93,7 +93,7 @@ mrr_pb_capitol_04 = {
 		popular_opinion_add = 10
 	}
 	province_modifier = {
-		district_slot_add = 4
+		district_slot_add = 5
 		building_slots_for_host_district = 4
 	}
 
