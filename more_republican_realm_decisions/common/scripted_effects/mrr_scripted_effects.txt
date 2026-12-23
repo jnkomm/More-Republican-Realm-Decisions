@@ -1,4 +1,182 @@
-﻿# Replaces the republic's title with a special one of the SAME tier.
+﻿# Moves everything the republic's old title carries over to its new one, then retires the old title.
+# Follows the order of vanilla's gdp_rank_up_republic_effect. The new title must already be held.
+# Scopes needed: mrr_founder, mrr_old_title, mrr_new_title
+mrr_move_republic_to_new_title_effect = {
+	scope:mrr_founder = {
+		if = {
+			limit = {
+				scope:mrr_old_title = { has_variable = mrr_republican_supremacy }
+			}
+			scope:mrr_new_title = { set_variable = mrr_republican_supremacy }
+		}
+		set_primary_title_to = scope:mrr_new_title
+
+		# Title men-at-arms
+		if = {
+			limit = {
+				scope:mrr_old_title = {
+					any_title_maa_regiment = { }
+				}
+			}
+			scope:mrr_old_title = { transfer_title_maa_ownership = scope:mrr_new_title }
+		}
+
+		# Trade League: the new title takes the old one's seat, and its leadership if it had it
+		scope:mrr_old_title.title_confederation ?= {
+			if = {
+				limit = { confederation_type = confederation_type:trade_league }
+				save_scope_as = mrr_trade_league
+				leading_title = { save_scope_as = mrr_league_leader }
+			}
+		}
+		scope:mrr_trade_league ?= {
+			add_to_variable_list = {
+				name = rank_change_members
+				target = scope:mrr_founder
+			}
+			add_to_variable_list = {
+				name = rank_change_titles
+				target = scope:mrr_old_title
+			}
+			add_to_variable_list = {
+				name = rank_change_titles
+				target = scope:mrr_new_title
+			}
+			remove_confederation_member_title = scope:mrr_old_title
+			add_confederation_member_title = scope:mrr_new_title
+			if = {
+				limit = { scope:mrr_league_leader ?= scope:mrr_old_title }
+				# Saved as in vanilla, in case TRADE_LEAGUE_BASE_NAME needs it
+				scope:mrr_founder = { save_scope_as = league_creator }
+				set_leading_title = scope:mrr_new_title
+				if = {
+					limit = { exists = var:is_hanseatic_league }
+					set_coa = k_hansa
+					set_confederation_name = HANSEATIC_LEAGUE_NAME
+				}
+				else = {
+					set_coa = scope:mrr_new_title
+					set_confederation_name = TRADE_LEAGUE_BASE_NAME
+				}
+			}
+			clear_variable_list = rank_change_members
+			clear_variable_list = rank_change_titles
+		}
+
+		# Trade monopolies cannot change owner, so they are made again under the new title.
+		# Same steps as vanilla's gdp_merchant_recreate_trade_monopolies_for_new_owner_effect
+		if = {
+			limit = {
+				scope:mrr_old_title = { title_has_trade_monopoly = yes }
+			}
+			scope:mrr_old_title = {
+				every_trade_monopoly_for_title = {
+					add_to_temporary_list = mrr_monopolies_to_move
+				}
+			}
+			every_in_list = {
+				list = mrr_monopolies_to_move
+				monopoly_trade_market = { save_temporary_scope_as = mrr_monopoly_market }
+				destroy_trade_monopoly = yes
+				if = {
+					limit = { is_complete_monopoly = yes }
+					if = {
+						limit = { monopoly_type = exploitative }
+						create_trade_monopoly = {
+							type = exploitative
+							is_complete = yes
+							owning_title = scope:mrr_new_title
+							trade_market = scope:mrr_monopoly_market
+						}
+					}
+					else = {
+						create_trade_monopoly = {
+							type = normal
+							is_complete = yes
+							owning_title = scope:mrr_new_title
+							trade_market = scope:mrr_monopoly_market
+						}
+					}
+				}
+				else = {
+					monopoly_trade_good_category = { save_temporary_scope_as = mrr_monopoly_category }
+					if = {
+						limit = { monopoly_type = exploitative }
+						create_trade_monopoly = {
+							type = exploitative
+							owning_title = scope:mrr_new_title
+							trade_market = scope:mrr_monopoly_market
+							trade_good_category = scope:mrr_monopoly_category
+						}
+					}
+					else = {
+						create_trade_monopoly = {
+							type = normal
+							owning_title = scope:mrr_new_title
+							trade_market = scope:mrr_monopoly_market
+							trade_good_category = scope:mrr_monopoly_category
+						}
+					}
+				}
+			}
+		}
+
+		# Retire the old title only if it was purely republican. One with de jure land is kept
+		if = {
+			limit = {
+				scope:mrr_old_title = {
+					this != scope:mrr_new_title
+					gdp_is_republic_title_trigger = yes
+				}
+			}
+			destroy_title = scope:mrr_old_title
+		}
+
+		remove_character_flag = gdp_ranking_up_republic
+		update_assembly = yes
+	}
+}
+
+# Raises a Grand Republic to a hegemony. Uses the same title type as vanilla's rank-up effect.
+# The republic_tier_empire law is kept: it accepts any tier from empire up.
+# A republic that is already a hegemony, i.e. the Roman Republic, keeps its title.
+# Scope: the republic's ruler
+mrr_become_supreme_republic_effect = {
+	save_scope_as = mrr_founder
+	primary_title = {
+		save_scope_as = mrr_old_title
+		save_scope_as = mrr_new_title
+	}
+	if = {
+		limit = { primary_title.tier < tier_hegemony }
+		# Same scope names as vanilla, in case NEW_REPUBLIC_TITLE_TIER_NAME needs them
+		save_scope_as = republican_founder
+		primary_title = { save_scope_as = old_republic_title }
+
+		add_character_flag = gdp_ranking_up_republic
+		create_dynamic_title = {
+			type = title_type_republic
+			tier = hegemony
+			holder = scope:mrr_founder
+			name = NEW_REPUBLIC_TITLE_TIER_NAME
+			adj = NEW_REPUBLIC_TITLE_TIER_ADJ
+			save_scope_as = mrr_new_title
+		}
+		scope:mrr_new_title = {
+			set_coa = scope:mrr_old_title
+			set_color_from_title = scope:mrr_old_title
+			copy_title_history = scope:mrr_old_title
+			set_capital_county = scope:mrr_founder.capital_county
+			set_no_automatic_claims = yes
+		}
+		mrr_move_republic_to_new_title_effect = yes
+	}
+	# Stored on the title so that it outlives the ruler, as a tier law would
+	scope:mrr_new_title = { set_variable = mrr_republican_supremacy }
+	add_character_modifier = mrr_republican_supremacy_modifier
+}
+
+# Replaces the republic's title with a special one of the SAME tier.
 #
 # Why it works this way (all mirrors vanilla 1.21):
 #  - A republic's title must be purely titular. gdp_is_republic_title_trigger fails for any title with
@@ -8,7 +186,7 @@
 #    The flag gdp_ranking_up_republic, which the tier laws check, is also set while titles change hands.
 #  - The new title is held before the old one goes, because losing a republic's last title makes
 #    on_title_lost dissolve the patrician families.
-#  - Men-at-arms and Trade League membership are carried over, as when a republic rises in tier.
+#  - Men-at-arms, Trade League seat and monopolies are carried over, as when a republic rises in tier.
 #
 # Scope: the republic's ruler. TITLE = title key without "title:"
 mrr_proclaim_special_republic_effect = {
@@ -35,69 +213,7 @@ mrr_proclaim_special_republic_effect = {
 			set_capital_county = scope:mrr_founder.capital_county
 			set_no_automatic_claims = yes
 		}
-		if = {
-			limit = {
-				scope:mrr_old_title = { has_variable = mrr_republican_supremacy }
-			}
-			scope:mrr_new_title = { set_variable = mrr_republican_supremacy }
-		}
-		set_primary_title_to = scope:mrr_new_title
-
-		# Trade League: the new title takes the old one's seat, and its leadership if it had it
-		scope:mrr_old_title.title_confederation ?= {
-			if = {
-				limit = { confederation_type = confederation_type:trade_league }
-				save_scope_as = mrr_trade_league
-				leading_title = { save_scope_as = mrr_league_leader }
-			}
-		}
-		scope:mrr_trade_league ?= {
-			# Same lists and order as vanilla's gdp_rank_up_republic_effect
-			add_to_variable_list = {
-				name = rank_change_members
-				target = scope:mrr_founder
-			}
-			add_to_variable_list = {
-				name = rank_change_titles
-				target = scope:mrr_old_title
-			}
-			add_to_variable_list = {
-				name = rank_change_titles
-				target = scope:mrr_new_title
-			}
-			remove_confederation_member_title = scope:mrr_old_title
-			add_confederation_member_title = scope:mrr_new_title
-			if = {
-				limit = { scope:mrr_league_leader ?= scope:mrr_old_title }
-				set_leading_title = scope:mrr_new_title
-			}
-			clear_variable_list = rank_change_members
-			clear_variable_list = rank_change_titles
-		}
-
-		# Retire the old title only if it was a purely republican one. A title with de jure land, or one
-		# that owns a trade monopoly, is kept so that nothing is lost.
-		if = {
-			limit = {
-				scope:mrr_old_title = {
-					this != scope:mrr_new_title
-					gdp_is_republic_title_trigger = yes
-					title_has_trade_monopoly = no
-				}
-			}
-			if = {
-				limit = {
-					scope:mrr_old_title = {
-						any_title_maa_regiment = { }
-					}
-				}
-				scope:mrr_old_title = { transfer_title_maa_ownership = scope:mrr_new_title }
-			}
-			destroy_title = scope:mrr_old_title
-		}
-
-		remove_character_flag = gdp_ranking_up_republic
-		update_assembly = yes
+		mrr_move_republic_to_new_title_effect = yes
 	}
 
 	add_prestige = major_prestige_gain

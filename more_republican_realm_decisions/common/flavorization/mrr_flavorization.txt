@@ -1,0 +1,7 @@
+﻿# Names hegemony-tier republics "Supreme Republic". The Roman Republic has its own fixed name.
+mrr_supreme_republic = {
+	type = title
+	tier = hegemony
+	priority = 100
+	governments = { republic_government }
+}

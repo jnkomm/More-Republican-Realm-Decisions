@@ -50,21 +50,22 @@ Venice, Genoa, Pisa, the Swiss Confederation, the Hanseatic League, the Lombard 
 Design choices worth knowing:
 
 - The titles hold no de jure land, because the game only treats a title as a republic's if it has none.
-- An old title that has de jure land, or owns a trade monopoly, is kept rather than destroyed.
+- Trade monopolies, title men-at-arms and your Trade League seat move to the new title. An old title that has de jure land is kept rather than destroyed.
 - Raising a special duchy to kingdom tier through the normal tier law replaces it with a generic title, as the base game does with any republic.
 
 ## Republican Supremacy
 
-**Call for Republican Supremacy** is a major decision for the leader of a Trade League with:
+**Call for Republican Supremacy** raises a Grand Republic to **hegemony tier**. You must be independent, hold the Grand Republic law and lead a Trade League with:
 
 - Cohesion level 4, Mercantile Union (95 or more)
 - at least 10 members
 - a capital that is a World City (Settlement Size 10)
 
-It costs 5,000 prestige and 3,000 treasury (or gold), and makes you a **Supreme Republic**. The gains continue the steps between the base game's republic tier laws, on top of your current tier:
+It costs 5,000 prestige and 3,000 treasury (or gold), and makes you a **Supreme Republic**. The gains continue the steps between the base game's republic tier laws:
 
 | | Republic | Most Serene | Grand Republic | Supreme Republic |
 |---|---|---|---|---|
+| Title tier | Duchy | Kingdom | Empire | Hegemony |
 | Domain limit | +3 | +4 | +5 | +6 |
 | Vassal limit | +5 | +10 | +15 | +20 |
 | Trade posts | +1 | +2 | +3 | +4 |
@@ -72,7 +73,7 @@ It costs 5,000 prestige and 3,000 treasury (or gold), and makes you a **Supreme 
 | Trade competitiveness | +30 | +40 | +50 | +60 |
 | Trade capacity | +10 | +15 | +30 | +45 |
 
-The bonus belongs to the republic, so it passes to each new ruler and is kept when the republic rises in tier.
+The bonus belongs to the republic, so it passes to each new ruler along with the title. The Roman Republic is already a hegemony, so it keeps its own title and gains only the bonus.
 
 ## Testing
 
@@ -81,9 +82,9 @@ Checked without the game: every trigger, effect, law, title, culture, faith, inn
 To check in the game, with `-debug_mode` and `error.log` open:
 
 1. Load the mod and confirm `error.log` has no line mentioning `mrr_`.
-2. Proclaim a special republic. Confirm your patrician families, title men-at-arms and Trade League membership all survive.
+2. Proclaim a special republic. Confirm your patrician families, title men-at-arms, trade monopolies and Trade League membership all survive.
 3. Repeat as a league leader, and as the Frisian Freedom under the emperor.
-4. Take Call for Republican Supremacy, then let an election pass. Confirm the modifier moves to the new ruler and leaves the old one.
+4. Take Call for Republican Supremacy. Confirm the new hegemony is named a Supreme Republic, still leads the league and keeps its monopolies. Then let an election pass, and confirm the modifier moves to the new ruler and leaves the old one.
 5. Look at the coats of arms and decision pictures.
 
 Step 2 matters most: the game's own code that dissolves patricians when a republic's title is lost was not fully visible, so the swap follows the order the base game uses.

@@ -17,6 +17,8 @@ mrr_republican_supremacy_decision = {
 	}
 
 	is_valid = {
+		is_independent_ruler = yes
+		has_realm_law = republic_tier_empire
 		# Cohesion level 4, Mercantile Union, begins at 95
 		custom_tooltip = {
 			text = mrr_supremacy_cohesion_tt
@@ -53,6 +55,7 @@ mrr_republican_supremacy_decision = {
 		show_as_tooltip = {
 			add_character_modifier = mrr_republican_supremacy_modifier
 		}
+		custom_tooltip = mrr_supremacy_hegemony_tt
 		custom_tooltip = mrr_supremacy_effect_tt
 		trigger_event = mrr_supremacy_events.0001
 	}

@@ -11,9 +11,8 @@ mrr_supremacy_events.0001 = {
 	}
 
 	immediate = {
-		# Stored on the title so that it outlives the ruler, as a tier law would
-		primary_title = { set_variable = mrr_republican_supremacy }
-		add_character_modifier = mrr_republican_supremacy_modifier
+		hidden_effect = { mrr_become_supreme_republic_effect = yes }
+		mrr_notify_neighbors_of_special_republic_effect = yes
 	}
 
 	option = {
