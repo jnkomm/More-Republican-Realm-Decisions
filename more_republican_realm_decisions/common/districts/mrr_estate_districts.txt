@@ -1,0 +1,1973 @@
+﻿# Capitol Estates. Left out of every holding type's district list on purpose:
+# only Expand Capitol Resources can place them. See mrr_estate_buildings.txt
+
+mrr_estate_wood_district = {
+	type = regular
+	primary_building = mrr_estate_wood_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		charcoal_production_1
+		forest_glass_1
+		firewood_collection_1
+		lacquerware_workshop_1
+		hunting_lodges_1
+		naphta_pit_1
+		small_mining_pit_1
+		iron_freeminers_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_grain_district = {
+	type = regular
+	primary_building = mrr_estate_grain_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		beer_brewery_1
+		grain_distillery_1
+		straw_weavery_1
+		pasta_mill_1
+		bran_mill_1
+		grain_stores_1
+		communal_bread_ovens_1
+		biscuit_bakery_1
+		naphta_pit_1
+		small_mining_pit_1
+		cooper_workshop_1
+		seasonal_labor_shared_1
+		qanat_system_1
+		irrigation_network_1
+		monsoon_water_management_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_wool_district = {
+	type = regular
+	primary_building = mrr_estate_wool_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		textiles_wool_building_1
+		rug_weaving_1
+		wool_oil_finishing_1
+		ointment_maker_1
+		fulling_mill_1
+		wool_cheesemaker_1
+		naphta_pit_1
+		small_mining_pit_1
+		wool_tannery_1
+		paper_workshop_1
+		dyehouse_1
+		seasonal_labor_shared_1
+		cordwainers_1
+		saddlers_1
+		minor_forestry_1
+		iron_freeminers_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_cattle_district = {
+	type = regular
+	primary_building = mrr_estate_cattle_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		cheesemaker_1
+		cheese_cave_1
+		butchery_1
+		tallow_rendering_1
+		manure_piles_1
+		naphta_pit_1
+		small_mining_pit_1
+		cattle_tannery_1
+		seasonal_labor_shared_1
+		cordwainers_1
+		saddlers_1
+		minor_forestry_1
+		iron_freeminers_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_cotton_district = {
+	type = regular
+	primary_building = mrr_estate_cotton_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		textiles_cotton_building_1
+		wickmaker_1
+		quilting_workshop_1
+		cottonseed_mill_1
+		mixed_fabric_weaver_1
+		naphta_pit_1
+		small_mining_pit_1
+		paper_workshop_1
+		dyehouse_1
+		seasonal_labor_shared_1
+		qanat_system_1
+		irrigation_network_1
+		monsoon_water_management_1
+		minor_forestry_1
+		iron_freeminers_1
+		fishing_villages_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_stone_district = {
+	type = regular
+	primary_building = mrr_estate_stone_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		stone_masons_1
+		stone_statue_workshop_1
+		millstone_workshop_1
+		whetstone_workshop_1
+		mortar_workshop_1
+		grindstone_maker_1
+		quarry_port_1
+		naphta_pit_1
+		small_mining_pit_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_fish_district = {
+	type = regular
+	primary_building = mrr_estate_fish_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		fish_oil_vats_1
+		glue_cauldrons_1
+		pearl_fishery_1
+		garum_vats_1
+		fish_saltery_1
+		netmakers_1
+		walrus_hunting_camp_1
+		naphta_pit_1
+		small_mining_pit_1
+		cooper_workshop_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_wine_district = {
+	type = regular
+	primary_building = mrr_estate_wine_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		beam_press_1
+		syrup_boiling_vats_1
+		vinegar_stores_1
+		wine_distillery_1
+		tartar_collector_1
+		long_term_wine_storage_1
+		naphta_pit_1
+		small_mining_pit_1
+		cooper_workshop_1
+		seasonal_labor_shared_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_oil_district = {
+	type = regular
+	primary_building = mrr_estate_oil_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		oil_soapworks_1
+		olive_mill_1
+		oil_apothecary_1
+		oil_waxworks_1
+		naphta_pit_1
+		small_mining_pit_1
+		cooper_workshop_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_rice_district = {
+	type = regular
+	primary_building = mrr_estate_rice_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		rice_winery_1
+		rice_straw_weaving_1
+		rice_thatching_1
+		rice_bran_mill_1
+		husk_warehouse_1
+		fine_flour_mills_1
+		rice_confectionary_1
+		naphta_pit_1
+		small_mining_pit_1
+		cooper_workshop_1
+		seasonal_labor_shared_1
+		qanat_system_1
+		irrigation_network_1
+		monsoon_water_management_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_millet_district = {
+	type = regular
+	primary_building = mrr_estate_millet_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		double_cropping_1
+		sorghum_stalk_builder_1
+		millet_distillery_1
+		fodder_stores_1
+		millet_brewery_1
+		millet_granaries_1
+		naphta_pit_1
+		small_mining_pit_1
+		seasonal_labor_shared_1
+		qanat_system_1
+		irrigation_network_1
+		monsoon_water_management_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_iron_district = {
+	type = regular
+	primary_building = mrr_estate_iron_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		bronze_artisan_workshop_1
+		bell_foundry_1
+		artillery_works_1
+		mint_1
+		jewellers_workshop_1
+		blast_furnace_1
+		wind_furnace_1
+		weapon_armor_smith_1
+		alum_apothecary_1
+		tool_smith_1
+		naphta_pit_1
+		iron_freeminers_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_copper_district = {
+	type = regular
+	primary_building = mrr_estate_copper_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		bronze_artisan_workshop_1
+		bell_foundry_1
+		artillery_works_1
+		mint_1
+		jewellers_workshop_1
+		blast_furnace_1
+		wind_furnace_1
+		weapon_armor_smith_1
+		alum_apothecary_1
+		tool_smith_1
+		naphta_pit_1
+		iron_freeminers_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_silver_district = {
+	type = regular
+	primary_building = mrr_estate_silver_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		bronze_artisan_workshop_1
+		bell_foundry_1
+		artillery_works_1
+		mint_1
+		jewellers_workshop_1
+		blast_furnace_1
+		wind_furnace_1
+		weapon_armor_smith_1
+		alum_apothecary_1
+		tool_smith_1
+		naphta_pit_1
+		iron_freeminers_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_gold_district = {
+	type = regular
+	primary_building = mrr_estate_gold_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		bronze_artisan_workshop_1
+		bell_foundry_1
+		artillery_works_1
+		mint_1
+		jewellers_workshop_1
+		blast_furnace_1
+		wind_furnace_1
+		weapon_armor_smith_1
+		alum_apothecary_1
+		tool_smith_1
+		naphta_pit_1
+		iron_freeminers_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_gems_district = {
+	type = regular
+	primary_building = mrr_estate_gems_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		bronze_artisan_workshop_1
+		bell_foundry_1
+		artillery_works_1
+		mint_1
+		jewellers_workshop_1
+		blast_furnace_1
+		wind_furnace_1
+		weapon_armor_smith_1
+		alum_apothecary_1
+		tool_smith_1
+		naphta_pit_1
+		iron_freeminers_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_jade_district = {
+	type = regular
+	primary_building = mrr_estate_jade_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		bronze_artisan_workshop_1
+		bell_foundry_1
+		artillery_works_1
+		mint_1
+		jewellers_workshop_1
+		blast_furnace_1
+		wind_furnace_1
+		weapon_armor_smith_1
+		alum_apothecary_1
+		tool_smith_1
+		naphta_pit_1
+		iron_freeminers_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_alum_district = {
+	type = regular
+	primary_building = mrr_estate_alum_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		bronze_artisan_workshop_1
+		bell_foundry_1
+		artillery_works_1
+		mint_1
+		jewellers_workshop_1
+		blast_furnace_1
+		wind_furnace_1
+		weapon_armor_smith_1
+		alum_apothecary_1
+		tool_smith_1
+		naphta_pit_1
+		iron_freeminers_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_salt_district = {
+	type = regular
+	primary_building = mrr_estate_salt_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		pan_smith_1
+		salt_taxation_office_1
+		sack_basket_weavers_1
+		naphta_pit_1
+		small_mining_pit_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_amber_district = {
+	type = regular
+	primary_building = mrr_estate_amber_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		bead_turner_1
+		amber_oil_maker_1
+		amber_carver_1
+		naphta_pit_1
+		small_mining_pit_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_silk_district = {
+	type = regular
+	primary_building = mrr_estate_silk_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		textiles_silk_building_1
+		mulberry_paper_mill_1
+		floss_spinnery_1
+		pupae_grinder_1
+		half_silk_weavery_1
+		naphta_pit_1
+		small_mining_pit_1
+		paper_workshop_1
+		dyehouse_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_furs_district = {
+	type = regular
+	primary_building = mrr_estate_furs_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		furs_trade_post_1
+		musk_processing_shop_1
+		smokehouse_1
+		furriers_1
+		noble_hunting_lodges_1
+		walrus_hunting_camp_1
+		naphta_pit_1
+		small_mining_pit_1
+		furs_tannery_1
+		cordwainers_1
+		saddlers_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_spices_district = {
+	type = regular
+	primary_building = mrr_estate_spices_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		spice_apothecary_1
+		comfit_maker_1
+		garbler_office_1
+		compound_powder_grinder_1
+		naphta_pit_1
+		small_mining_pit_1
+		seasonal_labor_shared_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_tea_district = {
+	type = regular
+	primary_building = mrr_estate_tea_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		tea_charcoal_burners_1
+		jar_packing_workshops_1
+		local_tea_house_1
+		naphta_pit_1
+		small_mining_pit_1
+		seasonal_labor_shared_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_dyes_district = {
+	type = regular
+	primary_building = mrr_estate_dyes_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		lake_pigment_workshop_1
+		dyeing_pits_1
+		dyes_packing_warehouse_1
+		illumination_workshop_1
+		naphta_pit_1
+		small_mining_pit_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_ivory_district = {
+	type = regular
+	primary_building = mrr_estate_ivory_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		sacred_elephant_compound_1
+		military_elephant_compound_1
+		ivory_labor_elephants_1
+		ivory_carvers_1
+		naphta_pit_1
+		small_mining_pit_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_sugar_district = {
+	type = regular
+	primary_building = mrr_estate_sugar_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		sugar_distillery_1
+		confectionary_1
+		naphta_pit_1
+		small_mining_pit_1
+		seasonal_labor_shared_1
+		qanat_system_1
+		irrigation_network_1
+		monsoon_water_management_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_incense_district = {
+	type = regular
+	primary_building = mrr_estate_incense_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		compound_perfumery_1
+		incense_warehouse_1
+		incense_distillation_workshop_1
+		cosmetic_shop_1
+		naphta_pit_1
+		small_mining_pit_1
+		seasonal_labor_shared_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_medicaments_district = {
+	type = regular
+	primary_building = mrr_estate_medicaments_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		apothecary_1
+		theriac_workshop_1
+		perfumery_1
+		stupefactives_apothecary_1
+		local_hospital_1
+		naphta_pit_1
+		small_mining_pit_1
+		seasonal_labor_shared_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		local_pottery_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_ceramics_district = {
+	type = regular
+	primary_building = mrr_estate_ceramics_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		fuel_charcoal_burners_1
+		ceramics_glazeworks_1
+		luxury_ceramics_workshops_1
+		ceramics_dragon_kiln_1
+		ceramic_tile_workshops_1
+		fritware_workshops_1
+		pipe_making_shops_1
+		naphta_pit_1
+		small_mining_pit_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_hemp_district = {
+	type = regular
+	primary_building = mrr_estate_hemp_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		hemp_thatching_1
+		ropeworks_1
+		hemp_weaving_1
+		hemp_naval_supplies_1
+		breaking_mill_1
+		naphta_pit_1
+		small_mining_pit_1
+		seasonal_labor_shared_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_flax_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_flax_district = {
+	type = regular
+	primary_building = mrr_estate_flax_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		textiles_flax_building_1
+		linseed_oil_1
+		varnishing_workshop_1
+		naphta_pit_1
+		small_mining_pit_1
+		paper_workshop_1
+		dyehouse_1
+		seasonal_labor_shared_1
+		qanat_system_1
+		irrigation_network_1
+		monsoon_water_management_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		beehives_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_honey_district = {
+	type = regular
+	primary_building = mrr_estate_honey_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		honey_apothecary_1
+		honey_waxworks_1
+		mead_brewery_1
+		naphta_pit_1
+		small_mining_pit_1
+		cooper_workshop_1
+		seasonal_labor_shared_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_fruit_district = {
+	type = regular
+	primary_building = mrr_estate_fruit_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		fruit_distillery_1
+		cider_brewery_1
+		drying_terraces_1
+		preserved_fruit_workshops_1
+		syrup_boiling_vats_1
+		naphta_pit_1
+		small_mining_pit_1
+		cooper_workshop_1
+		seasonal_labor_shared_1
+		qanat_system_1
+		irrigation_network_1
+		monsoon_water_management_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		horse_grazing_1
+	}
+}
+
+mrr_estate_horses_district = {
+	type = regular
+	primary_building = mrr_estate_horses_01
+
+	can_be_replaced = no
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	buildings = {
+		warhorse_training_1
+		horse_studfarm_1
+		naphta_pit_1
+		small_mining_pit_1
+		minor_forestry_1
+		minor_cotton_fields_1
+		fishing_villages_1
+		iron_freeminers_1
+		silver_freeminers_1
+		gold_freeminers_1
+		copper_freeminers_1
+		salt_collectors_1
+		minor_alum_mine_1
+		gem_freeminers_1
+		minor_jade_mine_1
+		stone_cutters_1
+		ivory_camp_1
+		dyes_local_1
+		murex_fisheries_1
+		spice_gardens_1
+		tea_gardens_1
+		fruit_gardens_1
+		small_winery_1
+		small_sugar_plantations_1
+		herb_gardens_1
+		minor_silk_plantation_1
+		minor_grazing_1
+		minor_grain_farms_1
+		sheep_pastures_1
+		amber_collectors_1
+		trappers_1
+		olive_groves_1
+		millet_fields_1
+		small_rice_paddies_1
+		incense_harvester_1
+		local_hemp_1
+		local_flax_1
+		horse_grazing_1
+	}
+}

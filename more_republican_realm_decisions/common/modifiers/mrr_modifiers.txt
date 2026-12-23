@@ -163,3 +163,8 @@ mrr_capitol_ground_modifier = {
 	icon = county_modifier_prosperity_positive
 	district_slot_add = 1
 }
+
+mrr_capitol_estates_modifier = {
+	icon = county_modifier_prosperity_positive
+	district_slot_add = 3
+}

@@ -111,6 +111,18 @@ Once the Capitol District is built, this decision builds a level 1 Entrepôt Dis
 
 It has a slot of its own, so it uses none of your standard slots. The decision does not appear if your capital already has an Entrepôt, as Venice, Novgorod and Constantinople do. Upgrades follow the base game's own costs and innovations.
 
+### Expand Capitol Resources
+
+Once the Capitol District is built, this decision permanently adds three district slots to the same holding, for 500 prestige and 600 treasury (or gold). Each holding can do this once. You choose what each new slot produces, and a level 1 estate is built in it at once.
+
+- You can only choose goods the county has the potential to produce, and each good once. A good your existing resource district makes can be chosen again.
+- If the county runs out of goods, the slots left over stay as ordinary district slots. About one county in twenty has only two.
+- Estates have ten levels, with the same output, taxes, costs and building list as the base game's resource districts, and the same innovations for level 3 and above. They cannot be replaced.
+- Mines are split by mineral, so an Iron Estate produces only iron.
+- The base game's smaller culture and terrain bonuses, and its needs for other goods, are left out.
+
+The game allows one true resource district per county and gives mods no way to add another. The estates are standard districts that do the same job, so anything that looks only at resource districts will not count them.
+
 ## Testing
 
 Checked without the game: every trigger, effect, law, title, culture, faith, innovation, modifier and icon used was compared with published 1.21 data, and the script was run through ck3-tiger. That tool only supports 1.19, so its reports on newer features were checked by hand.
@@ -123,7 +135,8 @@ To check in the game, with `-debug_mode` and `error.log` open:
 4. Take Call for Republican Supremacy. Confirm the new hegemony is named a Supreme Republic, still leads the league and keeps its monopolies. Then let an election pass, and confirm the modifier moves to the new ruler and leaves the old one.
 5. Take Clear Ground for the Capitol. Confirm the Capitol District appears after a day or so, including in a capital with a wonder, that it can be upgraded, that each level adds a district slot, and that Public Works Office makes construction faster, not slower.
 6. Take Found an Entrepôt. Confirm the district appears at once and can be upgraded.
-7. Look at the building icons, coats of arms and decision pictures.
+7. Take Expand Capitol Resources. Confirm you are asked three times, a day apart, that only the county's own goods are offered, and that each estate produces its good and can be upgraded.
+8. Look at the building icons, coats of arms and decision pictures.
 
 Step 2 matters most: the game's own code that dissolves patricians when a republic's title is lost was not fully visible, so the swap follows the order the base game uses.
 

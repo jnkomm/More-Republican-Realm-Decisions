@@ -251,3 +251,17 @@ mrr_assembly_opinion_effect = {
 		}
 	}
 }
+
+# Counts down the estates left to choose, and asks about the next one
+mrr_next_capitol_estate_effect = {
+	scope:mrr_capitol_province = {
+		change_variable = {
+			name = mrr_capitol_estates_left
+			subtract = 1
+		}
+	}
+	trigger_event = {
+		id = mrr_supremacy_events.0003
+		days = 1
+	}
+}

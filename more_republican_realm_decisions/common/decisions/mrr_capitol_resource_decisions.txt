@@ -1,0 +1,65 @@
+﻿# Unlocked by Clear Ground for the Capitol. Once per holding
+mrr_expand_capitol_resources_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+	ai_check_interval = 24
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		capital_province ?= {
+			province_has_district = mrr_capitol_district
+			NOT = { has_variable = mrr_capitol_resources_expanded }
+		}
+	}
+
+	is_valid = {
+		# The Capitol must be working, not switched off for want of a slot
+		custom_tooltip = {
+			text = mrr_entrepot_capitol_tt
+			capital_province ?= {
+				any_built_regular_district = { district_type = district_type:mrr_capitol_district }
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+			at_war = no
+		}
+	}
+
+	cost = {
+		prestige = 500
+		treasury_or_gold = 600
+	}
+
+	effect = {
+		custom_tooltip = mrr_expand_resources_effect_tt
+		hidden_effect = {
+			capital_province = {
+				save_scope_as = mrr_capitol_province
+				add_province_modifier = mrr_capitol_estates_modifier
+				set_variable = mrr_capitol_resources_expanded
+				set_variable = {
+					name = mrr_capitol_estates_left
+					value = 3
+				}
+			}
+			trigger_event = {
+				id = mrr_supremacy_events.0003
+				days = 1
+			}
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}

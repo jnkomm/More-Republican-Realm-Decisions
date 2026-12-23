@@ -1,0 +1,7424 @@
+﻿# Capitol Estates: standard-slot versions of the vanilla resource districts.
+# A holding only has one real resource slot, and script cannot add another, so
+# Expand Capitol Resources adds standard slots and fills them with these.
+# Output, taxes, costs, times and innovations follow the vanilla districts.
+
+mrr_estate_wood_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_wood_production_add = 60
+		monthly_woodland_tax = 0.1
+	}
+
+	next_building = mrr_estate_wood_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wood_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_wood_production_add = 105
+		monthly_woodland_tax = 0.2
+	}
+
+	next_building = mrr_estate_wood_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wood_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_coppicing }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_wood_production_add = 150
+		monthly_woodland_tax = 0.3
+	}
+
+	next_building = mrr_estate_wood_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wood_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_coppicing }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_wood_production_add = 195
+		monthly_woodland_tax = 0.4
+	}
+
+	next_building = mrr_estate_wood_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wood_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_wood_production_add = 240
+		monthly_woodland_tax = 0.5
+	}
+
+	next_building = mrr_estate_wood_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wood_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_wood_production_add = 285
+		monthly_woodland_tax = 0.6
+	}
+
+	next_building = mrr_estate_wood_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wood_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_wood_production_add = 330
+		monthly_woodland_tax = 0.7
+	}
+
+	next_building = mrr_estate_wood_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wood_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_wood_production_add = 375
+		monthly_woodland_tax = 0.8
+	}
+
+	next_building = mrr_estate_wood_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wood_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_wood_production_add = 420
+		monthly_woodland_tax = 0.9
+	}
+
+	next_building = mrr_estate_wood_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wood_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_wood_production_add = 465
+		monthly_woodland_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_grain_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_grain_production_add = 60
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_grain_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_grain_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_grain_production_add = 105
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_grain_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_grain_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_grain_production_add = 150
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_grain_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_grain_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_grain_production_add = 195
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_grain_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_grain_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_grain_production_add = 240
+		monthly_agricultural_tax = 0.5
+	}
+
+	next_building = mrr_estate_grain_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_grain_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_grain_production_add = 285
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_grain_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_grain_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_grain_production_add = 330
+		monthly_agricultural_tax = 0.7
+	}
+
+	next_building = mrr_estate_grain_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_grain_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_grain_production_add = 375
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_grain_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_grain_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_grain_production_add = 420
+		monthly_agricultural_tax = 0.9
+	}
+
+	next_building = mrr_estate_grain_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_grain_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_grain_production_add = 465
+		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wool_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_wool_production_add = 60
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_wool_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wool_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_wool_production_add = 120
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_wool_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wool_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_wool_production_add = 165
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_wool_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wool_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_wool_production_add = 210
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_wool_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wool_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_wool_production_add = 250
+		monthly_agricultural_tax = 0.5
+	}
+
+	next_building = mrr_estate_wool_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wool_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_wool_production_add = 270
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_wool_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wool_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_wool_production_add = 300
+		monthly_agricultural_tax = 0.7
+	}
+
+	next_building = mrr_estate_wool_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wool_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_wool_production_add = 330
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_wool_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wool_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_wool_production_add = 360
+		monthly_agricultural_tax = 0.9
+	}
+
+	next_building = mrr_estate_wool_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wool_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_wool_production_add = 390
+		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cattle_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_cattle_production_add = 60
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_cattle_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cattle_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_cattle_production_add = 105
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_cattle_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cattle_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_cattle_production_add = 150
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_cattle_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cattle_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_cattle_production_add = 195
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_cattle_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cattle_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_cattle_production_add = 240
+		monthly_agricultural_tax = 0.5
+	}
+
+	next_building = mrr_estate_cattle_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cattle_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_cattle_production_add = 285
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_cattle_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cattle_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_cattle_production_add = 330
+		monthly_agricultural_tax = 0.7
+	}
+
+	next_building = mrr_estate_cattle_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cattle_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_cattle_production_add = 375
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_cattle_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cattle_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_cattle_production_add = 420
+		monthly_agricultural_tax = 0.9
+	}
+
+	next_building = mrr_estate_cattle_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cattle_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_cattle_production_add = 465
+		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cotton_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_cotton_production_add = 50
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_cotton_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cotton_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_cotton_production_add = 85
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_cotton_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cotton_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_cotton_production_add = 120
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_cotton_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cotton_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_cotton_production_add = 155
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_cotton_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cotton_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_cotton_production_add = 190
+		monthly_agricultural_tax = 0.5
+	}
+
+	next_building = mrr_estate_cotton_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cotton_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_cotton_production_add = 230
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_cotton_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cotton_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_cotton_production_add = 265
+		monthly_agricultural_tax = 0.7
+	}
+
+	next_building = mrr_estate_cotton_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cotton_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_cotton_production_add = 300
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_cotton_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cotton_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_cotton_production_add = 335
+		monthly_agricultural_tax = 0.9
+	}
+
+	next_building = mrr_estate_cotton_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_cotton_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_cotton_production_add = 370
+		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_stone_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_stone_production_add = 80
+		monthly_mining_tax = 0.1
+	}
+
+	next_building = mrr_estate_stone_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_stone_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_stone_production_add = 130
+		monthly_mining_tax = 0.2
+	}
+
+	next_building = mrr_estate_stone_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_stone_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_stone_production_add = 180
+		monthly_mining_tax = 0.3
+	}
+
+	next_building = mrr_estate_stone_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_stone_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_stone_production_add = 230
+		monthly_mining_tax = 0.4
+	}
+
+	next_building = mrr_estate_stone_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_stone_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_stone_production_add = 280
+		monthly_mining_tax = 0.5
+	}
+
+	next_building = mrr_estate_stone_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_stone_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_stone_production_add = 330
+		monthly_mining_tax = 0.6
+	}
+
+	next_building = mrr_estate_stone_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_stone_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_stone_production_add = 380
+		monthly_mining_tax = 0.7
+	}
+
+	next_building = mrr_estate_stone_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_stone_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_stone_production_add = 430
+		monthly_mining_tax = 0.8
+	}
+
+	next_building = mrr_estate_stone_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_stone_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_stone_production_add = 480
+		monthly_mining_tax = 0.9
+	}
+
+	next_building = mrr_estate_stone_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_stone_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_stone_production_add = 530
+		monthly_mining_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fish_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_maritime_tax = 0.1
+		trade_good_fish_production_add = 60
+	}
+
+	next_building = mrr_estate_fish_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fish_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_maritime_tax = 0.2
+		trade_good_fish_production_add = 105
+	}
+
+	next_building = mrr_estate_fish_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fish_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_armilary_sphere }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_maritime_tax = 0.3
+		trade_good_fish_production_add = 150
+	}
+
+	next_building = mrr_estate_fish_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fish_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_armilary_sphere }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_maritime_tax = 0.4
+		trade_good_fish_production_add = 195
+	}
+
+	next_building = mrr_estate_fish_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fish_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_merchant_law }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_maritime_tax = 0.5
+		trade_good_fish_production_add = 240
+	}
+
+	next_building = mrr_estate_fish_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fish_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_merchant_law }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_maritime_tax = 0.6
+		trade_good_fish_production_add = 285
+	}
+
+	next_building = mrr_estate_fish_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fish_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_pilot_books }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_maritime_tax = 0.7
+		trade_good_fish_production_add = 330
+	}
+
+	next_building = mrr_estate_fish_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fish_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_pilot_books }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_maritime_tax = 0.8
+		trade_good_fish_production_add = 375
+	}
+
+	next_building = mrr_estate_fish_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fish_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_pilot_books }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_maritime_tax = 0.9
+		trade_good_fish_production_add = 420
+	}
+
+	next_building = mrr_estate_fish_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fish_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_pilot_books }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_maritime_tax = 1
+		trade_good_fish_production_add = 465
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wine_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_wine_production_add = 60
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_wine_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wine_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_wine_production_add = 105
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_wine_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wine_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_wine_production_add = 150
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_wine_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wine_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_wine_production_add = 195
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_wine_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wine_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_wine_production_add = 240
+		monthly_agricultural_tax = 0.5
+	}
+
+	next_building = mrr_estate_wine_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wine_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_wine_production_add = 285
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_wine_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wine_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_wine_production_add = 330
+		monthly_agricultural_tax = 0.7
+	}
+
+	next_building = mrr_estate_wine_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wine_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_wine_production_add = 375
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_wine_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wine_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_wine_production_add = 420
+		monthly_agricultural_tax = 0.9
+	}
+
+	next_building = mrr_estate_wine_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_wine_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_wine_production_add = 465
+		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_oil_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_oil_production_add = 60
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_oil_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_oil_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_oil_production_add = 105
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_oil_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_oil_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_oil_production_add = 150
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_oil_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_oil_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_oil_production_add = 195
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_oil_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_oil_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_oil_production_add = 240
+		monthly_agricultural_tax = 0.5
+	}
+
+	next_building = mrr_estate_oil_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_oil_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_oil_production_add = 285
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_oil_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_oil_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_oil_production_add = 330
+		monthly_agricultural_tax = 0.7
+	}
+
+	next_building = mrr_estate_oil_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_oil_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_oil_production_add = 375
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_oil_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_oil_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_oil_production_add = 420
+		monthly_agricultural_tax = 0.9
+	}
+
+	next_building = mrr_estate_oil_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_oil_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_oil_production_add = 465
+		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_rice_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_rice_production_add = 60
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_rice_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_rice_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_rice_production_add = 105
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_rice_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_rice_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_rice_production_add = 150
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_rice_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_rice_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_rice_production_add = 195
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_rice_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_rice_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_rice_production_add = 240
+		monthly_agricultural_tax = 0.5
+	}
+
+	next_building = mrr_estate_rice_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_rice_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_rice_production_add = 285
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_rice_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_rice_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_rice_production_add = 330
+		monthly_agricultural_tax = 0.7
+	}
+
+	next_building = mrr_estate_rice_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_rice_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_rice_production_add = 375
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_rice_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_rice_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_rice_production_add = 420
+		monthly_agricultural_tax = 0.9
+	}
+
+	next_building = mrr_estate_rice_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_rice_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_rice_production_add = 465
+		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_millet_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_millet_production_add = 60
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_millet_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_millet_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_millet_production_add = 105
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_millet_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_millet_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_millet_production_add = 150
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_millet_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_millet_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_millet_production_add = 195
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_millet_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_millet_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_millet_production_add = 240
+		monthly_agricultural_tax = 0.5
+	}
+
+	next_building = mrr_estate_millet_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_millet_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_millet_production_add = 285
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_millet_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_millet_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_millet_production_add = 330
+		monthly_agricultural_tax = 0.7
+	}
+
+	next_building = mrr_estate_millet_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_millet_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_millet_production_add = 375
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_millet_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_millet_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_millet_production_add = 420
+		monthly_agricultural_tax = 0.9
+	}
+
+	next_building = mrr_estate_millet_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_millet_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_millet_production_add = 465
+		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_iron_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_mining_tax = 0.17
+		trade_good_iron_production_add = 30
+	}
+
+	next_building = mrr_estate_iron_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_iron_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_mining_tax = 0.35
+		trade_good_iron_production_add = 60
+	}
+
+	next_building = mrr_estate_iron_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_iron_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_mining_tax = 0.53
+		trade_good_iron_production_add = 90
+	}
+
+	next_building = mrr_estate_iron_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_iron_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_mining_tax = 0.7
+		trade_good_iron_production_add = 180
+	}
+
+	next_building = mrr_estate_iron_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_iron_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_mining_tax = 0.88
+		trade_good_iron_production_add = 240
+	}
+
+	next_building = mrr_estate_iron_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_iron_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_mining_tax = 1.05
+		trade_good_iron_production_add = 300
+	}
+
+	next_building = mrr_estate_iron_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_iron_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.23
+		trade_good_iron_production_add = 360
+	}
+
+	next_building = mrr_estate_iron_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_iron_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.4
+		trade_good_iron_production_add = 420
+	}
+
+	next_building = mrr_estate_iron_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_iron_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.57
+		trade_good_iron_production_add = 480
+	}
+
+	next_building = mrr_estate_iron_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_iron_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.75
+		trade_good_iron_production_add = 540
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_copper_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_mining_tax = 0.17
+		trade_good_copper_production_add = 30
+	}
+
+	next_building = mrr_estate_copper_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_copper_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_mining_tax = 0.35
+		trade_good_copper_production_add = 60
+	}
+
+	next_building = mrr_estate_copper_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_copper_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_mining_tax = 0.53
+		trade_good_copper_production_add = 90
+	}
+
+	next_building = mrr_estate_copper_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_copper_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_mining_tax = 0.7
+		trade_good_copper_production_add = 120
+	}
+
+	next_building = mrr_estate_copper_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_copper_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_mining_tax = 0.88
+		trade_good_copper_production_add = 150
+	}
+
+	next_building = mrr_estate_copper_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_copper_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_mining_tax = 1.05
+		trade_good_copper_production_add = 180
+	}
+
+	next_building = mrr_estate_copper_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_copper_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.23
+		trade_good_copper_production_add = 210
+	}
+
+	next_building = mrr_estate_copper_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_copper_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.4
+		trade_good_copper_production_add = 240
+	}
+
+	next_building = mrr_estate_copper_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_copper_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.57
+		trade_good_copper_production_add = 270
+	}
+
+	next_building = mrr_estate_copper_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_copper_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.75
+		trade_good_copper_production_add = 300
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silver_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_mining_tax = 0.17
+		trade_good_silver_production_add = 25
+	}
+
+	next_building = mrr_estate_silver_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silver_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_mining_tax = 0.35
+		trade_good_silver_production_add = 50
+	}
+
+	next_building = mrr_estate_silver_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silver_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_mining_tax = 0.53
+		trade_good_silver_production_add = 75
+	}
+
+	next_building = mrr_estate_silver_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silver_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_mining_tax = 0.7
+		trade_good_silver_production_add = 100
+	}
+
+	next_building = mrr_estate_silver_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silver_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_mining_tax = 0.88
+		trade_good_silver_production_add = 125
+	}
+
+	next_building = mrr_estate_silver_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silver_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_mining_tax = 1.05
+		trade_good_silver_production_add = 150
+	}
+
+	next_building = mrr_estate_silver_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silver_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.23
+		trade_good_silver_production_add = 200
+	}
+
+	next_building = mrr_estate_silver_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silver_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.4
+		trade_good_silver_production_add = 240
+	}
+
+	next_building = mrr_estate_silver_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silver_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.57
+		trade_good_silver_production_add = 260
+	}
+
+	next_building = mrr_estate_silver_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silver_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.75
+		trade_good_silver_production_add = 280
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gold_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_mining_tax = 0.17
+		trade_good_gold_production_add = 25
+	}
+
+	next_building = mrr_estate_gold_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gold_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_mining_tax = 0.35
+		trade_good_gold_production_add = 50
+	}
+
+	next_building = mrr_estate_gold_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gold_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_mining_tax = 0.53
+		trade_good_gold_production_add = 75
+	}
+
+	next_building = mrr_estate_gold_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gold_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_mining_tax = 0.7
+		trade_good_gold_production_add = 100
+	}
+
+	next_building = mrr_estate_gold_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gold_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_mining_tax = 0.88
+		trade_good_gold_production_add = 125
+	}
+
+	next_building = mrr_estate_gold_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gold_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_mining_tax = 1.05
+		trade_good_gold_production_add = 150
+	}
+
+	next_building = mrr_estate_gold_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gold_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.23
+		trade_good_gold_production_add = 200
+	}
+
+	next_building = mrr_estate_gold_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gold_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.4
+		trade_good_gold_production_add = 240
+	}
+
+	next_building = mrr_estate_gold_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gold_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.57
+		trade_good_gold_production_add = 260
+	}
+
+	next_building = mrr_estate_gold_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gold_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.75
+		trade_good_gold_production_add = 280
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gems_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_mining_tax = 0.17
+		trade_good_gems_production_add = 25
+	}
+
+	next_building = mrr_estate_gems_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gems_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_mining_tax = 0.35
+		trade_good_gems_production_add = 50
+	}
+
+	next_building = mrr_estate_gems_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gems_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_mining_tax = 0.53
+		trade_good_gems_production_add = 75
+	}
+
+	next_building = mrr_estate_gems_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gems_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_mining_tax = 0.7
+		trade_good_gems_production_add = 100
+	}
+
+	next_building = mrr_estate_gems_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gems_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_mining_tax = 0.88
+		trade_good_gems_production_add = 125
+	}
+
+	next_building = mrr_estate_gems_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gems_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_mining_tax = 1.05
+		trade_good_gems_production_add = 150
+	}
+
+	next_building = mrr_estate_gems_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gems_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.23
+		trade_good_gems_production_add = 200
+	}
+
+	next_building = mrr_estate_gems_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gems_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.4
+		trade_good_gems_production_add = 240
+	}
+
+	next_building = mrr_estate_gems_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gems_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.57
+		trade_good_gems_production_add = 260
+	}
+
+	next_building = mrr_estate_gems_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_gems_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.75
+		trade_good_gems_production_add = 280
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_jade_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_mining_tax = 0.17
+		trade_good_jade_production_add = 12
+	}
+
+	next_building = mrr_estate_jade_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_jade_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_mining_tax = 0.35
+		trade_good_jade_production_add = 24
+	}
+
+	next_building = mrr_estate_jade_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_jade_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_mining_tax = 0.53
+		trade_good_jade_production_add = 36
+	}
+
+	next_building = mrr_estate_jade_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_jade_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_mining_tax = 0.7
+		trade_good_jade_production_add = 48
+	}
+
+	next_building = mrr_estate_jade_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_jade_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_mining_tax = 0.88
+		trade_good_jade_production_add = 60
+	}
+
+	next_building = mrr_estate_jade_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_jade_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_mining_tax = 1.05
+		trade_good_jade_production_add = 72
+	}
+
+	next_building = mrr_estate_jade_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_jade_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.23
+		trade_good_jade_production_add = 84
+	}
+
+	next_building = mrr_estate_jade_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_jade_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.4
+		trade_good_jade_production_add = 96
+	}
+
+	next_building = mrr_estate_jade_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_jade_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.57
+		trade_good_jade_production_add = 108
+	}
+
+	next_building = mrr_estate_jade_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_jade_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.75
+		trade_good_jade_production_add = 120
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_alum_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_mining_tax = 0.17
+		trade_good_alum_production_add = 80
+	}
+
+	next_building = mrr_estate_alum_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_alum_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		monthly_mining_tax = 0.35
+		trade_good_alum_production_add = 130
+	}
+
+	next_building = mrr_estate_alum_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_alum_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_mining_tax = 0.53
+		trade_good_alum_production_add = 180
+	}
+
+	next_building = mrr_estate_alum_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_alum_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		monthly_mining_tax = 0.7
+		trade_good_alum_production_add = 230
+	}
+
+	next_building = mrr_estate_alum_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_alum_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_mining_tax = 0.88
+		trade_good_alum_production_add = 280
+	}
+
+	next_building = mrr_estate_alum_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_alum_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		monthly_mining_tax = 1.05
+		trade_good_alum_production_add = 330
+	}
+
+	next_building = mrr_estate_alum_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_alum_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.23
+		trade_good_alum_production_add = 380
+	}
+
+	next_building = mrr_estate_alum_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_alum_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.4
+		trade_good_alum_production_add = 430
+	}
+
+	next_building = mrr_estate_alum_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_alum_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.57
+		trade_good_alum_production_add = 480
+	}
+
+	next_building = mrr_estate_alum_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_alum_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		monthly_mining_tax = 1.75
+		trade_good_alum_production_add = 530
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_salt_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_salt_production_add = 60
+		monthly_mining_tax = 0.1
+	}
+
+	next_building = mrr_estate_salt_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_salt_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_salt_production_add = 105
+		monthly_mining_tax = 0.2
+	}
+
+	next_building = mrr_estate_salt_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_salt_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_salt_production_add = 150
+		monthly_mining_tax = 0.3
+	}
+
+	next_building = mrr_estate_salt_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_salt_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_salt_production_add = 195
+		monthly_mining_tax = 0.4
+	}
+
+	next_building = mrr_estate_salt_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_salt_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_salt_production_add = 240
+		monthly_mining_tax = 0.5
+	}
+
+	next_building = mrr_estate_salt_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_salt_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_salt_production_add = 285
+		monthly_mining_tax = 0.6
+	}
+
+	next_building = mrr_estate_salt_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_salt_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_salt_production_add = 330
+		monthly_mining_tax = 0.7
+	}
+
+	next_building = mrr_estate_salt_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_salt_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_salt_production_add = 375
+		monthly_mining_tax = 0.8
+	}
+
+	next_building = mrr_estate_salt_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_salt_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_salt_production_add = 420
+		monthly_mining_tax = 0.9
+	}
+
+	next_building = mrr_estate_salt_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_salt_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_salt_production_add = 465
+		monthly_mining_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_amber_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_amber_production_add = 40
+		monthly_woodland_tax = 0.1
+	}
+
+	next_building = mrr_estate_amber_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_amber_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_amber_production_add = 75
+		monthly_woodland_tax = 0.2
+	}
+
+	next_building = mrr_estate_amber_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_amber_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_amber_production_add = 115
+		monthly_woodland_tax = 0.3
+	}
+
+	next_building = mrr_estate_amber_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_amber_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_prospecting }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_amber_production_add = 150
+		monthly_woodland_tax = 0.4
+	}
+
+	next_building = mrr_estate_amber_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_amber_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_amber_production_add = 190
+		monthly_woodland_tax = 0.5
+	}
+
+	next_building = mrr_estate_amber_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_amber_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_amber_production_add = 225
+		monthly_woodland_tax = 0.6
+	}
+
+	next_building = mrr_estate_amber_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_amber_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_amber_production_add = 300
+		monthly_woodland_tax = 0.7
+	}
+
+	next_building = mrr_estate_amber_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_amber_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_amber_production_add = 360
+		monthly_woodland_tax = 0.8
+	}
+
+	next_building = mrr_estate_amber_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_amber_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_amber_production_add = 390
+		monthly_woodland_tax = 0.9
+	}
+
+	next_building = mrr_estate_amber_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_amber_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_deep_mining }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_amber_production_add = 420
+		monthly_woodland_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silk_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_silk_production_add = 60
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_silk_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silk_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_silk_production_add = 105
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_silk_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silk_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_craft_ordinances }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_silk_production_add = 150
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_silk_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silk_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_craft_ordinances }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_silk_production_add = 195
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_silk_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silk_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_silk_production_add = 240
+		monthly_agricultural_tax = 1
+	}
+
+	next_building = mrr_estate_silk_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silk_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_silk_production_add = 285
+		monthly_agricultural_tax = 1.2
+	}
+
+	next_building = mrr_estate_silk_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silk_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_silk_production_add = 330
+		monthly_agricultural_tax = 1.4
+	}
+
+	next_building = mrr_estate_silk_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silk_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_silk_production_add = 375
+		monthly_agricultural_tax = 1.6
+	}
+
+	next_building = mrr_estate_silk_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silk_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_silk_production_add = 420
+		monthly_agricultural_tax = 1.8
+	}
+
+	next_building = mrr_estate_silk_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_silk_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_silk_production_add = 465
+		monthly_agricultural_tax = 2
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_furs_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_furs_production_add = 60
+		monthly_woodland_tax = 0.1
+	}
+
+	next_building = mrr_estate_furs_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_furs_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_furs_production_add = 105
+		monthly_woodland_tax = 0.2
+	}
+
+	next_building = mrr_estate_furs_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_furs_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_coppicing }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_furs_production_add = 150
+		monthly_woodland_tax = 0.3
+	}
+
+	next_building = mrr_estate_furs_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_furs_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_coppicing }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_furs_production_add = 195
+		monthly_woodland_tax = 0.4
+	}
+
+	next_building = mrr_estate_furs_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_furs_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_furs_production_add = 240
+		monthly_woodland_tax = 0.5
+	}
+
+	next_building = mrr_estate_furs_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_furs_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_furs_production_add = 285
+		monthly_woodland_tax = 0.6
+	}
+
+	next_building = mrr_estate_furs_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_furs_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_furs_production_add = 330
+		monthly_woodland_tax = 0.7
+	}
+
+	next_building = mrr_estate_furs_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_furs_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_furs_production_add = 375
+		monthly_woodland_tax = 0.8
+	}
+
+	next_building = mrr_estate_furs_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_furs_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_furs_production_add = 420
+		monthly_woodland_tax = 0.9
+	}
+
+	next_building = mrr_estate_furs_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_furs_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_furs_production_add = 465
+		monthly_woodland_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_spices_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_spices_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_spices_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_spices_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_spices_production_add = 60
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_spices_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_spices_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_craft_ordinances }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_spices_production_add = 80
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_spices_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_spices_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_craft_ordinances }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_spices_production_add = 100
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_spices_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_spices_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_spices_production_add = 120
+		monthly_agricultural_tax = 1
+	}
+
+	next_building = mrr_estate_spices_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_spices_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_spices_production_add = 140
+		monthly_agricultural_tax = 1.2
+	}
+
+	next_building = mrr_estate_spices_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_spices_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_spices_production_add = 160
+		monthly_agricultural_tax = 1.4
+	}
+
+	next_building = mrr_estate_spices_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_spices_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_spices_production_add = 180
+		monthly_agricultural_tax = 1.6
+	}
+
+	next_building = mrr_estate_spices_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_spices_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_spices_production_add = 200
+		monthly_agricultural_tax = 1.8
+	}
+
+	next_building = mrr_estate_spices_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_spices_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_spices_production_add = 240
+		monthly_agricultural_tax = 2
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_tea_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_tea_production_add = 60
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_tea_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_tea_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_tea_production_add = 105
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_tea_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_tea_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_craft_ordinances }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_tea_production_add = 150
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_tea_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_tea_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_craft_ordinances }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_tea_production_add = 195
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_tea_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_tea_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_tea_production_add = 240
+		monthly_agricultural_tax = 0.5
+	}
+
+	next_building = mrr_estate_tea_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_tea_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_tea_production_add = 285
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_tea_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_tea_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_tea_production_add = 330
+		monthly_agricultural_tax = 0.7
+	}
+
+	next_building = mrr_estate_tea_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_tea_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_tea_production_add = 375
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_tea_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_tea_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_tea_production_add = 420
+		monthly_agricultural_tax = 0.9
+	}
+
+	next_building = mrr_estate_tea_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_tea_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_tea_production_add = 465
+		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_dyes_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_dyes_production_add = 60
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_dyes_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_dyes_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_dyes_production_add = 105
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_dyes_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_dyes_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_craft_ordinances }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_dyes_production_add = 150
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_dyes_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_dyes_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_craft_ordinances }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_dyes_production_add = 195
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_dyes_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_dyes_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_dyes_production_add = 240
+		monthly_agricultural_tax = 0.5
+	}
+
+	next_building = mrr_estate_dyes_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_dyes_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_dyes_production_add = 285
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_dyes_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_dyes_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_dyes_production_add = 330
+		monthly_agricultural_tax = 0.7
+	}
+
+	next_building = mrr_estate_dyes_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_dyes_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_dyes_production_add = 375
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_dyes_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_dyes_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_dyes_production_add = 420
+		monthly_agricultural_tax = 0.9
+	}
+
+	next_building = mrr_estate_dyes_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_dyes_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_dyes_production_add = 465
+		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ivory_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_ivory_production_add = 60
+		monthly_woodland_tax = 0.2
+	}
+
+	next_building = mrr_estate_ivory_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ivory_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_ivory_production_add = 105
+		monthly_woodland_tax = 0.4
+	}
+
+	next_building = mrr_estate_ivory_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ivory_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_coppicing }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_ivory_production_add = 150
+		monthly_woodland_tax = 0.6
+	}
+
+	next_building = mrr_estate_ivory_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ivory_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_coppicing }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_ivory_production_add = 195
+		monthly_woodland_tax = 0.8
+	}
+
+	next_building = mrr_estate_ivory_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ivory_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_ivory_production_add = 240
+		monthly_woodland_tax = 1
+	}
+
+	next_building = mrr_estate_ivory_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ivory_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_ivory_production_add = 285
+		monthly_woodland_tax = 1.2
+	}
+
+	next_building = mrr_estate_ivory_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ivory_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_ivory_production_add = 330
+		monthly_woodland_tax = 1.4
+	}
+
+	next_building = mrr_estate_ivory_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ivory_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_ivory_production_add = 375
+		monthly_woodland_tax = 1.6
+	}
+
+	next_building = mrr_estate_ivory_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ivory_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_ivory_production_add = 420
+		monthly_woodland_tax = 1.8
+	}
+
+	next_building = mrr_estate_ivory_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ivory_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_ivory_production_add = 465
+		monthly_woodland_tax = 2
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_sugar_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_sugar_production_add = 40
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_sugar_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_sugar_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_sugar_production_add = 60
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_sugar_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_sugar_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_sugar_production_add = 80
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_sugar_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_sugar_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_sugar_production_add = 100
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_sugar_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_sugar_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_sugar_production_add = 120
+		monthly_agricultural_tax = 1
+	}
+
+	next_building = mrr_estate_sugar_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_sugar_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_sugar_production_add = 140
+		monthly_agricultural_tax = 1.2
+	}
+
+	next_building = mrr_estate_sugar_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_sugar_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_sugar_production_add = 160
+		monthly_agricultural_tax = 1.4
+	}
+
+	next_building = mrr_estate_sugar_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_sugar_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_sugar_production_add = 180
+		monthly_agricultural_tax = 1.6
+	}
+
+	next_building = mrr_estate_sugar_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_sugar_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_sugar_production_add = 200
+		monthly_agricultural_tax = 1.8
+	}
+
+	next_building = mrr_estate_sugar_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_sugar_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_sugar_production_add = 240
+		monthly_agricultural_tax = 2
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_incense_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_incense_production_add = 60
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_incense_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_incense_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_incense_production_add = 105
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_incense_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_incense_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_craft_ordinances }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_incense_production_add = 150
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_incense_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_incense_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_craft_ordinances }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_incense_production_add = 195
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_incense_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_incense_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_incense_production_add = 240
+		monthly_agricultural_tax = 0.5
+	}
+
+	next_building = mrr_estate_incense_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_incense_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_incense_production_add = 285
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_incense_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_incense_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_incense_production_add = 330
+		monthly_agricultural_tax = 0.7
+	}
+
+	next_building = mrr_estate_incense_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_incense_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_incense_production_add = 375
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_incense_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_incense_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_incense_production_add = 420
+		monthly_agricultural_tax = 0.9
+	}
+
+	next_building = mrr_estate_incense_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_incense_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_incense_production_add = 465
+		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_medicaments_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_medicaments_production_add = 60
+		monthly_artisan_tax = 0.2
+	}
+
+	next_building = mrr_estate_medicaments_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_medicaments_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_medicaments_production_add = 105
+		monthly_artisan_tax = 0.4
+	}
+
+	next_building = mrr_estate_medicaments_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_medicaments_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_craft_ordinances }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_medicaments_production_add = 150
+		monthly_artisan_tax = 0.6
+	}
+
+	next_building = mrr_estate_medicaments_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_medicaments_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_craft_ordinances }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_medicaments_production_add = 195
+		monthly_artisan_tax = 0.8
+	}
+
+	next_building = mrr_estate_medicaments_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_medicaments_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_medicaments_production_add = 240
+		monthly_artisan_tax = 1
+	}
+
+	next_building = mrr_estate_medicaments_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_medicaments_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_medicaments_production_add = 285
+		monthly_artisan_tax = 1.2
+	}
+
+	next_building = mrr_estate_medicaments_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_medicaments_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_medicaments_production_add = 330
+		monthly_artisan_tax = 1.4
+	}
+
+	next_building = mrr_estate_medicaments_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_medicaments_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_medicaments_production_add = 375
+		monthly_artisan_tax = 1.6
+	}
+
+	next_building = mrr_estate_medicaments_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_medicaments_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_medicaments_production_add = 420
+		monthly_artisan_tax = 1.8
+	}
+
+	next_building = mrr_estate_medicaments_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_medicaments_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_medicaments_production_add = 465
+		monthly_artisan_tax = 2
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ceramics_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_ceramics_production_add = 60
+		monthly_artisan_tax = 0.2
+	}
+
+	next_building = mrr_estate_ceramics_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ceramics_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_ceramics_production_add = 105
+		monthly_artisan_tax = 0.4
+	}
+
+	next_building = mrr_estate_ceramics_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ceramics_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_craft_ordinances }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_ceramics_production_add = 150
+		monthly_artisan_tax = 0.6
+	}
+
+	next_building = mrr_estate_ceramics_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ceramics_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_craft_ordinances }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_ceramics_production_add = 195
+		monthly_artisan_tax = 0.8
+	}
+
+	next_building = mrr_estate_ceramics_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ceramics_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_ceramics_production_add = 240
+		monthly_artisan_tax = 1
+	}
+
+	next_building = mrr_estate_ceramics_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ceramics_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_ceramics_production_add = 285
+		monthly_artisan_tax = 1.2
+	}
+
+	next_building = mrr_estate_ceramics_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ceramics_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_ceramics_production_add = 330
+		monthly_artisan_tax = 1.4
+	}
+
+	next_building = mrr_estate_ceramics_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ceramics_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_ceramics_production_add = 375
+		monthly_artisan_tax = 1.6
+	}
+
+	next_building = mrr_estate_ceramics_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ceramics_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_ceramics_production_add = 420
+		monthly_artisan_tax = 1.8
+	}
+
+	next_building = mrr_estate_ceramics_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_ceramics_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_ceramics_production_add = 465
+		monthly_artisan_tax = 2
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_hemp_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_hemp_production_add = 60
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_hemp_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_hemp_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_hemp_production_add = 105
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_hemp_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_hemp_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_hemp_production_add = 150
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_hemp_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_hemp_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_hemp_production_add = 195
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_hemp_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_hemp_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_hemp_production_add = 240
+		monthly_agricultural_tax = 0.5
+	}
+
+	next_building = mrr_estate_hemp_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_hemp_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_hemp_production_add = 285
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_hemp_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_hemp_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_hemp_production_add = 330
+		monthly_agricultural_tax = 0.7
+	}
+
+	next_building = mrr_estate_hemp_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_hemp_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_hemp_production_add = 375
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_hemp_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_hemp_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_hemp_production_add = 420
+		monthly_agricultural_tax = 0.9
+	}
+
+	next_building = mrr_estate_hemp_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_hemp_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_hemp_production_add = 465
+		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_flax_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_flax_production_add = 50
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_flax_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_flax_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_flax_production_add = 85
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_flax_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_flax_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_flax_production_add = 120
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_flax_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_flax_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_flax_production_add = 155
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_flax_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_flax_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_flax_production_add = 190
+		monthly_agricultural_tax = 0.5
+	}
+
+	next_building = mrr_estate_flax_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_flax_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_flax_production_add = 230
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_flax_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_flax_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_flax_production_add = 265
+		monthly_agricultural_tax = 0.7
+	}
+
+	next_building = mrr_estate_flax_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_flax_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_flax_production_add = 300
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_flax_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_flax_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_flax_production_add = 335
+		monthly_agricultural_tax = 0.9
+	}
+
+	next_building = mrr_estate_flax_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_flax_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_flax_production_add = 370
+		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_honey_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_honey_production_add = 60
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_honey_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_honey_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_honey_production_add = 105
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_honey_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_honey_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_coppicing }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_honey_production_add = 150
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_honey_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_honey_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_coppicing }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_honey_production_add = 195
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_honey_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_honey_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_honey_production_add = 240
+		monthly_agricultural_tax = 0.5
+	}
+
+	next_building = mrr_estate_honey_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_honey_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_honey_production_add = 285
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_honey_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_honey_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_honey_production_add = 330
+		monthly_agricultural_tax = 0.7
+	}
+
+	next_building = mrr_estate_honey_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_honey_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_honey_production_add = 375
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_honey_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_honey_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_honey_production_add = 420
+		monthly_agricultural_tax = 0.9
+	}
+
+	next_building = mrr_estate_honey_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_honey_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_honey_production_add = 465
+		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fruit_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_fruit_production_add = 60
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_fruit_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fruit_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_fruit_production_add = 105
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_fruit_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fruit_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_fruit_production_add = 150
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_fruit_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fruit_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_fruit_production_add = 195
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_fruit_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fruit_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_fruit_production_add = 240
+		monthly_agricultural_tax = 0.5
+	}
+
+	next_building = mrr_estate_fruit_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fruit_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_fruit_production_add = 285
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_fruit_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fruit_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_fruit_production_add = 330
+		monthly_agricultural_tax = 0.7
+	}
+
+	next_building = mrr_estate_fruit_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fruit_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_fruit_production_add = 375
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_fruit_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fruit_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_fruit_production_add = 420
+		monthly_agricultural_tax = 0.9
+	}
+
+	next_building = mrr_estate_fruit_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_fruit_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_fruit_production_add = 465
+		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_horses_01 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 180
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 15 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_horses_production_add = 60
+		monthly_agricultural_tax = 0.1
+	}
+
+	next_building = mrr_estate_horses_02
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_horses_02 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 270
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+
+	cost = { treasury_or_gold = 25 }
+
+	province_modifier = {
+		building_slots_for_host_district = 1
+		trade_good_horses_production_add = 105
+		monthly_agricultural_tax = 0.2
+	}
+
+	next_building = mrr_estate_horses_03
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_horses_03 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 365
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 40 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_horses_production_add = 150
+		monthly_agricultural_tax = 0.3
+	}
+
+	next_building = mrr_estate_horses_04
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_horses_04 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 730
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_heavy_plow }
+	}
+
+	cost = { treasury_or_gold = 60 }
+
+	province_modifier = {
+		building_slots_for_host_district = 2
+		trade_good_horses_production_add = 195
+		monthly_agricultural_tax = 0.4
+	}
+
+	next_building = mrr_estate_horses_05
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_horses_05 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 90 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_horses_production_add = 240
+		monthly_agricultural_tax = 0.5
+	}
+
+	next_building = mrr_estate_horses_06
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_horses_06 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_windmills }
+	}
+
+	cost = { treasury_or_gold = 135 }
+
+	province_modifier = {
+		building_slots_for_host_district = 3
+		trade_good_horses_production_add = 285
+		monthly_agricultural_tax = 0.6
+	}
+
+	next_building = mrr_estate_horses_07
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_horses_07 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 200 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_horses_production_add = 330
+		monthly_agricultural_tax = 0.7
+	}
+
+	next_building = mrr_estate_horses_08
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_horses_08 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 300 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_horses_production_add = 375
+		monthly_agricultural_tax = 0.8
+	}
+
+	next_building = mrr_estate_horses_09
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_horses_09 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 450 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_horses_production_add = 420
+		monthly_agricultural_tax = 0.9
+	}
+
+	next_building = mrr_estate_horses_10
+
+	ai_value = { base = 50 }
+}
+
+mrr_estate_horses_10 = {
+	type_icon = "icon_mrr_estate.dds"
+	construction_time = 1095
+
+	is_enabled = { mrr_capitol_enabled_trigger = yes }
+	can_construct = {
+		scope:holder.culture = { has_innovation = innovation_putting_out_system }
+	}
+
+	cost = { treasury_or_gold = 675 }
+
+	province_modifier = {
+		building_slots_for_host_district = 4
+		trade_good_horses_production_add = 465
+		monthly_agricultural_tax = 1
+	}
+
+	ai_value = { base = 50 }
+}

@@ -47,3 +47,514 @@ mrr_supremacy_events.0002 = {
 		}
 	}
 }
+
+# Waits for a free slot, then asks what the next Capitol Estate should produce
+mrr_supremacy_events.0003 = {
+	type = character_event
+	hidden = yes
+
+	trigger = {
+		exists = scope:mrr_capitol_province
+		scope:mrr_capitol_province = {
+			has_variable = mrr_capitol_estates_left
+			var:mrr_capitol_estates_left > 0
+		}
+	}
+
+	immediate = {
+		if = {
+			limit = {
+				scope:mrr_capitol_province = { has_free_district_slot = yes }
+			}
+			trigger_event = mrr_supremacy_events.0004
+		}
+		else = {
+			trigger_event = {
+				id = mrr_supremacy_events.0003
+				days = 1
+			}
+		}
+	}
+}
+
+mrr_supremacy_events.0004 = {
+	type = character_event
+	title = mrr_supremacy_events.0004.t
+	desc = mrr_supremacy_events.0004.desc
+	theme = realm
+	left_portrait = {
+		character = root
+		animation = personality_bold
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.wood
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_wood_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_wood }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_wood_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.grain
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_grain_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_grain }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_grain_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.wool
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_wool_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_wool }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_wool_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.cattle
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_cattle_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_cattle }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_cattle_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.cotton
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_cotton_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_cotton }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_cotton_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.stone
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_stone_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_stone }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_stone_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.fish
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_fish_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_fish }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_fish_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.wine
+		trigger = {
+			# As for the vanilla Vineyard
+			faith = {
+				OR = {
+					has_doctrine = doctrine_alcohol_permitted
+					has_doctrine = doctrine_alcohol_highborn_only
+				}
+			}
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_wine_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_wine }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_wine_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.oil
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_oil_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_oil }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_oil_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.rice
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_rice_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_rice }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_rice_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.millet
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_millet_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_millet }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_millet_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.iron
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_iron_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_iron }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_iron_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.copper
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_copper_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_copper }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_copper_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.silver
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_silver_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_silver }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_silver_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.gold
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_gold_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_gold }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_gold_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.gems
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_gems_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_gems }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_gems_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.jade
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_jade_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_jade }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_jade_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.alum
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_alum_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_alum }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_alum_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.salt
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_salt_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_salt }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_salt_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.amber
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_amber_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_amber }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_amber_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.silk
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_silk_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_silk }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_silk_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.furs
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_furs_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_furs }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_furs_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.spices
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_spices_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_spices }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_spices_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.tea
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_tea_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_tea }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_tea_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.dyes
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_dyes_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_dyes }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_dyes_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.ivory
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_ivory_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_ivory }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_ivory_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.sugar
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_sugar_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_sugar }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_sugar_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.incense
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_incense_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_incense }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_incense_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.medicaments
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_medicaments_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_medicaments }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_medicaments_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.ceramics
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_ceramics_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_ceramics }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_ceramics_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.hemp
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_hemp_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_hemp }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_hemp_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.flax
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_flax_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_flax }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_flax_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.honey
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_honey_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_honey }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_honey_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.fruit
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_fruit_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_fruit }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_fruit_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	option = {
+		name = mrr_supremacy_events.0004.horses
+		trigger = {
+			scope:mrr_capitol_province = {
+				NOT = { province_has_district = mrr_estate_horses_district }
+				county = { has_potential_for_trade_good = trade_good_type:trade_good_horses }
+			}
+		}
+		scope:mrr_capitol_province = { add_regular_district = mrr_estate_horses_district }
+		hidden_effect = { mrr_next_capitol_estate_effect = yes }
+		ai_chance = { base = 10 }
+	}
+
+	# The county has no other potential. The slots left over stay as ordinary district slots
+	option = {
+		name = mrr_supremacy_events.0004.none
+		fallback = yes
+		hidden_effect = {
+			scope:mrr_capitol_province = { remove_variable = mrr_capitol_estates_left }
+		}
+	}
+}
