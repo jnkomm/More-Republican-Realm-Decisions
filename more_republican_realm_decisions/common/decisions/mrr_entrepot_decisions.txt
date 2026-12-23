@@ -1,4 +1,46 @@
-﻿# Unlocked by building the Capitol District. Uses the vanilla district and its own slot
+﻿# Free. For an Entrepot that was built without a trade building
+mrr_open_entrepot_warehouse_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+	ai_check_interval = 24
+
+	is_shown = {
+		mrr_can_use_republic_decisions_trigger = yes
+		capital_province ?= {
+			province_has_district = mrr_capitol_district
+			has_entrepot_district = yes
+			mrr_entrepot_is_empty_trigger = yes
+		}
+	}
+
+	is_valid = {
+		capital_province ?= { has_entrepot_district = yes }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+			at_war = no
+		}
+	}
+
+	effect = {
+		custom_tooltip = mrr_open_warehouse_tt
+		trigger_event = mrr_supremacy_events.0005
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}
+
+# Unlocked by building the Capitol District. Uses the vanilla district and its own slot
 mrr_found_entrepot_decision = {
 	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
 	decision_group_type = major
@@ -40,6 +82,11 @@ mrr_found_entrepot_decision = {
 		custom_tooltip = mrr_entrepot_effect_tt
 		hidden_effect = {
 			capital_province = { add_entrepot_district = entrepot_location_district }
+			# The district resells nothing by itself: its trade buildings do. The first is chosen by event
+			trigger_event = {
+				id = mrr_supremacy_events.0005
+				days = 1
+			}
 		}
 	}
 

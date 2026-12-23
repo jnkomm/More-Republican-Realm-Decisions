@@ -559,3 +559,46 @@ mrr_supremacy_events.0004 = {
 		}
 	}
 }
+
+# The Entrepot's first trade building. The other two in vanilla need a higher district level
+mrr_supremacy_events.0005 = {
+	type = character_event
+	title = mrr_supremacy_events.0005.t
+	desc = mrr_supremacy_events.0005.desc
+	theme = realm
+	left_portrait = {
+		character = root
+		animation = personality_bold
+	}
+
+	trigger = {
+		capital_province ?= {
+			has_entrepot_district = yes
+			mrr_entrepot_is_empty_trigger = yes
+		}
+	}
+
+	option = {
+		name = mrr_supremacy_events.0005.aromatic
+		custom_tooltip = mrr_warehouse_aromatic_tt
+		hidden_effect = {
+			capital_province.entrepot_district ?= { add_building = entrepot_aromatic_market_1 }
+		}
+	}
+
+	option = {
+		name = mrr_supremacy_events.0005.mercers
+		custom_tooltip = mrr_warehouse_mercers_tt
+		hidden_effect = {
+			capital_province.entrepot_district ?= { add_building = entrepot_mercers_market_1 }
+		}
+	}
+
+	option = {
+		name = mrr_supremacy_events.0005.fabric
+		custom_tooltip = mrr_warehouse_fabric_tt
+		hidden_effect = {
+			capital_province.entrepot_district ?= { add_building = entrepot_fabric_market_1 }
+		}
+	}
+}

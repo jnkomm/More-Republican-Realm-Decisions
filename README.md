@@ -6,6 +6,10 @@ A Crusader Kings III mod that gives republics new decisions, and nine historical
 - **Requires:** the Silk & Silver expansion. Without it, no decision appears.
 - **Status:** not yet run in the game. See [Testing](#testing).
 
+## Known problem
+
+The Capitol District and the resource estates show no clickable building slots in the game, so nothing can be built inside them yet. The likely cause is that they are missing from the district lists in the base game's `common/holdings/00_holdings.txt`.
+
 ## Install
 
 Copy `more_republican_realm_decisions/` and `more_republican_realm_decisions.mod` into `Documents/Paradox Interactive/Crusader Kings III/mod/`, then enable the mod in the launcher.
@@ -128,6 +132,8 @@ Taxes, levies and building discounts apply to your whole domain. Control, popula
 
 Once the Capitol District is built, this decision builds a level 1 Entrepôt District in the same holding, for 500 prestige and 600 treasury (or gold). An Entrepôt lets you import luxury goods and resell them in your own market. In the base game they exist only in fixed places and cannot be built.
 
+The resale comes from the trade buildings inside the Entrepôt, not from the district, so the decision also builds one of them for free: Aromatic, Mercers' or Fabric. It resells only the goods that profit routes bring to your market. If your Entrepôt has no trade building, as in saves from before this was added, take **Open the First Warehouse**, which is free.
+
 It has a slot of its own, so it uses none of your standard slots. The decision does not appear if your capital already has an Entrepôt, as Venice, Novgorod and Constantinople do. Upgrades follow the base game's own costs and innovations.
 
 ### Expand Capitol Resources
@@ -153,7 +159,7 @@ To check in the game, with `-debug_mode` and `error.log` open:
 3. Repeat as a league leader, and as the Frisian Freedom under the emperor.
 4. Take Call for Republican Supremacy. Confirm the new hegemony is named a Supreme Republic, still leads the league and keeps its monopolies. Then let an election pass, and confirm the modifier moves to the new ruler and leaves the old one.
 5. Take Clear Ground for the Capitol. Confirm the Capitol District appears after a day or so, including in a capital with a wonder, that it can be upgraded, that each level adds a district slot, and that Public Works Office makes construction faster, not slower.
-6. Take Found an Entrepôt. Confirm the district appears at once and can be upgraded.
+6. Take Found an Entrepôt. Confirm the district appears at once, the warehouse you choose is built, its tooltip lists goods it resells, and the district can be upgraded.
 7. Take Expand Capitol Resources. Confirm you are asked three times, a day apart, that only the county's own goods are offered, and that each estate produces its good and can be upgraded.
 8. Form the Swiss Republic as a feudal duke. Confirm the founding event comes first, then the Swiss one, and that you hold a kingdom-tier republic.
 9. Declare Republican Independence. Confirm the militia arrives, leaves when the war ends, and that winning founds the republic while losing does not.

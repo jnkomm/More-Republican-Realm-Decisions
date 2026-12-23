@@ -94,3 +94,14 @@ mrr_capitol_enabled_trigger = {
 		scope:holder = { government_has_flag = government_is_republic }
 	}
 }
+
+# The Entrepot has none of its trade buildings, so it resells nothing. Scope: province
+mrr_entrepot_is_empty_trigger = {
+	NOR = {
+		has_building_or_higher = entrepot_aromatic_market_1
+		has_building_or_higher = entrepot_mercers_market_1
+		has_building_or_higher = entrepot_additive_market_1
+		has_building_or_higher = entrepot_fabric_market_1
+		has_building_or_higher = entrepot_jewelers_market_1
+	}
+}
