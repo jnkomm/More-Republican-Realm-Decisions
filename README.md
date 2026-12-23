@@ -148,9 +148,9 @@ Once the Capitol District is built, this decision permanently adds three distric
 - You can only choose goods the county has the potential to produce, and each good once. A good your existing resource district makes can be chosen again.
 - If the county runs out of goods, the slots left over stay as ordinary district slots. About one county in twenty has only two.
 - Estates have ten levels, with the same output, taxes and costs as the base game's resource districts, and the same innovations for level 3 and above. They cannot be replaced.
-- An estate has one building slot at first and four at level 7. Six buildings can go in them, with four levels each: Works (more of the estate's own good, and tax), Weigh House (commerce tax), Craft Sheds (artisan tax), Labourers' Cottages (settlement size), Bailiff's House (control) and Estate Commons (popular opinion). They cost 30, 60, 120 and 240, and levels 2 to 4 need the estate at level 3, 5 and 7.
+- An estate has one building slot at first and four at level 7. Six buildings can go in them, with four levels each: one of the estate's own, such as Kilns or a Sugar Mill (more of its good, and tax), Weigh House (commerce tax), Craft Sheds (artisan tax), Labourers' Cottages (settlement size), Bailiff's House (control) and Estate Commons (popular opinion). They cost 30, 60, 120 and 240, and levels 2 to 4 need the estate at level 3, 5 and 7.
 - The base game's own resource buildings cannot be used here, because the game ties each building to one kind of slot.
-- Mines are split by mineral, so an Iron Estate produces only iron.
+- Mines are split by mineral, so an Iron Mine Estate produces only iron.
 - The base game's smaller culture and terrain bonuses, and its needs for other goods, are left out.
 
 The game allows one true resource district per county and gives mods no way to add another. The estates are standard districts that do the same job, so anything that looks only at resource districts will not count them.
@@ -176,7 +176,7 @@ To check in the game, with `-debug_mode` and `error.log` open:
 9. Declare Republican Independence. Confirm the militia arrives, leaves when the war ends, and that winning founds the republic while losing does not.
 10. Take Form a Senate. Confirm the assembly structure changes, the old members are Senators, and you can appoint and expel others.
 11. Open the build menu in an ordinary city. Confirm no Capitol or estate is offered there.
-12. Look at the building icons, coats of arms and decision pictures.
+12. Look at the names of the Capitol, the estates and their buildings, the building icons, coats of arms and decision pictures.
 
 Step 2 matters most: the game's own code that dissolves patricians when a republic's title is lost was not fully visible, so the swap follows the order the base game uses.
 
