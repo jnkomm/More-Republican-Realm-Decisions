@@ -158,3 +158,8 @@ mrr_republican_supremacy_modifier = {
 	trade_competitiveness_add = 10
 	trade_capacity_add = 15
 }
+
+mrr_capitol_ground_modifier = {
+	icon = county_modifier_prosperity_positive
+	district_slot_add = 1
+}

@@ -14,8 +14,10 @@ mrr_clear_ground_for_capitol_decision = {
 
 	is_valid = {
 		custom_tooltip = {
-			text = mrr_capitol_slot_free_tt
-			capital_province ?= { has_special_district_slot = no }
+			text = mrr_capitol_not_built_tt
+			capital_province ?= {
+				NOT = { province_has_district = mrr_capitol_district }
+			}
 		}
 	}
 
@@ -30,14 +32,22 @@ mrr_clear_ground_for_capitol_decision = {
 
 	cost = {
 		prestige = 1000
-		treasury_or_gold = 500
+		treasury_or_gold = 800
 	}
 
 	effect = {
 		custom_tooltip = mrr_capitol_effect_tt
 		hidden_effect = {
-			capital_province = { add_special_district_slot = mrr_capitol_district }
+			capital_province = {
+				save_scope_as = mrr_capitol_province
+				add_province_modifier = mrr_capitol_ground_modifier
+			}
 			primary_title = { set_variable = mrr_capitol_ground_cleared }
+			# The new slot may not count until the day has passed, so the district is placed by event
+			trigger_event = {
+				id = mrr_supremacy_events.0002
+				days = 1
+			}
 		}
 	}
 

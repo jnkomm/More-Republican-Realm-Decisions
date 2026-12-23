@@ -19,3 +19,31 @@ mrr_supremacy_events.0001 = {
 		name = mrr_supremacy_events.0001.a
 	}
 }
+
+# Places the Capitol District once its slot is open. Tries again daily if it is not
+mrr_supremacy_events.0002 = {
+	type = character_event
+	hidden = yes
+
+	trigger = {
+		exists = scope:mrr_capitol_province
+		scope:mrr_capitol_province = {
+			NOT = { province_has_district = mrr_capitol_district }
+		}
+	}
+
+	immediate = {
+		if = {
+			limit = {
+				scope:mrr_capitol_province = { has_free_district_slot = yes }
+			}
+			scope:mrr_capitol_province = { add_regular_district = mrr_capitol_district }
+		}
+		else = {
+			trigger_event = {
+				id = mrr_supremacy_events.0002
+				days = 1
+			}
+		}
+	}
+}

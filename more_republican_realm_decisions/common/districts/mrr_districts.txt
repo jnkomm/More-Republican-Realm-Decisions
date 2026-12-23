@@ -1,6 +1,8 @@
-﻿# Takes a special district slot, which the decision Clear Ground for the Capitol adds for this district alone.
+﻿# A standard district, so it fits holdings that already have a special or great district.
+# It is left out of every holding type's district list on purpose: only the decision
+# Clear Ground for the Capitol can place it, and vanilla's 00_holdings.txt stays untouched.
 mrr_capitol_district = {
-	type = special
+	type = regular
 	primary_building = mrr_pb_capitol_01
 
 	can_be_replaced = no

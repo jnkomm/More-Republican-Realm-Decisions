@@ -77,14 +77,16 @@ The bonus belongs to the republic, so it passes to each new ruler along with the
 
 ## The Capitol District
 
-A Supreme Republic can take **Clear Ground for the Capitol** once, for 1,000 prestige and 500 treasury (or gold). It adds a district slot to your capital that only the Capitol District can fill.
+A Supreme Republic can take **Clear Ground for the Capitol** once, for 1,000 prestige and 800 treasury (or gold). It adds a permanent district slot to your capital and builds a level 1 Capitol District in it.
 
-- The slot is a special district slot, so your capital must not already have one. That is likely to rule out capitals with wonders, such as Venice, Rome or Constantinople.
-- The district works only while its holder is a republic.
+- It is a standard district, so it works in capitals that already have a wonder or a Great Plaza.
+- It cannot be built any other way, or replaced by another district.
+- It works only while its holder is a republic.
+- If your capital shrinks and loses slots, the game switches off the lowest districts in your list. Keep the Capitol at the top.
 
-The district has four levels, costing 300, 600, 1,200 and 1,800. Each level adds one district slot and one building slot. At level 4 it gives +4 of each, +15% civic taxes, +10 popular opinion and +10% prestige.
+The district has four levels. The decision pays for the first, and the others cost 600, 1,200 and 1,800. Each level adds one district slot and one building slot. At level 4 it gives +4 of each, +15% civic taxes, +10 popular opinion and +10% prestige.
 
-A World City normally has seven district slots, so level 4 makes eleven. That is room for all seven urban districts, plus Royal Household, Bureaucratic, Walls and Military.
+A World City normally has seven district slots, so level 4 makes eleven, not counting the Capitol's own. That is room for all seven urban districts, plus Royal Household, Bureaucratic, Walls and Military.
 
 You choose four buildings from ten. Each has four levels, costing 200, 400, 800 and 1,600, and needs the district at the same level. Values at level 4:
 
@@ -113,7 +115,7 @@ To check in the game, with `-debug_mode` and `error.log` open:
 2. Proclaim a special republic. Confirm your patrician families, title men-at-arms, trade monopolies and Trade League membership all survive.
 3. Repeat as a league leader, and as the Frisian Freedom under the emperor.
 4. Take Call for Republican Supremacy. Confirm the new hegemony is named a Supreme Republic, still leads the league and keeps its monopolies. Then let an election pass, and confirm the modifier moves to the new ruler and leaves the old one.
-5. Take Clear Ground for the Capitol. Confirm the slot accepts only the Capitol District, that each level adds a district slot, and that Public Works Office makes construction faster, not slower.
+5. Take Clear Ground for the Capitol. Confirm the Capitol District appears after a day or so, including in a capital with a wonder, that it can be upgraded, that each level adds a district slot, and that Public Works Office makes construction faster, not slower.
 6. Look at the building icons, coats of arms and decision pictures.
 
 Step 2 matters most: the game's own code that dissolves patricians when a republic's title is lost was not fully visible, so the swap follows the order the base game uses.
