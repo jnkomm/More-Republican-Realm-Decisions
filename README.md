@@ -45,13 +45,32 @@ Each can be proclaimed once per campaign, only by decision. You must already hol
 
 Cultures descended from those named also qualify. All must be independent, except the Frisian Freedom and Dithmarschen, which may also answer directly to an independent liege of higher rank, as they did to the emperor.
 
-Venice, Genoa, Pisa, the Swiss Confederation, the Hanseatic League, the Lombard League and the Roman Republic are left out because the base game already has them.
+Venice, Genoa, Pisa, the Hanseatic League, the Lombard League and the Roman Republic are left out because the base game already has them.
+
+### The Swiss Republic
+
+**Form the Swiss Republic** is the republican version of the base game's Form the Swiss Confederation. It needs the same land (complete control of Old Switzerland), the same cultures (Central Germanic, Frankish or Latin heritage) and prestige level 3, but no emperor above you. It costs 500 prestige and 500 treasury (or gold).
+
+- Any ruler of duchy tier or lower who could adopt republican government can take it, and becomes a republic first. The head of an existing republic, up to kingdom tier, can take it too.
+- You become a kingdom-tier republic with the matching tier law, without meeting that law's usual requirements.
+- You may be independent, or a vassal of an emperor. The game does not allow a kingdom under a king.
+- Only one Switzerland can be formed per campaign, whether confederation or republic.
 
 Design choices worth knowing:
 
 - The titles hold no de jure land, because the game only treats a title as a republic's if it has none.
 - Trade monopolies, title men-at-arms and your Trade League seat move to the new title. An old title that has de jure land is kept rather than destroyed.
 - Raising a special duchy to kingdom tier through the normal tier law replaces it with a generic title, as the base game does with any republic.
+
+## Declare Republican Independence
+
+Any vassal whose primary title is a duchy, who completely controls its de jure land and who could adopt republican government can take this decision. Administrative vassals and merchants cannot, as with the base game's independence war. It costs 500 prestige, has a ten-year cooldown, and needs you to be at peace with no truce with your liege.
+
+- It starts the base game's Independence War against your liege.
+- A Citizen Militia joins you the next day: 250 levies, 150 pikemen and 100 crossbowmen for each county in your realm, counting up to 15 counties. It disbands when the war ends.
+- If you enforce demands you get the usual result, independence, and then the base game's republic founding event. Your duchy is replaced by a republic of the same tier that keeps its coat of arms and color.
+- White peace and defeat work as in any Independence War. On defeat your liege imprisons you and may revoke a title.
+- AI rulers use it only if their culture is Latin or has Republican Legacy, they dislike their liege, and they have at least half the liege's strength.
 
 ## Republican Supremacy
 
@@ -136,7 +155,9 @@ To check in the game, with `-debug_mode` and `error.log` open:
 5. Take Clear Ground for the Capitol. Confirm the Capitol District appears after a day or so, including in a capital with a wonder, that it can be upgraded, that each level adds a district slot, and that Public Works Office makes construction faster, not slower.
 6. Take Found an Entrepôt. Confirm the district appears at once and can be upgraded.
 7. Take Expand Capitol Resources. Confirm you are asked three times, a day apart, that only the county's own goods are offered, and that each estate produces its good and can be upgraded.
-8. Look at the building icons, coats of arms and decision pictures.
+8. Form the Swiss Republic as a feudal duke. Confirm the founding event comes first, then the Swiss one, and that you hold a kingdom-tier republic.
+9. Declare Republican Independence. Confirm the militia arrives, leaves when the war ends, and that winning founds the republic while losing does not.
+10. Look at the building icons, coats of arms and decision pictures.
 
 Step 2 matters most: the game's own code that dissolves patricians when a republic's title is lost was not fully visible, so the swap follows the order the base game uses.
 

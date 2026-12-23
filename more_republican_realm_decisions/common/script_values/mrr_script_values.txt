@@ -1,0 +1,21 @@
+﻿# Citizen militia raised by Declare Republican Independence. Scope: the rebel
+mrr_militia_counties_value = {
+	value = sub_realm_size
+	min = 1
+	max = 15
+}
+
+mrr_militia_levies_value = {
+	value = mrr_militia_counties_value
+	multiply = 250
+}
+
+mrr_militia_pikemen_value = {
+	value = mrr_militia_counties_value
+	multiply = 150
+}
+
+mrr_militia_crossbowmen_value = {
+	value = mrr_militia_counties_value
+	multiply = 100
+}

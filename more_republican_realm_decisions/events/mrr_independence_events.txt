@@ -1,0 +1,86 @@
+﻿namespace = mrr_independence_events
+
+# The day after the declaration: marks the war and raises the militia
+mrr_independence_events.0001 = {
+	type = character_event
+	title = mrr_independence_events.0001.t
+	desc = mrr_independence_events.0001.desc
+	theme = war
+	left_portrait = {
+		character = root
+		animation = personality_bold
+	}
+
+	trigger = {
+		any_character_war = {
+			using_cb = independence_war
+			primary_attacker = root
+		}
+	}
+
+	immediate = {
+		random_character_war = {
+			limit = {
+				using_cb = independence_war
+				primary_attacker = root
+			}
+			save_scope_as = mrr_independence_war
+			# Kept on the war, so an heir who inherits it can still win the republic
+			set_variable = mrr_republican_independence
+		}
+		spawn_army = {
+			levies = mrr_militia_levies_value
+			men_at_arms = {
+				type = pikemen_unit
+				men = mrr_militia_pikemen_value
+			}
+			men_at_arms = {
+				type = crossbowmen
+				men = mrr_militia_crossbowmen_value
+			}
+			location = root.capital_province
+			war = scope:mrr_independence_war
+			name = mrr_citizen_militia
+		}
+	}
+
+	option = {
+		name = mrr_independence_events.0001.a
+	}
+}
+
+# The day after victory, once vanilla has settled the peace: the duchy becomes a republic
+mrr_independence_events.0002 = {
+	type = character_event
+	hidden = yes
+
+	trigger = {
+		is_landed = yes
+		highest_held_title_tier <= tier_kingdom
+		NOT = { government_has_flag = government_is_republic }
+	}
+
+	immediate = {
+		primary_title = { save_scope_as = mrr_founding_title }
+		trigger_event = republic_event.0001
+		trigger_event = {
+			id = mrr_independence_events.0003
+			days = 1
+		}
+	}
+}
+
+# The republic keeps the arms and color of the duchy it was
+mrr_independence_events.0003 = {
+	type = character_event
+	hidden = yes
+
+	trigger = { gdp_holds_republic_title_trigger = yes }
+
+	immediate = {
+		primary_title = {
+			set_coa = scope:mrr_founding_title
+			set_color_from_title = scope:mrr_founding_title
+		}
+	}
+}

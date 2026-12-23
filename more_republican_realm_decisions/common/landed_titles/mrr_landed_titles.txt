@@ -217,3 +217,28 @@ d_mrr_ahsa = {
 		always = no
 	}
 }
+
+# Old Swiss Confederacy (MED-36). The republican twin of vanilla's k_switzerland, which cannot be
+# a republic's title because it is given de jure land
+k_mrr_switzerland = {
+	color = { 200 20 30 }
+	dlc_feature = silk_and_silver
+	definite_form = yes
+	can_be_named_after_dynasty = no
+
+	capital = c_bern
+
+	no_automatic_claims = yes
+	de_jure_drift_disabled = yes
+	ignore_titularity_for_title_weighting = yes
+
+	can_create = {
+		custom_tooltip = {
+			text = mrr_title_only_by_decision_tt
+			always = no
+		}
+	}
+	can_create_on_partition = {
+		always = no
+	}
+}

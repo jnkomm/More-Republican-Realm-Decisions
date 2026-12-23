@@ -69,3 +69,22 @@ mrr_supremacy_title_lost = {
 		remove_character_modifier = mrr_republican_supremacy_modifier
 	}
 }
+
+on_war_won_attacker = {
+	on_actions = { mrr_republican_independence_won }
+}
+
+# root = casus belli
+mrr_republican_independence_won = {
+	trigger = {
+		scope:war = { has_variable = mrr_republican_independence }
+	}
+	effect = {
+		scope:attacker = {
+			trigger_event = {
+				id = mrr_independence_events.0002
+				days = 1
+			}
+		}
+	}
+}

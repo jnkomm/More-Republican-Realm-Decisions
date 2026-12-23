@@ -198,6 +198,56 @@ mrr_title_events.0009 = {
 	}
 }
 
+# The Swiss Republic
+mrr_title_events.0010 = {
+	type = character_event
+	title = mrr_title_events.0010.t
+	desc = mrr_title_events.0010.desc
+	theme = realm
+	left_portrait = {
+		character = root
+		animation = personality_bold
+	}
+
+	immediate = {
+		mrr_proclaim_special_republic_effect = { TITLE = k_mrr_switzerland }
+		# A duchy-tier republic has just risen to a kingdom, so its tier law follows
+		hidden_effect = {
+			if = {
+				limit = {
+					NOT = { has_realm_law = republic_tier_kingdom }
+				}
+				add_realm_law_skip_effects = republic_tier_kingdom
+			}
+		}
+		capital_county = { add_county_modifier = mrr_switzerland_capital_modifier }
+		mrr_notify_neighbors_of_special_republic_effect = yes
+	}
+
+	option = {
+		name = mrr_title_events.0010.a
+	}
+}
+
+# Waits until vanilla's founding event has made the republic
+mrr_title_events.0011 = {
+	type = character_event
+	hidden = yes
+
+	immediate = {
+		if = {
+			limit = { gdp_holds_republic_title_trigger = yes }
+			trigger_event = mrr_title_events.0010
+		}
+		else = {
+			trigger_event = {
+				id = mrr_title_events.0011
+				days = 1
+			}
+		}
+	}
+}
+
 # News reaches a neighboring player
 mrr_title_events.0100 = {
 	type = character_event

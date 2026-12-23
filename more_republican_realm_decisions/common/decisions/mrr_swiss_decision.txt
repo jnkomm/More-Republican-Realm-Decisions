@@ -1,0 +1,108 @@
+﻿# Form the Swiss Confederation, for republics. Same land, culture and prestige level; no emperor needed
+mrr_form_swiss_republic_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+	ai_check_interval = 24
+
+	is_shown = {
+		has_gdp_dlc_trigger = yes
+		OR = {
+			# Already the head of a republic
+			AND = {
+				mrr_can_use_republic_decisions_trigger = yes
+				highest_held_title_tier <= tier_kingdom
+			}
+			# Or able to become one: duchy tier or lower, as for the vanilla decision
+			gdp_basic_can_adopt_republic_government_trigger = yes
+		}
+		culture = {
+			OR = {
+				has_cultural_pillar = heritage_central_germanic
+				has_cultural_pillar = heritage_frankish
+				has_cultural_pillar = heritage_latin
+			}
+		}
+		any_sub_realm_county = {
+			OR = {
+				title_province = { geographical_region = custom_core_switzerland }
+				this = title:c_aosta
+				this = title:c_geneva
+			}
+		}
+		# Shared with vanilla: only one Switzerland, confederation or republic, per campaign
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_formed_switzerland_kingdom
+			}
+		}
+		NOT = { exists = title:k_switzerland.holder }
+		NOT = { exists = title:k_mrr_switzerland.holder }
+	}
+
+	is_valid = {
+		prestige_level >= 3
+		completely_controls_region = custom_core_switzerland
+		# The game does not allow a kingdom under a liege of kingdom tier or lower
+		OR = {
+			is_independent_ruler = yes
+			custom_tooltip = {
+				text = mrr_swiss_liege_tt
+				liege.primary_title.tier >= tier_empire
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+			at_war = no
+		}
+	}
+
+	cost = {
+		treasury_or_gold = 500
+		prestige = 500
+	}
+
+	effect = {
+		if = {
+			limit = {
+				NOT = { government_has_flag = government_is_republic }
+			}
+			custom_tooltip = mrr_become_republic_tt
+		}
+		show_as_tooltip = {
+			mrr_proclaim_special_republic_effect = { TITLE = k_mrr_switzerland }
+			capital_county = { add_county_modifier = mrr_switzerland_capital_modifier }
+		}
+		hidden_effect = {
+			add_to_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:flag_formed_switzerland_kingdom
+			}
+			# Vanilla's founding event makes the republic first, then the special title replaces its new one
+			if = {
+				limit = {
+					NOT = { government_has_flag = government_is_republic }
+				}
+				trigger_event = republic_event.0001
+				trigger_event = {
+					id = mrr_title_events.0011
+					days = 1
+				}
+			}
+			else = { trigger_event = mrr_title_events.0010 }
+		}
+	}
+
+	ai_potential = {
+		always = yes
+	}
+
+	ai_will_do = {
+		base = 100
+	}
+}

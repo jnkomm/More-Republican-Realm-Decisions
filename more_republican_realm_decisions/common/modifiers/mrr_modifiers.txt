@@ -149,6 +149,13 @@ mrr_ahsa_capital_modifier = {
 	different_faith_popular_opinion_mult = -0.25
 }
 
+mrr_switzerland_capital_modifier = {
+	icon = county_modifier_prosperity_positive
+	popular_opinion_add = 10
+	levy_size = 0.25
+	defender_holding_advantage = 5
+}
+
 mrr_republican_supremacy_modifier = {
 	icon = prestige_positive
 	domain_limit_max = 10

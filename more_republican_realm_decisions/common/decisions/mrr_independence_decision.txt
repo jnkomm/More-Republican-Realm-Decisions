@@ -1,0 +1,69 @@
+﻿# Costs the same prestige as declaring vanilla's independence war
+mrr_declare_republican_independence_decision = {
+	picture = { reference = "gfx/interface/illustrations/decisions/decision_destiny_goal.dds" }
+	decision_group_type = major
+	ai_check_interval = 60
+	cooldown = { years = 10 }
+
+	is_shown = {
+		gdp_basic_can_adopt_republic_government_trigger = yes
+		is_independent_ruler = no
+		primary_title.tier = tier_duchy
+		# Vanilla's own rule for independence wars
+		NOT = { government_has_mechanic = administrative }
+	}
+
+	is_valid = {
+		gdp_merchant_may_wage_independence_war_trigger = yes
+		completely_controls = primary_title
+		NOT = { has_truce = liege }
+	}
+
+	is_valid_showing_failures_only = {
+		is_available_quick = {
+			adult = yes
+			imprisoned = no
+			incapable = no
+			at_war = no
+		}
+	}
+
+	cost = {
+		prestige = 500
+	}
+
+	effect = {
+		custom_tooltip = mrr_independence_war_tt
+		custom_tooltip = mrr_independence_militia_tt
+		custom_tooltip = mrr_independence_victory_tt
+		hidden_effect = {
+			save_scope_as = mrr_rebel
+			liege = { save_scope_as = mrr_old_liege }
+			# Vanilla's independence war, so its usual results for victory, white peace and defeat all apply
+			start_war = {
+				cb = independence_war
+				target = scope:mrr_old_liege
+			}
+			trigger_event = {
+				id = mrr_independence_events.0001
+				days = 1
+			}
+		}
+	}
+
+	ai_potential = {
+		mrr_latin_republican_culture_trigger = yes
+		opinion = {
+			target = liege
+			value <= -25
+		}
+		max_military_strength >= {
+			value = liege.max_military_strength
+			multiply = 0.5
+		}
+	}
+
+	ai_will_do = {
+		base = 25
+	}
+}
