@@ -151,7 +151,7 @@ mrr_ahsa_capital_modifier = {
 
 mrr_republican_supremacy_modifier = {
 	icon = prestige_positive
-	domain_limit_max = 1
+	domain_limit_max = 10
 	vassal_limit_max = 5
 	trade_post_limit_add = 1
 	max_trade_routes = 1
